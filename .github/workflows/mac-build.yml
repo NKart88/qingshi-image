@@ -1,35 +1,25 @@
-# ============================================================================
-# mac-build.yml —— macOS arm64 (.app + DMG) 构建工作流
-# #W268 草案（2598d8c）→ #W278 适配新仓启用版（2026-12-23）
-#
-# ── 状态 ──────────────────────────────────────────────────────────────────
-# 已启用：仓库 https://github.com/NKart88/qingshi-image（公共仓）。
-# 触发：手动 workflow_dispatch / tag v*。绝不绑 push 主干，防误触发。
-#
-# ── 计费口径 ──────────────────────────────────────────────────────────────
-# 公共仓 GitHub Actions 免费（macOS runner 不扣分钟）。私有仓才按 10× 折算
-# （Free 2000 分钟/月 ≈ 200 mac 分钟 ≈ 1 次构建/月）——本仓为公共仓，无此问题。
-#
-# ── M1 边界 ──────────────────────────────────────────────────────────────
-# · M1 不公证（Apple Developer $99/年留 M2 再批）：产物不签名不公证，Gatekeeper
-#   会拦，首次运行需 `xattr -dr com.apple.quarantine /Applications/QingshiImage.app`
-#   （写入产物说明 README-mac.txt）。
-# · 打包方式：无 spec 的命令行 PyInstaller（对齐 image_tool.spec 的 datas/
-#   hiddenimports/excludes 要点）。待 Coder 交付 image_tool_mac.spec（BUNDLE
-#   变体）后，把 Build 步换成 `pyinstaller --noconfirm --clean image_tool_mac.spec`
-#   即可，其余步骤不变。
-# · Python 选 3.12（mac arm64 上 opencv/onnxruntime wheel 可得性最好；与
-#   Windows 端 3.14 ABI 独立，互不影响）。
-# · M1 失败降级路径：①失败不阻塞 Windows 主线 ②本地 Mac 直接跑本文件同款命令
-#   ③依赖装不上→产物改目录版 ④转 Mac mini 终态（零 CI）。
-# ============================================================================
+﻿# ============================================================================
+# mac-build.yml 鈥斺€?macOS arm64 (.app + DMG) 鏋勫缓宸ヤ綔娴?# #W268 鑽夋锛?598d8c锛夆啋 #W278 閫傞厤鏂颁粨鍚敤鐗堬紙2026-12-23锛?#
+# 鈹€鈹€ 鐘舵€?鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€
+# 宸插惎鐢細浠撳簱 https://github.com/NKart88/qingshi-image锛堝叕鍏变粨锛夈€?# 瑙﹀彂锛氭墜鍔?workflow_dispatch / tag v*銆傜粷涓嶇粦 push 涓诲共锛岄槻璇Е鍙戙€?#
+# 鈹€鈹€ 璁¤垂鍙ｅ緞 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€
+# 鍏叡浠?GitHub Actions 鍏嶈垂锛坢acOS runner 涓嶆墸鍒嗛挓锛夈€傜鏈変粨鎵嶆寜 10脳 鎶樼畻
+# 锛團ree 2000 鍒嗛挓/鏈?鈮?200 mac 鍒嗛挓 鈮?1 娆℃瀯寤?鏈堬級鈥斺€旀湰浠撲负鍏叡浠擄紝鏃犳闂銆?#
+# 鈹€鈹€ M1 杈圭晫 鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€鈹€
+# 路 M1 涓嶅叕璇侊紙Apple Developer $99/骞寸暀 M2 鍐嶆壒锛夛細浜х墿涓嶇鍚嶄笉鍏瘉锛孏atekeeper
+#   浼氭嫤锛岄娆¤繍琛岄渶 `xattr -dr com.apple.quarantine /Applications/QingshiImage.app`
+#   锛堝啓鍏ヤ骇鐗╄鏄?README-mac.txt锛夈€?# 路 鎵撳寘鏂瑰紡锛氭棤 spec 鐨勫懡浠よ PyInstaller锛堝榻?image_tool.spec 鐨?datas/
+#   hiddenimports/excludes 瑕佺偣锛夈€傚緟 Coder 浜や粯 image_tool_mac.spec锛圔UNDLE
+#   鍙樹綋锛夊悗锛屾妸 Build 姝ユ崲鎴?`pyinstaller --noconfirm --clean image_tool_mac.spec`
+#   鍗冲彲锛屽叾浣欐楠や笉鍙樸€?# 路 Python 閫?3.12锛坢ac arm64 涓?opencv/onnxruntime wheel 鍙緱鎬ф渶濂斤紱涓?#   Windows 绔?3.14 ABI 鐙珛锛屼簰涓嶅奖鍝嶏級銆?# 路 M1 澶辫触闄嶇骇璺緞锛氣憼澶辫触涓嶉樆濉?Windows 涓荤嚎 鈶℃湰鍦?Mac 鐩存帴璺戞湰鏂囦欢鍚屾鍛戒护
+#   鈶緷璧栬涓嶄笂鈫掍骇鐗╂敼鐩綍鐗?鈶ｈ浆 Mac mini 缁堟€侊紙闆?CI锛夈€?# ============================================================================
 name: mac-build (arm64 .app + DMG)
 
 on:
   workflow_dispatch:
     inputs:
       reason:
-        description: "构建原因（如 v1.5.0-rc1 试打包）"
+        description: "鏋勫缓鍘熷洜锛堝 v1.5.0-rc1 璇曟墦鍖咃級"
         required: false
         default: "manual"
   push:
@@ -41,8 +31,7 @@ permissions:
 jobs:
   build-macos-arm64:
     name: Build macOS arm64 .app + DMG
-    runs-on: macos-14            # arm64（M1 系）runner；勿改 macos-13（Intel）
-    timeout-minutes: 40
+    runs-on: macos-14            # arm64锛圡1 绯伙級runner锛涘嬁鏀?macos-13锛圛ntel锛?    timeout-minutes: 40
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -57,8 +46,7 @@ jobs:
           python -m pip install --upgrade pip
           pip install pyinstaller
           pip install -r requirements.txt
-          # requirements.txt 目前仅 PySide6/Pillow 两行；OCR 链补齐（后续并回 requirements）
-          pip install numpy opencv-python onnxruntime rapidocr-onnxruntime shapely pyclipper psutil pyyaml
+          # requirements.txt 鐩墠浠?PySide6/Pillow 涓よ锛汷CR 閾捐ˉ榻愶紙鍚庣画骞跺洖 requirements锛?          pip install numpy opencv-python onnxruntime rapidocr-onnxruntime shapely pyclipper psutil pyyaml
 
       - name: Generate .icns (best effort)
         run: |
@@ -75,7 +63,7 @@ jobs:
         run: |
           set -e
           ADD=""
-          # design 主题资源进包（运行时 THEME_DIR=_internal/design；仓库根也有一份）
+          # design 涓婚璧勬簮杩涘寘锛堣繍琛屾椂 THEME_DIR=_internal/design锛涗粨搴撴牴涔熸湁涓€浠斤級
           for f in theme.qss theme_light.qss theme.generated.qss theme_light.generated.qss; do
             if [ -f "design/$f" ]; then ADD="$ADD --add-data design/$f:design"
             elif [ -f "$f" ]; then ADD="$ADD --add-data $f:design"; fi
@@ -99,19 +87,18 @@ jobs:
             --exclude-module PySide6.QtCharts --exclude-module PySide6.QtDesigner \
             --exclude-module PySide6.QtBluetooth --exclude-module PySide6.QtTest \
             app.py
-          test -d dist/QingshiImage.app || { echo "::error::BUNDLE 未产出 dist/QingshiImage.app"; exit 1; }
+          test -d dist/QingshiImage.app || { echo "::error::BUNDLE 鏈骇鍑?dist/QingshiImage.app"; exit 1; }
 
       - name: Package DMG + SHA256
         run: |
           set -e
-          # UDZO(压缩) DMG；M2 公证后再考虑 create-dmg 带背景图版
-          hdiutil create -volname "QingshiImage" -srcfolder dist/QingshiImage.app -ov -format UDZO dist/QingshiImage-mac-arm64.dmg
+          # UDZO(鍘嬬缉) DMG锛汳2 鍏瘉鍚庡啀鑰冭檻 create-dmg 甯﹁儗鏅浘鐗?          hdiutil create -volname "QingshiImage" -srcfolder dist/QingshiImage.app -ov -format UDZO dist/QingshiImage-mac-arm64.dmg
           cd dist
           shasum -a 256 QingshiImage-mac-arm64.dmg > QingshiImage-mac-arm64.dmg.sha256
           cat QingshiImage-mac-arm64.dmg.sha256
           {
-            echo "未公证说明（M1 零成本阶段不签名不公证；M2 公证后移除本说明）："
-            echo "  安装后首次运行前请执行："
+            echo "鏈叕璇佽鏄庯紙M1 闆舵垚鏈樁娈典笉绛惧悕涓嶅叕璇侊紱M2 鍏瘉鍚庣Щ闄ゆ湰璇存槑锛夛細"
+            echo "  瀹夎鍚庨娆¤繍琛屽墠璇锋墽琛岋細"
             echo "  xattr -dr com.apple.quarantine /Applications/QingshiImage.app"
           } > README-mac.txt
 
