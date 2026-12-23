@@ -1,0 +1,9 @@
+﻿name: diag-hello
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "diag ok" && uname -a
