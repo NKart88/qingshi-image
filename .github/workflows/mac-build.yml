@@ -31,7 +31,7 @@ permissions:
 jobs:
   build-macos-arm64:
     name: Build macOS arm64 .app + DMG
-    runs-on: macos-14            # arm64锛圡1 绯伙級runner锛涘嬁鏀?macos-13锛圛ntel锛?    timeout-minutes: 40
+    runs-on: macos-latest            # arm64锛圡1 绯伙級runner锛涘嬁鏀?macos-13锛圛ntel锛?    timeout-minutes: 40
     steps:
       - name: Checkout
         uses: actions/checkout@v4
