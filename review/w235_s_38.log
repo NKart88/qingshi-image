@@ -1,0 +1,50 @@
+==================== 03 stage03 ====================
+[03] btn='预设（3）▾' hint='已选 3 个预设（多平台导出，文件名带预设后缀）'
+[03] menu real win-rel (386,-29), placed (386,4) logical, k=2.00, menu 1320x2114 px, win 1820x1060
+[03-平台规格预设-菜单展开-深色.png] 3640x2120 294614 bytes OK
+[03b-平台规格预设-单选-深色.png] 3640x2120 340063 bytes OK
+[03] DONE 5.8s
+==================== 08 stage08 ====================
+[08] files: ['轻识好物-01-帆布托特包.jpg', '轻识好物-02-陶瓷马克杯.jpg', '轻识好物-03-无线头戴耳机.jpg', '轻识好物-04-保温随行杯.jpg', '轻识好物-05-轻便运动鞋.jpg', '轻识好物-06-桌面台灯.jpg', '轻识好物-07-落地绿植.jpg', '轻识好物-08-复古相机.jpg', '损坏示例-空文件.png', '损坏示例-非图片.png']
+任务失败 src=C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\_w235_demo\_fail_extra\损坏示例-空文件.png dst=C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\_w235_demo\_run_out\损坏示例-空文件.jpg 阶段=-
+Traceback (most recent call last):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\app.py", line 358, in run
+    result = core.run_job(job=self.job, progress=prog,
+                          should_cancel=should_cancel)
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\core.py", line 3170, in run_job
+    result = compress_to_size(job, progress, should_cancel)
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\core.py", line 1550, in compress_to_size
+    raw_w, raw_h = read_size(job.src)      # 原始尺寸（构造 ffmpeg 裁剪滤镜要用）
+                   ~~~~~~~~~^^^^^^^^^
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\core.py", line 414, in read_size
+    with Image.open(path) as im:
+         ~~~~~~~~~~^^^^^^
+  File "C:\Users\82389\AppData\Roaming\Python\Python314\site-packages\PIL\Image.py", line 3715, in open
+    raise UnidentifiedImageError(msg)
+PIL.UnidentifiedImageError: cannot identify image file 'C:\\Users\\82389\\Documents\\deepseek-harness\\default-workspace\\image-tool\\review\\_w235_demo\\_fail_extra\\损坏示例-空文件.png'
+
+任务失败 src=C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\_w235_demo\_fail_extra\损坏示例-非图片.png dst=C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\_w235_demo\_run_out\损坏示例-非图片.jpg 阶段=-
+Traceback (most recent call last):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\app.py", line 358, in run
+    result = core.run_job(job=self.job, progress=prog,
+                          should_cancel=should_cancel)
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\core.py", line 3170, in run_job
+    result = compress_to_size(job, progress, should_cancel)
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\core.py", line 1550, in compress_to_size
+    raw_w, raw_h = read_size(job.src)      # 原始尺寸（构造 ffmpeg 裁剪滤镜要用）
+                   ~~~~~~~~~^^^^^^^^^
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\core.py", line 414, in read_size
+    with Image.open(path) as im:
+         ~~~~~~~~~~^^^^^^
+  File "C:\Users\82389\AppData\Roaming\Python\Python314\site-packages\PIL\Image.py", line 3715, in open
+    raise UnidentifiedImageError(msg)
+PIL.UnidentifiedImageError: cannot identify image file 'C:\\Users\\82389\\Documents\\deepseek-harness\\default-workspace\\image-tool\\review\\_w235_demo\\_fail_extra\\损坏示例-非图片.png'
+
+[08] batch 0.0s status: {'已跳过': 2, '完成': 8}
+[08] summary visible=False text='成功 8 张 · 跳过 2 张 · 源 584.94 KB → 584.79 KB（省 0%）' bar=100
+[08-结果回执-成功失败清单-深色.png] 3640x2048 209773 bytes OK
+[08b] dialog rel (380,279) k=2.00 size 1200x940
+[08b-导出汇总-成功失败清单-深色.png] 3640x2048 360744 bytes OK
+[08] DONE 6.5s
+
+W235 SHOTS PASS (4/4)

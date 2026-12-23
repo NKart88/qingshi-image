@@ -1,0 +1,10 @@
+platform windows DPR 2.0 screen DPR 2.0
+window geo (94, 123, 1012, 712) frame (101, 123, 998, 705)
+titleBar (0, 0, 1012, 40) PySide6.QtCore.QPoint(0, 0)
+about (812, 3, 46, 34) map PySide6.QtCore.QPoint(812, 3) h 34 w 46
+capsule (728, 4, 76, 32) PySide6.QtCore.QSize(76, 32) map PySide6.QtCore.QPoint(728, 4)
+about style 'QPushButton#titleAboutBtn{background:transparent; color:#4f5869; border:none; border-radius:8px; padding:0 10px; font-si'
+autoFill False flat True
+global 94 123
+grab 2024 1424
+DONE

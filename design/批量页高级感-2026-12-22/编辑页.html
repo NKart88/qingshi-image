@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nkart · 编辑页参数面板家族 统一形态 mock · 浅/深可切（审美决策，非生产代码）</title>
+<style>
+  :root,[data-theme="light"]{
+    --bg-outer:#dfe3ea; --bg-base:#eef0f4; --bg-card:#ffffff; --bg-raise:#f4f6f9;
+    --bg-input:#ffffff; --bg-sunken:#eceef3; --field-bg:#f4f5f7; --bg-sel:#e7ecfc; --bg-ghost:#eef0fd;
+    --fg-strong:#14161c; --fg:#242a35; --fg-2:#4f5869; --fg-muted:#6b7488; --fg-disabled:#aab1be;
+    --brand:#4553d6; --brand-hover:#4d5ade; --brand-ink:#3a48c2; --brand-soft:#eef0fd;
+    --brand-grad-a:#6e7cff; --brand-grad-b:#4655db; --brand-grad-c:#2f37b4; --logo-ink:#1c2438;
+    --line:#e3e6ec; --line-input:#c9cfd9; --line-subtle:#edeff2; --line-hover:#aab2c0;
+    --ok:#116329; --info:#0969da; --r-card:16px; --r-ctl:12px; --r-pill:999px;
+    --sh-sm:0 1px 2px rgba(16,24,40,.05); --sh-md:0 1px 2px rgba(16,24,40,.04), 0 6px 18px rgba(16,24,40,.09);
+    --sh-lg:0 2px 6px rgba(16,24,40,.06), 0 16px 34px rgba(16,24,40,.14); --hero-ring:rgba(69,83,214,.16);
+  }
+  [data-theme="dark"]{
+    --bg-outer:#05070b; --bg-base:#0e1016; --bg-card:#14171e; --bg-raise:#161a22;
+    --bg-input:#1a1f28; --bg-sunken:#0d1016; --field-bg:#1a1f28; --bg-sel:#26306a; --bg-ghost:#1a2246;
+    --fg-strong:#f2f5fa; --fg:#dfe5ef; --fg-2:#aab3c5; --fg-muted:#8b93a7; --fg-disabled:#667085;
+    --brand:#4f5fd6; --brand-hover:#5566e0; --brand-ink:#97a5ff; --brand-soft:#1a2246;
+    --brand-grad-a:#6e7cff; --brand-grad-b:#4655db; --brand-grad-c:#2f37b4; --logo-ink:#eef1f8;
+    --line:#232936; --line-input:#5a6478; --line-subtle:#1e232c; --line-hover:#6b7689;
+    --ok:#3fb950; --info:#6ea8ff; --r-card:12px; --r-ctl:8px; --r-pill:999px;
+    --sh-sm:0 6px 16px rgba(0,0,0,.28); --sh-md:0 10px 22px rgba(0,0,0,.30); --sh-lg:0 16px 34px rgba(0,0,0,.40); --hero-ring:rgba(151,165,255,.16);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg-outer);color:var(--fg);font:14px/1.5 "Segoe UI","Microsoft YaHei",system-ui,sans-serif;
+       display:flex;flex-direction:column;align-items:center;padding:26px;-webkit-font-smoothing:antialiased}
+  .switch{display:flex;gap:4px;background:var(--bg-card);border:1px solid var(--line);padding:4px;border-radius:var(--r-pill);margin-bottom:18px;box-shadow:var(--sh-sm)}
+  .switch button{border:none;background:transparent;color:var(--fg-2);font-size:13px;padding:7px 18px;border-radius:var(--r-pill);cursor:pointer}
+  .switch button.on{background:var(--brand);color:#fff;font-weight:600}
+  .win{width:1280px;background:var(--bg-base);border-radius:16px;overflow:hidden;box-shadow:var(--sh-lg);border:1px solid var(--line)}
+  .topbar{display:flex;align-items:center;gap:12px;padding:12px 20px;border-bottom:1px solid var(--line-subtle);background:var(--bg-card)}
+  .logo{width:30px;height:30px;border-radius:8px;overflow:hidden;flex:none} .logo img{width:100%;height:100%;display:block}
+  .title{font-size:15px;font-weight:600;color:var(--logo-ink)} .wm-n{color:var(--brand);font-weight:800}
+  .nav{margin-left:auto;display:flex;align-items:center;gap:4px;background:var(--bg-sunken);border-radius:var(--r-pill);padding:3px}
+  .nav span{padding:6px 16px;border-radius:var(--r-pill);font-size:13px;color:var(--fg-2);cursor:pointer}
+  .nav span.on{background:var(--brand);color:#fff;font-weight:600}
+  .grid{display:grid;grid-template-columns:150px 1fr 360px;min-height:760px}
+  /* 左工具列表：图标 + 选中态 */
+  .tools{background:var(--bg-card);border-right:1px solid var(--line);padding:12px 10px;display:flex;flex-direction:column;gap:2px}
+  .tool{display:flex;align-items:center;gap:11px;padding:10px 12px;border-radius:var(--r-ctl);font-size:14px;color:var(--fg-2);cursor:pointer}
+  .tool .ti{width:18px;height:18px;color:var(--fg-muted);display:grid;place-items:center}
+  .tool:hover{background:var(--bg-raise);color:var(--fg)}
+  .tool.on{background:var(--brand-soft);color:var(--brand-ink);font-weight:600}
+  .tool.on .ti{color:var(--brand-ink)}
+  /* 画布 */
+  .canvas{background:var(--bg-sunken);display:grid;place-items:center;position:relative}
+  .canvas .ph{width:78%;aspect-ratio:3/2;border-radius:10px;background:linear-gradient(135deg,#2a3350,#1a2030);box-shadow:var(--sh-md);display:grid;place-items:center;color:#6b7488;font-size:13px}
+  /* 右面板：统一 shell */
+  .panel{background:var(--bg-card);border-left:1px solid var(--line);padding:18px 18px 20px;display:flex;flex-direction:column;gap:16px}
+  .pttl{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600;color:var(--fg-strong)}
+  .pttl .info{margin-left:auto;width:18px;height:18px;border-radius:50%;background:var(--bg-raise);color:var(--fg-muted);display:grid;place-items:center;font-size:11px;font-weight:700;cursor:help}
+  .card{background:var(--bg-card);border:1px solid var(--line);border-radius:var(--r-card);padding:16px;box-shadow:var(--sh-sm)}
+  .card.hero{box-shadow:var(--sh-sm), 0 0 0 1px var(--hero-ring)}
+  .grp{font-size:12px;font-weight:700;color:var(--fg-muted);margin:2px 0 10px;letter-spacing:.3px}
+  .field{display:grid;grid-template-columns:72px 1fr auto;align-items:center;gap:12px;margin-bottom:12px}
+  .field:last-child{margin-bottom:0}
+  .lab{font-size:13px;color:var(--fg-2)}
+  .slider{height:6px;border-radius:var(--r-pill);background:var(--bg-sunken);position:relative}
+  .slider .fill{position:absolute;top:0;height:100%;border-radius:var(--r-pill);background:linear-gradient(90deg,var(--brand),var(--brand-hover))}
+  .slider .knob{position:absolute;top:50%;transform:translate(-50%,-50%);width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.35);border:1px solid var(--line)}
+  .num{font-variant-numeric:tabular-nums;font-size:14px;font-weight:600;color:var(--fg-strong);min-width:40px;text-align:right}
+  .num.zero{color:var(--fg-2);font-weight:500}
+  /* 下拉（正确箭头，非黑方块） */
+  .sel{display:flex;align-items:center;justify-content:space-between;background:var(--field-bg);border:1px solid transparent;border-radius:var(--r-ctl);padding:9px 12px;font-size:13px;color:var(--fg);cursor:pointer}
+  .sel:hover{background:var(--bg-sunken)} .sel .cv{color:var(--fg-2)}
+  .inp{background:var(--field-bg);border:1px solid transparent;border-radius:var(--r-ctl);padding:9px 12px;color:var(--fg);font-size:13px;width:100%;font-variant-numeric:tabular-nums}
+  .inp:focus{background:var(--bg-card);border-color:var(--brand-ink);outline:none}
+  .seg{display:flex;background:var(--bg-sunken);border-radius:var(--r-ctl);padding:3px;gap:2px}
+  .seg span{flex:1;text-align:center;padding:7px 0;font-size:13px;border-radius:8px;color:var(--fg-2);cursor:pointer}
+  .seg span.on{background:var(--brand);color:#fff;font-weight:600;box-shadow:0 1px 3px rgba(0,0,0,.18)}
+  .sw{width:40px;height:23px;border-radius:var(--r-pill);background:var(--brand);position:relative;flex:none;cursor:pointer}
+  .sw::after{content:"";position:absolute;right:3px;top:3px;width:17px;height:17px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.2)}
+  .sw.off{background:var(--field-bg);border:1px solid var(--line-input)} .sw.off::after{left:3px;right:auto;background:var(--fg-2)}
+  .swrow{display:grid;grid-template-columns:72px auto 1fr;align-items:center;gap:12px;margin-bottom:12px}
+  .mini{font-size:12px;color:var(--fg-muted)}
+  .reset{margin-left:auto;font-size:13px;color:var(--brand-ink);background:transparent;border:none;cursor:pointer;font-weight:600}
+  .reset:hover{text-decoration:underline}
+  .cta{margin-top:2px;padding:12px;border-radius:var(--r-ctl);border:none;cursor:pointer;background:linear-gradient(180deg,var(--brand-hover),var(--brand));color:#fff;font-size:15px;font-weight:600;box-shadow:0 6px 16px color-mix(in srgb,var(--brand) 40%,transparent)}
+  .swatch{display:flex;align-items:center;gap:10px;background:var(--field-bg);border:1px solid transparent;border-radius:var(--r-ctl);padding:8px 12px;cursor:pointer;font-size:13px;color:var(--fg)}
+  .swatch .sq{width:18px;height:18px;border-radius:5px;border:1px solid var(--line-input)}
+  /* 底栏：分组留缝 */
+  .foot{display:flex;align-items:center;gap:10px;padding:12px 20px;border-top:1px solid var(--line-subtle);background:var(--bg-card)}
+  .fbtn{display:flex;align-items:center;gap:7px;padding:8px 14px;border-radius:var(--r-ctl);border:1px solid var(--line-input);background:var(--bg-card);color:var(--fg-2);font-size:13px;cursor:pointer}
+  .fbtn:hover{color:var(--fg);border-color:var(--line-hover)} .fbtn:disabled{color:var(--fg-disabled);background:var(--bg-raise)}
+  .fbtn .ic{width:15px;height:15px}
+  .fsep{width:1px;height:20px;background:var(--line);margin:0 4px}
+  .fstat{font-size:12px;color:var(--fg-muted);font-variant-numeric:tabular-nums}
+  .save{padding:8px 18px;border-radius:var(--r-ctl);border:none;background:linear-gradient(180deg,var(--brand-hover),var(--brand));color:#fff;font-weight:600;font-size:13px;cursor:pointer;box-shadow:0 4px 12px color-mix(in srgb,var(--brand) 38%,transparent)}
+  .saveas{padding:8px 16px;border-radius:var(--r-ctl);border:1px solid var(--line-input);background:var(--bg-card);color:var(--fg);font-size:13px;cursor:pointer}
+  .note{width:1280px;font-size:12px;color:var(--fg-muted);margin-top:16px;line-height:1.75}
+  .note b{color:var(--fg-2)} .note .k{color:var(--brand-ink)}
+</style>
+</head>
+<body>
+  <div class="switch"><button id="bl" class="on" onclick="setT('light')">浅色（主）</button><button id="bd" onclick="setT('dark')">深色</button></div>
+
+<div class="win">
+  <div class="topbar">
+    <div class="logo"><img src="../wireframes/nkart-icon.png" alt="N"></div>
+    <div class="title"><span class="wm-n">N</span>kart <span style="color:var(--fg-muted);font-weight:400;font-size:13px">· demo1.png</span></div>
+    <div class="nav"><span>看图</span><span class="on">编辑</span><span>关于</span></div>
+  </div>
+  <div class="grid">
+    <div class="tools">
+      <div class="tool"><span class="ti"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2v14a2 2 0 002 2h14"/><path d="M2 6h14a2 2 0 012 2v14"/></svg></span>裁剪</div>
+      <div class="tool"><span class="ti"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12a9 9 0 11-3-6.7"/><path d="M21 3v6h-6"/></svg></span>旋转 / 翻转</div>
+      <div class="tool on"><span class="ti"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 3v18"/></svg></span>调色</div>
+      <div class="tool"><span class="ti"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 11l-6 6v3h3l6-6"/><path d="M22 2l-9 9"/></svg></span>画笔</div>
+      <div class="tool"><span class="ti"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></span>马赛克</div>
+      <div class="tool"><span class="ti"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8" opacity=".5"/><circle cx="12" cy="12" r="4"/></svg></span>模糊涂抹</div>
+      <div class="tool"><span class="ti"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7V5h16v2"/><path d="M12 5v14"/><path d="M9 19h6"/></svg></span>文字</div>
+      <div class="tool"><span class="ti"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="2"/></svg></span>形状</div>
+    </div>
+
+    <div class="canvas"><div class="ph">画布 · 拖动实时预览</div></div>
+
+    <!-- 统一 shell：以「调色」为例（hero 卡 + 分组 + 数值列 + 渐变滑杆 + ⓘ 说明 + ghost 重置） -->
+    <div class="panel">
+      <div class="pttl">调色 <span class="info" title="范围 −100~100；双击滑杆归零；拖动实时预览，松手记一步撤销。">i</span></div>
+      <div class="card hero">
+        <div class="grp">影调</div>
+        <div class="field"><span class="lab">亮度</span><div class="slider"><div class="fill" style="left:50%;width:18%"></div><div class="knob" style="left:68%"></div></div><span class="num">+18</span></div>
+        <div class="field"><span class="lab">对比度</span><div class="slider"><div class="fill" style="left:44%;width:6%"></div><div class="knob" style="left:44%"></div></div><span class="num">−12</span></div>
+        <div class="field"><span class="lab">高光</span><div class="slider"><div class="fill" style="left:50%;width:0"></div><div class="knob" style="left:50%"></div></div><span class="num zero">0</span></div>
+        <div class="field"><span class="lab">阴影</span><div class="slider"><div class="fill" style="left:50%;width:10%"></div><div class="knob" style="left:60%"></div></div><span class="num">+10</span></div>
+      </div>
+      <div class="card">
+        <div class="grp">色彩</div>
+        <div class="field"><span class="lab">饱和度</span><div class="slider"><div class="fill" style="left:50%;width:8%"></div><div class="knob" style="left:58%"></div></div><span class="num">+8</span></div>
+        <div class="field"><span class="lab">色温</span><div class="slider"><div class="fill" style="left:42%;width:8%"></div><div class="knob" style="left:42%"></div></div><span class="num">−16</span></div>
+        <div class="field"><span class="lab">色调</span><div class="slider"><div class="fill" style="left:50%;width:0"></div><div class="knob" style="left:50%"></div></div><span class="num zero">0</span></div>
+      </div>
+      <div class="card">
+        <div class="grp">细节</div>
+        <div class="field"><span class="lab">锐度</span><div class="slider"><div class="fill" style="left:50%;width:14%"></div><div class="knob" style="left:64%"></div></div><span class="num">+14</span></div>
+        <div style="display:flex;align-items:center"><span class="mini">拖动实时预览，松手记一步撤销</span><button class="reset">重置全部</button></div>
+      </div>
+    </div>
+  </div>
+  <!-- 底栏：撤销/重做留缝、保存/另存为留缝、状态分离 -->
+  <div class="foot">
+    <button class="fbtn"><span class="ic">↶</span>撤销</button>
+    <button class="fbtn" disabled><span class="ic">↷</span>重做</button>
+    <span class="fsep"></span>
+    <span class="fstat">已做 3 步 · 当前：调色</span>
+    <span style="margin-left:auto"></span>
+    <button class="fbtn">对比原图</button>
+    <span class="fsep"></span>
+    <button class="save">保存</button>
+    <button class="saveas">另存为…</button>
+  </div>
+</div>
+
+<!-- 第二块：以「裁剪」为例证明同一 shell 推广（正确箭头下拉 + ⓘ + 渐变主 CTA） -->
+<div class="win" style="margin-top:24px">
+  <div class="topbar">
+    <div class="logo"><img src="../wireframes/nkart-icon.png" alt="N"></div>
+    <div class="title"><span class="wm-n">N</span>kart <span style="color:var(--fg-muted);font-weight:400;font-size:13px">· demo1.png</span></div>
+    <div class="nav"><span>看图</span><span class="on">编辑</span><span>关于</span></div>
+  </div>
+  <div class="grid" style="min-height:520px">
+    <div class="tools">
+      <div class="tool on"><span class="ti"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2v14a2 2 0 002 2h14"/><path d="M2 6h14a2 2 0 012 2v14"/></svg></span>裁剪</div>
+      <div class="tool"><span class="ti"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12a9 9 0 11-3-6.7"/><path d="M21 3v6h-6"/></svg></span>旋转 / 翻转</div>
+      <div class="tool"><span class="ti"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 3v18"/></svg></span>调色</div>
+      <div class="tool"><span class="ti"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 11l-6 6v3h3l6-6"/><path d="M22 2l-9 9"/></svg></span>画笔</div>
+      <div class="tool"><span class="ti"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></span>马赛克</div>
+      <div class="tool"><span class="ti"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8" opacity=".5"/><circle cx="12" cy="12" r="4"/></svg></span>模糊涂抹</div>
+      <div class="tool"><span class="ti"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7V5h16v2"/><path d="M12 5v14"/><path d="M9 19h6"/></svg></span>文字</div>
+      <div class="tool"><span class="ti"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="2"/></svg></span>形状</div>
+    </div>
+    <div class="canvas"><div class="ph">画布 · 框选裁剪区</div></div>
+    <div class="panel">
+      <div class="pttl">裁剪 <span class="info" title="在画布上框选区域，拖动 8 个手柄调整；回车应用，Esc 取消，双击适应窗口。">i</span></div>
+      <div class="card">
+        <div class="field"><span class="lab">比例</span>
+          <div class="sel" style="grid-column:2/4"><span>自由</span><span class="cv"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span></div></div>
+        <div class="field"><span class="lab">预设</span>
+          <div class="seg" style="grid-column:2/4"><span>自由</span><span class="on">16:9</span><span>4:3</span><span>1:1</span></div></div>
+        <div class="field"><span class="lab">宽</span><input class="inp" value="1920"></div>
+        <div class="field"><span class="lab">高</span><input class="inp" value="1080"></div>
+      </div>
+      <button class="cta">应用裁剪（回车）</button>
+      <span class="mini" style="text-align:center">回车应用 · Esc 取消 · 双击适应窗口</span>
+    </div>
+  </div>
+</div>
+
+<div class="note"><b>编辑页参数面板家族统一形态：</b>8 个面板共用一套 shell ——
+  标题只留名词、操作说明收进 <span class="k">ⓘ tooltip</span>；滑杆统一为<span class="k">细槽 + 渐变填充段 + 白圆钮 + 等宽数值</span>（双极从中心锚定）；
+  下拉/步进用<span class="k">正常 chevron</span>（修黑方块）；主作用按钮统一<span class="k">渐变实心 #primary</span>；次级动作降级为<span class="k">ghost 文字按钮</span>；
+  左工具列表加<span class="k">图标 + 选中 brand-soft 态</span>；底栏撤销/重做、保存/另存为<span class="k">分组留缝</span>不再粘连。
+  与批量页、#W174 调色/文字同一套设计语言。点「深色」看同结构深色版。</div>
+<script>
+  function setT(t){document.documentElement.setAttribute('data-theme',t);
+    document.getElementById('bl').classList.toggle('on',t==='light');
+    document.getElementById('bd').classList.toggle('on',t==='dark');}
+  var q=new URLSearchParams(location.search).get('t'); if(q==='dark') setT('dark');
+</script>
+</body>
+</html>

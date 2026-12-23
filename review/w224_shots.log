@@ -1,0 +1,23 @@
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+[w224-看图-746-浅.png] 746x900 39938 bytes OK
+[w224-看图-1280-浅.png] 1280x900 54582 bytes OK
+[w224-看图-1920-浅.png] 1920x900 58614 bytes OK
+[w224-编辑-746-浅.png] 746x900 54161 bytes OK
+[w224-编辑-1280-浅.png] 1280x900 69813 bytes OK
+[w224-编辑-1920-浅.png] 1920x900 73305 bytes OK
+[w224-浮条-浅.png] 1280x900 76542 bytes OK
+[W224-浅] 746/1280/1920 看图+编辑态、浮条截图 OK
+[w224-看图-746-深.png] 746x900 40490 bytes OK
+[w224-看图-1280-深.png] 1280x900 56649 bytes OK
+[w224-看图-1920-深.png] 1920x900 60836 bytes OK
+[w224-编辑-746-深.png] 746x900 54583 bytes OK
+[w224-编辑-1280-深.png] 1280x900 70382 bytes OK
+[w224-编辑-1920-深.png] 1920x900 73781 bytes OK
+[w224-浮条-深.png] 1280x900 77186 bytes OK
+[W224-深] 746/1280/1920 看图+编辑态、浮条截图 OK
+W224SHOTS PASS (14/14)

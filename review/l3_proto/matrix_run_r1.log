@@ -1,0 +1,220 @@
+﻿C:\Python314\python.exe : [ WARN:0@6.089] global loadsave.cpp:1108 imwrite_ Unsupported depth image for selected encode
+r is fallbacked to CV_8U.
+所在位置 行:1 字符: 235
++ ... _BITS='64'; C:\Python314\python.exe -X utf8 review\l3_proto\l3_matrix ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([ WARN:0@6.089]...acked to CV_8U.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[ WARN:0@10.341] global loadsave.cpp:1674 imencodeWithMetadata Unsupported depth image for selected encoder is fallback
+ed to CV_8U.
+== ENV ==
+blind_watermark 0.4.4 opencv 5.1.0 numpy 2.5.1 pywt 1.8.0 PIL 12.3.0
+payload layout: salt16|fp32|crc8|ver8, passwords: 0x5a17 0x9e3b
+
+Welcome to use blind-watermark, version = 0.4.4
+Make sure the version is the same when encode and decode
+Your star means a lot: https://github.com/guofei9987/blind_watermark
+This message only show once. To close it: `blind_watermark.bw_notes.close()`
+            
+[EMBED] imgA_电商全景_2448.png psnr=39.82dB shape=(1048, 2448, 3)
+[SELF-CHECK] imgA_电商全景_2448.png clean bits ok 64/64
+[ATTACK] imgA_电商全景_2448.png jpeg_q75 direct success=1 biterr=0 psnr=35.74dB
+[ATTACK] imgA_电商全景_2448.png jpeg_q50 direct success=1 biterr=0 psnr=33.26dB
+[ATTACK] imgA_电商全景_2448.png crop10 direct success=0 biterr=29 psnr=99.00dB
+[ATTACK] imgA_电商全景_2448.png rot_p2 direct success=0 biterr=38 psnr=10.85dB
+[ATTACK] imgA_电商全景_2448.png rot_m2 direct success=0 biterr=39 psnr=10.84dB
+[ATTACK] imgA_电商全景_2448.png scale50 direct success=1 biterr=0 psnr=24.69dB
+[ATTACK] imgA_电商全景_2448.png noise_g5 direct success=1 biterr=0 psnr=35.27dB
+[ATTACK] imgA_电商全景_2448.png screenshot direct success=1 biterr=0 psnr=26.82dB
+[ORB-DEBUG] exception error: OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.simd_helpers.hpp:98: error: (-15:Bad number of channels) in function '__cdecl cv::impl::`anonymous-namespace'::CvtHelper<struct cv::impl::`anonymous namespace'::Set<3,4,-1>,struct cv::impl::A0x36e177f1::Set<1,-1,-1>,struct cv::impl::A0x36e177f1::Set<0,2,5>,4>::CvtHelper(const class cv::_InputArray &,const class cv::_OutputArray &,int)'
+> Invalid number of channels in input image:
+>     'VScn::contains(scn)'
+> where
+>     'scn' is 1
+; shapes=(943, 2203, 3)/(1048, 2448, 3)
+[ORB] imgA_电商全景_2448.png crop10 registration FAILED
+[ORB-DEBUG] exception error: OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.simd_helpers.hpp:98: error: (-15:Bad number of channels) in function '__cdecl cv::impl::`anonymous-namespace'::CvtHelper<struct cv::impl::`anonymous namespace'::Set<3,4,-1>,struct cv::impl::A0x36e177f1::Set<1,-1,-1>,struct cv::impl::A0x36e177f1::Set<0,2,5>,4>::CvtHelper(const class cv::_InputArray &,const class cv::_OutputArray &,int)'
+> Invalid number of channels in input image:
+>     'VScn::contains(scn)'
+> where
+>     'scn' is 1
+; shapes=(1048, 2448, 3)/(1048, 2448, 3)
+[ORB] imgA_电商全景_2448.png rot_p2 registration FAILED
+[ORB-DEBUG] exception error: OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.simd_helpers.hpp:98: error: (-15:Bad number of channels) in function '__cdecl cv::impl::`anonymous-namespace'::CvtHelper<struct cv::impl::`anonymous namespace'::Set<3,4,-1>,struct cv::impl::A0x36e177f1::Set<1,-1,-1>,struct cv::impl::A0x36e177f1::Set<0,2,5>,4>::CvtHelper(const class cv::_InputArray &,const class cv::_OutputArray &,int)'
+> Invalid number of channels in input image:
+>     'VScn::contains(scn)'
+> where
+>     'scn' is 1
+; shapes=(1048, 2448, 3)/(1048, 2448, 3)
+[ORB] imgA_电商全景_2448.png rot_m2 registration FAILED
+[ORB-DEBUG] exception error: OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.simd_helpers.hpp:98: error: (-15:Bad number of channels) in function '__cdecl cv::impl::`anonymous-namespace'::CvtHelper<struct cv::impl::`anonymous namespace'::Set<3,4,-1>,struct cv::impl::A0x36e177f1::Set<1,-1,-1>,struct cv::impl::A0x36e177f1::Set<0,2,5>,4>::CvtHelper(const class cv::_InputArray &,const class cv::_OutputArray &,int)'
+> Invalid number of channels in input image:
+>     'VScn::contains(scn)'
+> where
+>     'scn' is 1
+; shapes=(1048, 2448, 3)/(1048, 2448, 3)
+[ORB] imgA_电商全景_2448.png scale50 registration FAILED
+[EMBED] imgB_电商块_2400.png psnr=38.24dB shape=(2400, 2400, 3)
+[SELF-CHECK] imgB_电商块_2400.png clean bits ok 64/64
+[ATTACK] imgB_电商块_2400.png jpeg_q75 direct success=1 biterr=0 psnr=38.27dB
+[ATTACK] imgB_电商块_2400.png jpeg_q50 direct success=1 biterr=0 psnr=36.69dB
+[ATTACK] imgB_电商块_2400.png crop10 direct success=0 biterr=34 psnr=99.00dB
+[ATTACK] imgB_电商块_2400.png rot_p2 direct success=0 biterr=27 psnr=15.50dB
+[ATTACK] imgB_电商块_2400.png rot_m2 direct success=0 biterr=31 psnr=15.31dB
+[ATTACK] imgB_电商块_2400.png scale50 direct success=1 biterr=0 psnr=37.39dB
+[ATTACK] imgB_电商块_2400.png noise_g5 direct success=1 biterr=0 psnr=34.29dB
+[ATTACK] imgB_电商块_2400.png screenshot direct success=1 biterr=0 psnr=35.47dB
+[ORB-DEBUG] exception error: OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.simd_helpers.hpp:98: error: (-15:Bad number of channels) in function '__cdecl cv::impl::`anonymous-namespace'::CvtHelper<struct cv::impl::`anonymous namespace'::Set<3,4,-1>,struct cv::impl::A0x36e177f1::Set<1,-1,-1>,struct cv::impl::A0x36e177f1::Set<0,2,5>,4>::CvtHelper(const class cv::_InputArray &,const class cv::_OutputArray &,int)'
+> Invalid number of channels in input image:
+>     'VScn::contains(scn)'
+> where
+>     'scn' is 1
+; shapes=(2160, 2160, 3)/(2400, 2400, 3)
+[ORB] imgB_电商块_2400.png crop10 registration FAILED
+[ORB-DEBUG] exception error: OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.simd_helpers.hpp:98: error: (-15:Bad number of channels) in function '__cdecl cv::impl::`anonymous-namespace'::CvtHelper<struct cv::impl::`anonymous namespace'::Set<3,4,-1>,struct cv::impl::A0x36e177f1::Set<1,-1,-1>,struct cv::impl::A0x36e177f1::Set<0,2,5>,4>::CvtHelper(const class cv::_InputArray &,const class cv::_OutputArray &,int)'
+> Invalid number of channels in input image:
+>     'VScn::contains(scn)'
+> where
+>     'scn' is 1
+; shapes=(2400, 2400, 3)/(2400, 2400, 3)
+[ORB] imgB_电商块_2400.png rot_p2 registration FAILED
+[ORB-DEBUG] exception error: OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.simd_helpers.hpp:98: error: (-15:Bad number of channels) in function '__cdecl cv::impl::`anonymous-namespace'::CvtHelper<struct cv::impl::`anonymous namespace'::Set<3,4,-1>,struct cv::impl::A0x36e177f1::Set<1,-1,-1>,struct cv::impl::A0x36e177f1::Set<0,2,5>,4>::CvtHelper(const class cv::_InputArray &,const class cv::_OutputArray &,int)'
+> Invalid number of channels in input image:
+>     'VScn::contains(scn)'
+> where
+>     'scn' is 1
+; shapes=(2400, 2400, 3)/(2400, 2400, 3)
+[ORB] imgB_电商块_2400.png rot_m2 registration FAILED
+[ORB-DEBUG] exception error: OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.simd_helpers.hpp:98: error: (-15:Bad number of channels) in function '__cdecl cv::impl::`anonymous-namespace'::CvtHelper<struct cv::impl::`anonymous namespace'::Set<3,4,-1>,struct cv::impl::A0x36e177f1::Set<1,-1,-1>,struct cv::impl::A0x36e177f1::Set<0,2,5>,4>::CvtHelper(const class cv::_InputArray &,const class cv::_OutputArray &,int)'
+> Invalid number of channels in input image:
+>     'VScn::contains(scn)'
+> where
+>     'scn' is 1
+; shapes=(2400, 2400, 3)/(2400, 2400, 3)
+[ORB] imgB_电商块_2400.png scale50 registration FAILED
+[EMBED] imgC_电商块_2400b.png psnr=39.26dB shape=(2400, 2400, 3)
+[SELF-CHECK] imgC_电商块_2400b.png clean bits ok 64/64
+[ATTACK] imgC_电商块_2400b.png jpeg_q75 direct success=1 biterr=0 psnr=36.35dB
+[ATTACK] imgC_电商块_2400b.png jpeg_q50 direct success=1 biterr=0 psnr=34.46dB
+[ATTACK] imgC_电商块_2400b.png crop10 direct success=0 biterr=38 psnr=99.00dB
+[ATTACK] imgC_电商块_2400b.png rot_p2 direct success=0 biterr=30 psnr=13.72dB
+[ATTACK] imgC_电商块_2400b.png rot_m2 direct success=0 biterr=24 psnr=13.50dB
+[ATTACK] imgC_电商块_2400b.png scale50 direct success=1 biterr=0 psnr=31.78dB
+[ATTACK] imgC_电商块_2400b.png noise_g5 direct success=1 biterr=0 psnr=34.82dB
+[ATTACK] imgC_电商块_2400b.png screenshot direct success=1 biterr=0 psnr=32.12dB
+[ORB-DEBUG] exception error: OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.simd_helpers.hpp:98: error: (-15:Bad number of channels) in function '__cdecl cv::impl::`anonymous-namespace'::CvtHelper<struct cv::impl::`anonymous namespace'::Set<3,4,-1>,struct cv::impl::A0x36e177f1::Set<1,-1,-1>,struct cv::impl::A0x36e177f1::Set<0,2,5>,4>::CvtHelper(const class cv::_InputArray &,const class cv::_OutputArray &,int)'
+> Invalid number of channels in input image:
+>     'VScn::contains(scn)'
+> where
+>     'scn' is 1
+; shapes=(2160, 2160, 3)/(2400, 2400, 3)
+[ORB] imgC_电商块_2400b.png crop10 registration FAILED
+[ORB-DEBUG] exception error: OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.simd_helpers.hpp:98: error: (-15:Bad number of channels) in function '__cdecl cv::impl::`anonymous-namespace'::CvtHelper<struct cv::impl::`anonymous namespace'::Set<3,4,-1>,struct cv::impl::A0x36e177f1::Set<1,-1,-1>,struct cv::impl::A0x36e177f1::Set<0,2,5>,4>::CvtHelper(const class cv::_InputArray &,const class cv::_OutputArray &,int)'
+> Invalid number of channels in input image:
+>     'VScn::contains(scn)'
+> where
+>     'scn' is 1
+; shapes=(2400, 2400, 3)/(2400, 2400, 3)
+[ORB] imgC_电商块_2400b.png rot_p2 registration FAILED
+[ORB-DEBUG] exception error: OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.simd_helpers.hpp:98: error: (-15:Bad number of channels) in function '__cdecl cv::impl::`anonymous-namespace'::CvtHelper<struct cv::impl::`anonymous namespace'::Set<3,4,-1>,struct cv::impl::A0x36e177f1::Set<1,-1,-1>,struct cv::impl::A0x36e177f1::Set<0,2,5>,4>::CvtHelper(const class cv::_InputArray &,const class cv::_OutputArray &,int)'
+> Invalid number of channels in input image:
+>     'VScn::contains(scn)'
+> where
+>     'scn' is 1
+; shapes=(2400, 2400, 3)/(2400, 2400, 3)
+[ORB] imgC_电商块_2400b.png rot_m2 registration FAILED
+[ORB-DEBUG] exception error: OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.simd_helpers.hpp:98: error: (-15:Bad number of channels) in function '__cdecl cv::impl::`anonymous-namespace'::CvtHelper<struct cv::impl::`anonymous namespace'::Set<3,4,-1>,struct cv::impl::A0x36e177f1::Set<1,-1,-1>,struct cv::impl::A0x36e177f1::Set<0,2,5>,4>::CvtHelper(const class cv::_InputArray &,const class cv::_OutputArray &,int)'
+> Invalid number of channels in input image:
+>     'VScn::contains(scn)'
+> where
+>     'scn' is 1
+; shapes=(2400, 2400, 3)/(2400, 2400, 3)
+[ORB] imgC_电商块_2400b.png scale50 registration FAILED
+[EMBED] imgD_渐变底_2000.png psnr=36.90dB shape=(1400, 2000, 3)
+[SELF-CHECK] imgD_渐变底_2000.png clean bits ok 64/64
+[ATTACK] imgD_渐变底_2000.png jpeg_q75 direct success=1 biterr=0 psnr=38.39dB
+[ATTACK] imgD_渐变底_2000.png jpeg_q50 direct success=1 biterr=0 psnr=36.83dB
+[ATTACK] imgD_渐变底_2000.png crop10 direct success=0 biterr=39 psnr=99.00dB
+[ATTACK] imgD_渐变底_2000.png rot_p2 direct success=0 biterr=29 psnr=18.41dB
+[ATTACK] imgD_渐变底_2000.png rot_m2 direct success=0 biterr=31 psnr=18.51dB
+[ATTACK] imgD_渐变底_2000.png scale50 direct success=1 biterr=0 psnr=35.12dB
+[ATTACK] imgD_渐变底_2000.png noise_g5 direct success=1 biterr=0 psnr=34.31dB
+[ATTACK] imgD_渐变底_2000.png screenshot direct success=1 biterr=0 psnr=34.02dB
+[ORB-DEBUG] exception error: OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.simd_helpers.hpp:98: error: (-15:Bad number of channels) in function '__cdecl cv::impl::`anonymous-namespace'::CvtHelper<struct cv::impl::`anonymous namespace'::Set<3,4,-1>,struct cv::impl::A0x36e177f1::Set<1,-1,-1>,struct cv::impl::A0x36e177f1::Set<0,2,5>,4>::CvtHelper(const class cv::_InputArray &,const class cv::_OutputArray &,int)'
+> Invalid number of channels in input image:
+>     'VScn::contains(scn)'
+> where
+>     'scn' is 1
+; shapes=(1260, 1800, 3)/(1400, 2000, 3)
+[ORB] imgD_渐变底_2000.png crop10 registration FAILED
+[ORB-DEBUG] exception error: OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.simd_helpers.hpp:98: error: (-15:Bad number of channels) in function '__cdecl cv::impl::`anonymous-namespace'::CvtHelper<struct cv::impl::`anonymous namespace'::Set<3,4,-1>,struct cv::impl::A0x36e177f1::Set<1,-1,-1>,struct cv::impl::A0x36e177f1::Set<0,2,5>,4>::CvtHelper(const class cv::_InputArray &,const class cv::_OutputArray &,int)'
+> Invalid number of channels in input image:
+>     'VScn::contains(scn)'
+> where
+>     'scn' is 1
+; shapes=(1400, 2000, 3)/(1400, 2000, 3)
+[ORB] imgD_渐变底_2000.png rot_p2 registration FAILED
+[ORB-DEBUG] exception error: OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.simd_helpers.hpp:98: error: (-15:Bad number of channels) in function '__cdecl cv::impl::`anonymous-namespace'::CvtHelper<struct cv::impl::`anonymous namespace'::Set<3,4,-1>,struct cv::impl::A0x36e177f1::Set<1,-1,-1>,struct cv::impl::A0x36e177f1::Set<0,2,5>,4>::CvtHelper(const class cv::_InputArray &,const class cv::_OutputArray &,int)'
+> Invalid number of channels in input image:
+>     'VScn::contains(scn)'
+> where
+>     'scn' is 1
+; shapes=(1400, 2000, 3)/(1400, 2000, 3)
+[ORB] imgD_渐变底_2000.png rot_m2 registration FAILED
+[ORB-DEBUG] exception error: OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.simd_helpers.hpp:98: error: (-15:Bad number of channels) in function '__cdecl cv::impl::`anonymous-namespace'::CvtHelper<struct cv::impl::`anonymous namespace'::Set<3,4,-1>,struct cv::impl::A0x36e177f1::Set<1,-1,-1>,struct cv::impl::A0x36e177f1::Set<0,2,5>,4>::CvtHelper(const class cv::_InputArray &,const class cv::_OutputArray &,int)'
+> Invalid number of channels in input image:
+>     'VScn::contains(scn)'
+> where
+>     'scn' is 1
+; shapes=(1400, 2000, 3)/(1400, 2000, 3)
+[ORB] imgD_渐变底_2000.png scale50 registration FAILED
+[EMBED] imgE_纯色底_2000.png psnr=38.86dB shape=(2000, 2000, 3)
+[SELF-CHECK] imgE_纯色底_2000.png clean bits ok 64/64
+[ATTACK] imgE_纯色底_2000.png jpeg_q75 direct success=1 biterr=0 psnr=41.72dB
+[ATTACK] imgE_纯色底_2000.png jpeg_q50 direct success=0 biterr=4 psnr=39.75dB
+[ATTACK] imgE_纯色底_2000.png crop10 direct success=0 biterr=28 psnr=99.00dB
+[ATTACK] imgE_纯色底_2000.png rot_p2 direct success=0 biterr=19 psnr=15.15dB
+[ATTACK] imgE_纯色底_2000.png rot_m2 direct success=0 biterr=22 psnr=15.15dB
+[ATTACK] imgE_纯色底_2000.png scale50 direct success=1 biterr=0 psnr=32.77dB
+[ATTACK] imgE_纯色底_2000.png noise_g5 direct success=1 biterr=0 psnr=35.39dB
+[ATTACK] imgE_纯色底_2000.png screenshot direct success=0 biterr=6 psnr=34.07dB
+[ORB-DEBUG] exception error: OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.simd_helpers.hpp:98: error: (-15:Bad number of channels) in function '__cdecl cv::impl::`anonymous-namespace'::CvtHelper<struct cv::impl::`anonymous namespace'::Set<3,4,-1>,struct cv::impl::A0x36e177f1::Set<1,-1,-1>,struct cv::impl::A0x36e177f1::Set<0,2,5>,4>::CvtHelper(const class cv::_InputArray &,const class cv::_OutputArray &,int)'
+> Invalid number of channels in input image:
+>     'VScn::contains(scn)'
+> where
+>     'scn' is 1
+; shapes=(1800, 1800, 3)/(2000, 2000, 3)
+[ORB] imgE_纯色底_2000.png crop10 registration FAILED
+[ORB-DEBUG] exception error: OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.simd_helpers.hpp:98: error: (-15:Bad number of channels) in function '__cdecl cv::impl::`anonymous-namespace'::CvtHelper<struct cv::impl::`anonymous namespace'::Set<3,4,-1>,struct cv::impl::A0x36e177f1::Set<1,-1,-1>,struct cv::impl::A0x36e177f1::Set<0,2,5>,4>::CvtHelper(const class cv::_InputArray &,const class cv::_OutputArray &,int)'
+> Invalid number of channels in input image:
+>     'VScn::contains(scn)'
+> where
+>     'scn' is 1
+; shapes=(2000, 2000, 3)/(2000, 2000, 3)
+[ORB] imgE_纯色底_2000.png rot_p2 registration FAILED
+[ORB-DEBUG] exception error: OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.simd_helpers.hpp:98: error: (-15:Bad number of channels) in function '__cdecl cv::impl::`anonymous-namespace'::CvtHelper<struct cv::impl::`anonymous namespace'::Set<3,4,-1>,struct cv::impl::A0x36e177f1::Set<1,-1,-1>,struct cv::impl::A0x36e177f1::Set<0,2,5>,4>::CvtHelper(const class cv::_InputArray &,const class cv::_OutputArray &,int)'
+> Invalid number of channels in input image:
+>     'VScn::contains(scn)'
+> where
+>     'scn' is 1
+; shapes=(2000, 2000, 3)/(2000, 2000, 3)
+[ORB] imgE_纯色底_2000.png rot_m2 registration FAILED
+[ORB-DEBUG] exception error: OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.simd_helpers.hpp:98: error: (-15:Bad number of channels) in function '__cdecl cv::impl::`anonymous-namespace'::CvtHelper<struct cv::impl::`anonymous namespace'::Set<3,4,-1>,struct cv::impl::A0x36e177f1::Set<1,-1,-1>,struct cv::impl::A0x36e177f1::Set<0,2,5>,4>::CvtHelper(const class cv::_InputArray &,const class cv::_OutputArray &,int)'
+> Invalid number of channels in input image:
+>     'VScn::contains(scn)'
+> where
+>     'scn' is 1
+; shapes=(2000, 2000, 3)/(2000, 2000, 3)
+[ORB] imgE_纯色底_2000.png scale50 registration FAILED
+== SUMMARY ==
+images=5 pairs_direct=40 ok_direct=23 composite_direct=57.5%
+pairs_orb=20 ok_orb=0 composite_hybrid=45.0%
+embed_psnr imgA_电商全景_2448.png 39.82dB
+embed_psnr imgB_电商块_2400.png 38.24dB
+embed_psnr imgC_电商块_2400b.png 39.26dB
+embed_psnr imgD_渐变底_2000.png 36.90dB
+embed_psnr imgE_纯色底_2000.png 38.86dB
+VERDICT(composite_direct>=95% and embed_psnr>=36dB): FAIL
+elapsed 424.4s
+CSV written: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\l3_proto\matrix_results_64bit.csv

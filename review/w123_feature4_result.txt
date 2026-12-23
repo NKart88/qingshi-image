@@ -1,0 +1,18 @@
+W123-④ 回归结果（旧实现判红 / 新实现判绿）
+  PASS  旧实现判红：706945e viewer.py 无 _OpenThread / wait_loaded（同步 open）  (706945e 源码 79823 字符)
+  PASS  旧实现判红：同步解码阻塞 >= 200ms  (旧阻塞 278.1 ms)
+  PASS  新 open() 立即返回 < 50ms  (0.37 ms)
+  PASS  wait_loaded 后画布有图
+  PASS  画布尺寸 = 4200×3000  (4200×3000)
+  PASS  信息面板已填
+  PASS  wait_loaded 后 path = 小图  (C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\_w123_small.png)
+  PASS  过期大图结果被丢弃：仍显示小图 320×240  (path=_w123_small.png size=320×240)
+  PASS  _on_open_loaded 含 gen 校验
+  PASS  缓存已建立  (cache=820×351)
+  PASS  新实现稳态重绘不重建变换层（5 次 grab 调 _transformed 0 次）  (调用 0 次)
+  PASS  新实现判绿：< 30ms/帧  (新 1.2 ms/帧)
+  INFO  旧 drawImage 平滑缩放 3.1 ms/帧，新 1.2 ms/帧
+  PASS  旧实现判红（旋转态）：每帧 > 30ms  (旧 169.9 ms/帧)
+  PASS  新实现判绿（旋转态）：< 30ms/帧  (新 1.0 ms/帧（提速 170×）)
+
+结果：FAILS=0  PASS

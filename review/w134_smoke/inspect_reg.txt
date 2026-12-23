@@ -1,0 +1,14 @@
+ROOT SUBKEYS: .jpg, .png, Applications, NkartImageEditor.jpg, NkartImageEditor.png
+KEY .png\OpenWithProgids
+KEY .jpg\OpenWithProgids
+MISSING .jpeg\OpenWithProgids
+KEY NkartImageEditor.png
+  SUBKEY DefaultIcon
+  SUBKEY shell
+KEY NkartImageEditor.png\DefaultIcon
+KEY NkartImageEditor.png\shell\open\command
+KEY Applications\NkartImageEditor.exe
+  SUBKEY shell
+  SUBKEY SupportedTypes
+KEY Applications\NkartImageEditor.exe\SupportedTypes
+KEY Applications\NkartImageEditor.exe\shell\open\command

@@ -1,0 +1,20 @@
+W123 1.3.3 双 sha（2026-12-19，含 ⑥ 内存并发 release 修复后重建）
+【为什么不写进 dist】用户实例仍在跑（PID 30060），dist\NkartImageEditor 被占用——按指示不杀进程、不覆盖它占用的目录。
+本轮产物落在独立目录 dist_w123\，安装包由
+  ISCC.exe /DSourceDir=dist_w123\NkartImageEditor /Odist_w123 installer.iss
+生成到同目录（ISCC 的 /O 必须写成紧贴形式 /Odist_w123，分开写会被当成第二个脚本名）。
+
+exe   dist_w123\NkartImageEditor\NkartImageEditor.exe = 8247c0b934604513ee59df4e53a5bbe46a6c82c92d4fb29a17b61be3b9151580 (6327872 B)
+setup dist_w123\NkartSetup.exe                          = 8ae61c64877957fb45361062b1545611bf6032d516fac856bc898fbba4a59dd0 (48473384 B)
+
+【线上包未动，保留 W121 1.3.1】
+exe   dist\NkartImageEditor\NkartImageEditor.exe = 3bd82aa2c366b3bae4f520fe47afca5d91d77f7f4029200501b28ee5447be317 (6273779 B)
+setup dist\NkartSetup.exe                          = 90a8ce5f16d8f16a0b47b7e607ed49c2bd8ec0cc6ba6bc348396f4ebf199c9fa (48418780 B)
+
+【依据】
+- 打包：python -m PyInstaller --noconfirm --clean --distpath dist_w123 --workpath build_w123 image_tool.spec（EXIT=0，review\w123_pyi.log）
+- 安装包：ISCC EXIT=0（review\w123_iscc.log）；installer.iss AppVer=1.3.3、app.py APP_VERSION=1.3.3
+- 包产物校验：review\w123_exe_check.py FAILS=0（含 1.3.3 符号：remember_last/my_presets/presetDropped/queueStack/summaryBar/_failure_reason_advice/_OpenThread/wait_loaded/_load_gen/_paint_cache/size_ladder/_mem_* 等）
+- exe 冒烟 A/B：review\w123_smoke_cli.py SMOKE_FAILS=0，W123_SMOKE_AB PASS；B 截图 center_stddev=69.36（review\w123_smoke_viewer.png）
+- 代码 commit：d387520（1.3.3 封版）+ e8fdeea（封版产物入库）；本次 ⑥ 内存并发 release 修复与重建产物见紧随其后的提交。
+- 六门禁（含 ⑥ 修复后重跑）：review\w123_gates\summary.txt（test=0 test_gui=0 w2=0 w14=0 tokens=0 build_theme=0）

@@ -1,0 +1,34 @@
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+[w198-746-裁剪-浅.png] 746x984 37616 bytes OK
+[w198-746-旋转翻转-浅.png] 746x984 38525 bytes OK
+[w198-746-调色-浅.png] 746x984 46310 bytes OK
+[w198-746-画笔-浅.png] 746x984 42074 bytes OK
+[w198-746-马赛克-浅.png] 746x984 28659 bytes OK
+[w198-746-模糊涂抹-浅.png] 746x984 29826 bytes OK
+[w198-746-文字-浅.png] 746x984 47256 bytes OK
+[w198-746-形状-浅.png] 746x984 40600 bytes OK
+[w198-746-调色-预览-浅.png] 746x984 46310 bytes OK
+[W198-浅] 746 真宽 8 面板无越界 OK
+[w198-746-裁剪-深.png] 746x984 38122 bytes OK
+[w198-746-旋转翻转-深.png] 746x984 38816 bytes OK
+[w198-746-调色-深.png] 746x984 46648 bytes OK
+[w198-746-画笔-深.png] 746x984 42413 bytes OK
+[w198-746-马赛克-深.png] 746x984 29124 bytes OK
+[w198-746-模糊涂抹-深.png] 746x984 30319 bytes OK
+[w198-746-文字-深.png] 746x984 47603 bytes OK
+[w198-746-形状-深.png] 746x984 40999 bytes OK
+[w198-746-调色-预览-深.png] 746x984 46648 bytes OK
+[W198-深] 746 真宽 8 面板无越界 OK
+[w198-1280-裁剪-浅.png] 1280x984 44090 bytes OK
+[w198-1280-调色-浅.png] 1280x984 52672 bytes OK
+[w198-1920-裁剪-浅.png] 1920x984 46246 bytes OK
+[w198-1920-调色-浅.png] 1920x984 55708 bytes OK
+W198SHOTS PASS (22/22)

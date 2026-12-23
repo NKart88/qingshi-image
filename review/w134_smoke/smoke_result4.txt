@@ -1,0 +1,34 @@
+EXPECT_NAME_FROM_ISS len=13 empty=False
+--- compile smoke installer from patched installer.iss ---
+ISCC_EXIT=0 exeExists=True bytes=48510221
+PRE  smoke root already absent
+PRE  real ProgID=17 OWP=0 ST=0 App=True uninstallEntry=True dataProblems=52
+PRE  real dataProblems sample: png ProgID default value missing | png DefaultIcon value missing | png command value missing
+[A_two_common] pre-clean: uninstaller idle after 31 ms
+[A_two_common] pre-clean: smoke root already absent
+[A_two_common] tasks='assoc_png,assoc_jpg' installExit=0 done=True ms=7944 expect=jpg,png
+[A_two_common]   ProgID=jpg,png OWP=jpg,png SupportedTypes=jpg,png App=True Friendly=True
+[A_two_common]   allProgIDKeys=jpg,png allExtKeys=jpg,png dataProblems=0 -> PASS
+[A_two_common]   uninstallExit=0 done=True ms=4845 idleWait=9 smokeKeysClean=True uninstallEntryGone=True dirLeft=True -> PASS
+[B_one_more] pre-clean: uninstaller idle after 7 ms
+[B_one_more] pre-clean: smoke root reset gone=True err=(none)
+[B_one_more] tasks='assoc_avif' installExit=0 done=True ms=6595 expect=avif
+[B_one_more]   ProgID=avif OWP=avif SupportedTypes=avif App=True Friendly=True
+[B_one_more]   allProgIDKeys=avif allExtKeys=avif dataProblems=0 -> PASS
+[B_one_more]   uninstallExit=0 done=True ms=4284 idleWait=8 smokeKeysClean=True uninstallEntryGone=True dirLeft=True -> PASS
+[C_all_master] pre-clean: uninstaller idle after 6 ms
+[C_all_master] pre-clean: smoke root reset gone=True err=(none)
+[C_all_master] tasks='associmg' installExit=0 done=True ms=5435 expect=avif,bmp,dib,gif,ico,j2k,jp2,jpeg,jpg,jxl,pbm,pgm,png,ppm,tif,tiff,webp
+[C_all_master]   ProgID=avif,bmp,dib,gif,ico,j2k,jp2,jpeg,jpg,jxl,pbm,pgm,png,ppm,tif,tiff,webp OWP=avif,bmp,dib,gif,ico,j2k,jp2,jpeg,jpg,jxl,pbm,pgm,png,ppm,tif,tiff,webp SupportedTypes=avif,bmp,dib,gif,ico,j2k,jp2,jpeg,jpg,jxl,pbm,pgm,png,ppm,tif,tiff,webp App=True Friendly=True
+[C_all_master]   allProgIDKeys=avif,bmp,dib,gif,ico,j2k,jp2,jpeg,jpg,jxl,pbm,pgm,png,ppm,tif,tiff,webp allExtKeys=avif,bmp,dib,gif,ico,j2k,jp2,jpeg,jpg,jxl,pbm,pgm,png,ppm,tif,tiff,webp dataProblems=0 -> PASS
+[C_all_master]   uninstallExit=0 done=True ms=4079 idleWait=10 smokeKeysClean=True uninstallEntryGone=True dirLeft=True -> PASS
+[D_none] pre-clean: uninstaller idle after 8 ms
+[D_none] pre-clean: smoke root reset gone=True err=(none)
+[D_none] tasks='' installExit=0 done=True ms=5599 expect=(none)
+[D_none]   ProgID=(none) OWP=(none) SupportedTypes=(none) App=False Friendly=False
+[D_none]   allProgIDKeys=(none) allExtKeys=(none) dataProblems=0 -> PASS
+[D_none]   uninstallExit=0 done=True ms=4970 idleWait=12 smokeKeysClean=True uninstallEntryGone=True dirLeft=True -> PASS
+POST real ProgID=17 OWP=0 ST=0 App=True uninstallEntry=True unchanged=True
+CLEANUP smoke root already absent
+CLEANUP removed C:\Users\82389\AppData\Local\Temp\nk_w134_smoke (exists now=False)
+SMOKE_RESULT=ALL_PASS

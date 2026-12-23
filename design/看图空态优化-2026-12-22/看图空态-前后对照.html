@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><title>看图空态 · 前后对照</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#dfe3ea;font:14px/1.5 "Segoe UI","Microsoft YaHei",system-ui,sans-serif;padding:24px;color:#242a35;width:1420px}
+  h1{font-size:18px;margin-bottom:4px}
+  .sub{font-size:13px;color:#6b7488;margin-bottom:18px}
+  .pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-bottom:24px;align-items:start}
+  .col{min-width:0;background:#fff;border-radius:14px;padding:14px;box-shadow:0 2px 6px rgba(16,24,40,.06),0 12px 28px rgba(16,24,40,.12)}
+  .col h2{font-size:14px;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+  .tag{font-size:11px;padding:2px 9px;border-radius:999px;font-weight:600}
+  .before .tag{background:#fff4d6;color:#9a6700} .after .tag{background:#eef0fd;color:#3a48c2}
+  .shot{position:relative}
+  .col img{width:100%;border-radius:8px;border:1px solid #e3e6ec;display:block}
+  .pin{position:absolute;left:3.5%;width:24px;height:24px;border-radius:50%;background:#4553d6;color:#fff;font:700 12px/24px "Segoe UI",sans-serif;text-align:center;box-shadow:0 2px 6px rgba(69,83,214,.45)}
+  .cap{font-size:12px;color:#6b7488;margin-top:10px;line-height:1.7}
+  .cap b{color:#3a48c2}
+  .list{font-size:12px;color:#4f5869;margin-top:8px;padding-left:18px;line-height:1.9}
+  .list li{margin-bottom:4px}
+  .list b{color:#3a48c2}
+  .note{font-size:12px;color:#4f5869;background:#fff;border-radius:10px;padding:10px 14px;line-height:1.8;box-shadow:0 2px 6px rgba(16,24,40,.06)}
+  .note b{color:#3a48c2}
+</style></head><body>
+  <h1>看图页「未打开图片」空态 · 前后对照（#W182）</h1>
+  <div class="sub">现状 = 1.4.0 实拍；新方案 = 方案 A「欢迎画布 · 拖放主区」。令牌全部取自 tokens_light.py / tokens.py，无新色；设计语言承接 12-18 设置页高级感基准与批量页 #W178。</div>
+
+  <div class="pair">
+    <div class="col before"><h2>现状（1.4.0 实拍）<span class="tag">Before</span></h2>
+      <img src="before-实机.jpg" alt="现状">
+      <ul class="list">
+        <li>三张等权白卡横排，<b>视线没有落点</b>；主次只靠按钮深浅，主操作只占 1/3 权重。</li>
+        <li>内容集中在窗口上半部，<b>下方约一半是空白</b>，整页重心上漂。</li>
+        <li>没有品牌锚点，只有左上角灰字「未打开图片」，<b>缺「轻识」的存在感</b>。</li>
+        <li>底部拖放提示贴着窗口最底，<b>离功能卡很远</b>，读的时候要跳一次视线。</li>
+      </ul></div>
+    <div class="col after"><h2>新方案 A · 拖放主区（推荐）<span class="tag">After</span></h2>
+      <div class="shot">
+        <img src="_clean-A-light.png" alt="新方案 A 浅色">
+        <span class="pin" style="top:21%">1</span>
+        <span class="pin" style="top:33%">2</span>
+        <span class="pin" style="top:50%">3</span>
+        <span class="pin" style="top:58.5%">4</span>
+        <span class="pin" style="top:68%">5</span>
+      </div>
+      <ul class="list">
+        <li><b>① 品牌 lockup 回位</b>：竖版 lockup 140px，浅/深主题各用配对图（轻识 / 图片批量处理器）。</li>
+        <li><b>② 标题 + 副标收成一行轴</b>：开始处理图片 / 看图、编辑、批量处理，都从这里开始。</li>
+        <li><b>③ 拖放区成为唯一视觉中心</b>：760×约 310 白卡 + 虚线上边，hover / 拖入变实心 brand 边 + brand 浅洗底 + 上浮 1px；拖放提示搬进卡内，不再贴窗口底。</li>
+        <li><b>④ 全屏唯一实心主 CTA</b>：选择图片 44px 高 + 柔影 + Ctrl O；「打开图片」小标签 + 支持格式一并交代。</li>
+        <li><b>⑤ 次入口降级成两个幽灵按钮</b>：打开文件夹 / 批量处理（42px、透明底、细线），只带快捷键，不再和主入口抢权重。</li>
+      </ul></div>
+  </div>
+
+  <div class="pair">
+    <div class="col after"><h2>新方案 A · 深色<span class="tag">Dark</span></h2>
+      <img src="_clean-A-dark.png" alt="新方案 A 深色">
+      <div class="cap">同一套令牌切深；lockup 换深色版（白字标）；卡片靠 <b>bg-card → bg-raise</b> 与柔影分层，不新增色。</div></div>
+    <div class="col after"><h2>有历史时 · 最近打开自动出现<span class="tag">State</span></h2>
+      <img src="_clean-A-light-recent.png" alt="有历史时">
+      <div class="cap">无历史 → <b>整块隐藏</b>（默认状态，不留空标题）；有历史 → 拖放区下方出现 3 项横向小卡（缩略图 + 名称 + 张数/日期），点击复用已有打开逻辑。</div></div>
+  </div>
+
+  <div class="note"><b>拖入态（另一张图）</b>：整窗 acceptDrops 不变；拖入时拖放区边框变实心 <b>@brand</b>、底变 <b>@brand-soft</b>、图标底转白，文字不变——一眼读「松手就能放」。</div>
+</body></html>

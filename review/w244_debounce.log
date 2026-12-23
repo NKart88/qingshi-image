@@ -1,0 +1,11 @@
+C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w244_debounce.py:70: DeprecationWarning: Function: 'QMouseEvent.QMouseEvent(QEvent.Type type, const QPointF &localPos, Qt.MouseButton button, QFlags<Qt.MouseButton> buttons, QFlags<Qt.KeyboardModifier> modifiers, const QPointingDevice *device)' is marked as deprecated, please check the documentation for more information.
+  ev = QMouseEvent(QEvent.Type.MouseMove, QPointF(x, y),
+ok 面板固定 256：256
+ok 增强内容已加载（格式卡）：'色度采样：4:2:0\n扫描方式：基线\n估计质量：约 90（估计）\nEXIF 缩略'
+ok 增强内容已加载（色彩卡）
+ok 80 步逐拍几何稳定
+ok 全程首尾一致：True
+ok 结束时面板仍 256：256
+ok 悬停读数已追加但几何未变
+shot: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w244_smoke\s_debounce_panel.png
+W244_DEBOUNCE: PASS

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>B 方案 · 扁平单页 — 整屏示意（仅供 1.3.x 决策）</title>
+<style>
+  :root{
+    --bg-base:#eef0f4; --bg-card:#ffffff; --bg-raise:#f4f5f7; --field-bg:#f1f2f6;
+    --fg:#23262f; --fg-2:#4a5160; --fg-muted:#8a91a0; --fg-disabled:#b4bac6;
+    --line:#e3e6ec; --line-input:#d6dae2;
+    --brand:#4f5df0; --brand-ink:#3a48c2; --brand-soft:#eef0fd; --ink:#ffffff;
+    --sm:0 2px 6px rgba(0,0,0,.08); --md:0 4px 16px rgba(0,0,0,.10); --lg:0 8px 28px rgba(0,0,0,.12);
+    --r-card:16px; --r-field:12px; --r-pill:999px;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#cfd3db;font:14px/1.5 "Microsoft YaHei UI",system-ui,sans-serif;color:var(--fg);
+       display:flex;justify-content:center;padding:28px}
+  .win{width:880px;background:var(--bg-base);border-radius:14px;box-shadow:var(--lg);overflow:hidden;position:relative}
+  .warn{background:#fff7e6;color:#8a5a00;font-size:12px;padding:8px 20px;border-bottom:1px solid #f0d9a8}
+  /* top bar */
+  .top{padding:16px 20px 10px}
+  .top h1{margin:0;font-size:18px;font-weight:700}
+  .top .sub{color:var(--fg-muted);font-size:12px;margin-top:2px}
+  .tabs{display:flex;gap:6px;margin-top:12px}
+  .tab{padding:6px 14px;border-radius:var(--r-pill);font-size:13px;color:var(--fg-2)}
+  .tab.on{background:var(--brand-soft);color:var(--brand-ink);font-weight:600}
+  /* summary row (§15.4): data non-link + single link action */
+  .brief{display:flex;align-items:center;gap:14px;padding:10px 20px;background:var(--bg-card);
+         border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .brief .data{color:var(--fg-2);font-size:13px}
+  .brief .ico{display:inline-block;width:16px;height:16px;border:1.8px solid var(--fg-2);border-radius:3px;margin-right:6px;vertical-align:-3px}
+  .brief .link{color:var(--brand-ink);font-size:13px;cursor:pointer;text-decoration:none;margin-left:auto}
+  .brief .link:hover{text-decoration:underline}
+  /* thumbnail strip */
+  .strip{display:flex;gap:8px;padding:12px 20px;overflow:auto}
+  .thumb{flex:0 0 72px;height:72px;border-radius:10px;background:var(--bg-raise);border:1px solid var(--line);position:relative}
+  .thumb.sel{outline:2px solid var(--brand);outline-offset:1px}
+  .thumb.long{flex-basis:52px;background:linear-gradient(#dfe3ea,#c9cfdc)}
+  .thumb .tag{position:absolute;right:3px;bottom:3px;font-size:10px;background:rgba(35,38,47,.7);color:#fff;border-radius:4px;padding:0 3px}
+  /* scroll body */
+  .body{padding:4px 20px 96px;max-height:520px;overflow:auto}
+  .anchor{position:sticky;top:0;background:var(--bg-base);color:var(--fg-2);font-size:12px;font-weight:700;
+          letter-spacing:.3px;padding:12px 0 6px;display:flex;align-items:center;gap:6px;z-index:2}
+  .anchor .c{color:var(--fg-muted);font-weight:400}
+  .card{background:var(--bg-card);border:1px solid var(--line);border-radius:var(--r-card);
+        padding:16px 18px;margin:8px 0;box-shadow:var(--sm)}
+  .card.hero{box-shadow:var(--md)}
+  .row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:10px 0}
+  .row:first-child{margin-top:2px}
+  .seg{display:flex;gap:6px}
+  .seg button{border:1px solid var(--line-input);background:var(--bg-raise);color:var(--fg-2);
+              padding:6px 14px;border-radius:var(--r-field);font-size:13px;cursor:pointer}
+  .seg button.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-ink);font-weight:600}
+  .pill{display:inline-flex;align-items:center;gap:8px;background:var(--field-bg);border:1px solid var(--line-input);
+        border-radius:var(--r-field);padding:7px 12px;font-size:13px;color:var(--fg)}
+  .pill input{width:54px;border:none;background:transparent;font-size:13px;color:var(--fg);outline:none}
+  .pill .u{display:flex;gap:4px;color:var(--fg-muted);font-size:12px}
+  .pill .u b{color:var(--brand-ink);font-weight:600}
+  .chk{display:inline-flex;align-items:center;gap:7px;font-size:13px;color:var(--fg-2)}
+  .chk i{width:16px;height:16px;border:1.6px solid var(--line-input);border-radius:4px;display:inline-block}
+  .chk i.on{background:var(--brand);border-color:var(--brand);position:relative}
+  .chk i.on::after{content:"✓";position:absolute;inset:0;color:#fff;font-size:11px;display:flex;align-items:center;justify-content:center}
+  .hint{color:var(--fg-muted);font-size:12px;margin-top:4px}
+  .quality{flex:1;min-width:160px;height:6px;border-radius:3px;background:var(--line);position:relative}
+  .quality::before{content:"";position:absolute;left:0;top:0;bottom:0;width:62%;background:var(--brand);border-radius:3px}
+  .quality .knob{position:absolute;left:62%;top:50%;width:16px;height:16px;background:#fff;border:2px solid var(--brand);border-radius:50%;transform:translate(-50%,-50%)}
+  .qnum{font-size:13px;color:var(--fg);min-width:34px;text-align:right}
+  /* accordion (§2 simple/advanced) */
+  .acc-head{display:flex;align-items:center;gap:10px;cursor:pointer}
+  .acc-head .t{font-weight:600;color:var(--fg)}
+  .acc-head .sum{color:var(--fg-muted);font-size:12px}
+  .acc-head .x{margin-left:auto;color:var(--brand-ink);font-size:12px}
+  .hidden{display:none}
+  .more{margin-left:auto;color:var(--brand-ink);font-size:12px;cursor:pointer}
+  /* bottom action bar (sticky, single solid CTA) */
+  .bar{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;gap:14px;
+       padding:12px 20px;background:var(--bg-card);border-top:1px solid var(--line);box-shadow:0 -2px 10px rgba(0,0,0,.05)}
+  .bar .out{color:var(--fg-2);font-size:13px}
+  .bar .out b{color:var(--fg);font-weight:600}
+  .bar .note{color:var(--fg-muted);font-size:12px}
+  .cta{margin-left:auto;background:var(--brand);color:var(--ink);border:none;border-radius:var(--r-field);
+       padding:10px 26px;font-size:15px;font-weight:600;cursor:pointer;box-shadow:var(--md)}
+  .cta:hover{background:#5a67f3}
+  .ghost{background:transparent;border:1px solid var(--line-input);color:var(--fg-2);border-radius:var(--r-field);padding:8px 16px;font-size:13px;cursor:pointer}
+  .cap{max-width:880px;margin:14px auto 0;color:#5a6273;font-size:12px;line-height:1.7}
+  .cap b{color:#2a2f3a}
+</style>
+</head>
+<body>
+<div>
+  <div class="win">
+    <div class="warn">⚠ 仅 1.3.x 决策示意，不动生产代码 ｜ 配套规格见 <b>B方案-扁平单页-2026-12-18.md</b></div>
+
+    <div class="top">
+      <h1>Nkart 图片批量处理器</h1>
+      <div class="sub">批量压缩 · 格式转换 · 长图分割</div>
+      <div class="tabs"><span class="tab">看图（默认首屏）</span><span class="tab on">批量处理</span><span class="tab">编辑</span></div>
+    </div>
+
+    <!-- 摘要行：数据段不可点 + 唯一链接动作 -->
+    <div class="brief">
+      <span class="data"><span class="ico"></span>15 张 · 160.02 MB</span>
+      <span class="pill" style="margin-left:8px">全部压缩为单文件 ▾</span>
+      <a class="link">改图 ›</a>
+    </div>
+
+    <div class="strip">
+      <div class="thumb sel"></div><div class="thumb"></div>
+      <div class="thumb long"><span class="tag">长图</span></div>
+      <div class="thumb"></div><div class="thumb"></div><div class="thumb"></div><div class="thumb"></div>
+    </div>
+
+    <div class="body">
+      <div class="anchor">⌃ 压缩目标 <span class="c">· 选平台或填上限，留空走默认</span></div>
+      <div class="card hero">
+        <div class="row"><div class="seg"><button class="on">微信</button><button>微博</button><button>邮件</button><button>自定义</button></div></div>
+        <div class="row">
+          <span class="pill">不超过 <input value="1"><span class="u"><b>MB</b>|<span>KB</span></span></span>
+          <span class="chk"><i></i>无损保存</span>
+          <span class="chk"><i></i>优先清晰度</span>
+        </div>
+        <div class="hint">填一个上限，比如微信原图 100 MB、发帖 200 KB。</div>
+      </div>
+
+      <div class="anchor">⌃ 格式与画质</div>
+      <div class="card">
+        <div class="row">
+          <div class="seg"><button>PNG</button><button class="on">JPEG</button><button>WebP</button><button>原格式</button></div>
+          <span style="color:var(--fg-2);font-size:13px">画质</span>
+          <div class="quality"><span class="knob"></span></div><span class="qnum">82</span>
+        </div>
+        <div class="hint">压不到目标体积时这里标红，并给「改用 WebP（推荐）」一键下一步。</div>
+      </div>
+
+      <div class="anchor">⌃ 高级 <span class="c">· PDF · 长图分割</span> <span class="more">更多设置 ›</span></div>
+      <!-- 简单模式：折叠为一行摘要（值不丢） -->
+      <div class="card">
+        <div class="acc-head" onclick="this.nextElementSibling.classList.toggle('hidden');this.lastElementChild.textContent=this.nextElementSibling.classList.contains('hidden')?'展开 ▾':'收起 ⌃'">
+          <span class="t">高级：PDF · 长图分割</span>
+          <span class="sum">PDF 合成单份 · 长图分割 关闭</span>
+          <span class="x">展开 ▾</span>
+        </div>
+        <div class="hidden">
+          <div class="row"><span class="chk"><i></i>把本批长图合成为一个 PDF</span><span class="pill">边距 <input value="20"> px</span><span class="pill">方向 纵向 ▾</span></div>
+          <div class="row"><span class="chk"><i></i>启用长图分割</span><span class="pill">沿 纵向 ▾</span><span class="pill">切成 <input value="3"> 段</span><span class="pill">重叠 <input value="40"> px</span></div>
+          <div class="hint">折叠只收起、不清空：上面的值改完切回简单模式仍在。</div>
+        </div>
+      </div>
+
+      <div class="anchor">⌃ 说明 <span class="c">· 与 A 方案的差别</span></div>
+      <div class="card" style="box-shadow:var(--sm)">
+        <div class="hint" style="font-size:12px;line-height:1.8">
+          <b>点一次即开始</b>：底部常驻动作条取代「下一步：开始处理」，全页只有这一颗实心按钮。<br>
+          <b>折叠替隐藏</b>：简单模式不删高级项，折成一行显示当前值，避免「藏了以为没设」。<br>
+          <b>长图首屏</b>：缩略/预览按「高/宽&gt;2.5 → 铺满宽度、纵向滚动」，不再整张塞窗口只剩一小块。<br>
+          <b>阴影三档</b>：默认卡 <code>sm</code>，焦点/展开卡 <code>md</code>，浮层 <code>lg</code>，同屏最多一张 <code>md</code>。
+        </div>
+      </div>
+    </div>
+
+    <!-- 底部 sticky 动作条：输出位置 + 唯一实心 CTA -->
+    <div class="bar">
+      <span class="out">输出到 <b>源目录 ▾</b></span>
+      <span class="note">重名自动加序号，不覆盖原图</span>
+      <button class="cta">开始处理</button>
+    </div>
+  </div>
+
+  <div class="cap">
+    <b>B 方案 · 扁平单页</b>：撤掉三步向导与左 2 类导航，塌缩成夸克「图片压缩」式一屏可滚动页。
+    顶栏三入口默认进<b>看图</b>；本视图为<b>批量处理</b>。逐项对比与决策口径见
+    <b>B方案-扁平单页-2026-12-18.md</b> §4–§5（1.3.0 走 A、1.3.x 试 B，本图仅供拍板）。
+  </div>
+</div>
+</body>
+</html>

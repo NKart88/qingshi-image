@@ -1,0 +1,69 @@
+=== RUN test_w229_floatbar_more
+QFontDatabase: Cannot find font directory C:/Users/82389/AppData/Roaming/Python/Python314/site-packages/PySide6/lib/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+Traceback (most recent call last):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\_run_w224_sel.py", line 26, in <module>
+    getattr(T, n)()
+    ~~~~~~~~~~~~~^^
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\test_gui.py", line 4592, in test_w229_floatbar_more
+    assert v.open_pdf(pdf), "open_pdf 失败"
+           ~~~~~~~~~~^^^^^
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\viewer.py", line 3306, in open_pdf
+    self.pages = [doc.page(i) for i in range(doc.pageCount())]
+                  ^^^^^^^^
+AttributeError: 'PySide6.QtPdf.QPdfDocument' object has no attribute 'page'
+=== FAIL test_w229_floatbar_more AttributeError 'PySide6.QtPdf.QPdfDocument' object has no attribute 'page'
+=== RUN test_viewer_w77_layout
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+[W77] 批1 布局骨架 + 批2 转格式菜单/冒烟 OK
+=== OK test_viewer_w77_layout
+=== RUN test_viewer_w77_compress
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+[W89] 压缩弹窗 成功态/导出/禁用/提示 OK
+=== OK test_viewer_w77_compress
+=== RUN test_viewer_w122_compress_thread
+[W122] 走线程路径 OK（压缩线程 != 主线程，空窗期 tick 51，全程 tick 0→253，进度 40 条）
+[W122] 取消立即生效 OK（0.02s 收工）
+=== OK test_viewer_w122_compress_thread
+=== RUN test_w131_empty_usable
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+[W131] 空态可点 + 高 DPI 标题栏命中 + 悬浮条/箭头几何通过 ✔
+=== OK test_w131_empty_usable
+=== RUN test_w132_rev3_visual
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+[W132-rev3] 正圆翻页钮/小分段框/浅灰底板 通过 ✔
+=== OK test_w132_rev3_visual
+=== RUN test_w133_rev4_polish
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+[W133-rev4] 胶片条底板/预览无黑边/缩略图清晰度/箭头统一 通过 ✔
+=== OK test_w133_rev4_polish
+=== RUN test_w224_single_canvas
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+[W224] 单画布动线（方案③顶栏/胶片条常驻/未保存拦截/返回恢复/三档宽度）通过 ✔
+=== OK test_w224_single_canvas
+SEL_RESULT FAIL=1

@@ -1,0 +1,10 @@
+﻿A windows: [(920616, '看图 / 编辑 - Nkart 图片批量处理器')] in 7.0s
+A viewer=True no_main=True
+closing A -> closed
+B windows: [(331584, '看图 / 编辑 - Nkart 图片批量处理器')] in 7.0s
+B viewer=True no_main=True
+B shot: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w134_smoke_viewer.png (1280, 860)
+B center_stddev=56.69
+closing B -> closed
+SMOKE_FAILS=0 []
+W123_SMOKE_AB PASS

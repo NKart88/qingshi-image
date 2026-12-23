@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<!-- Nkart 看图空态 · 方案 B「卡片分区功能面板」
+     令牌取自 design/tokens_light.py。线框 mock，非业务代码。 -->
+<html lang="zh-CN"><head><meta charset="utf-8"><title>空态 B · 卡片面板</title>
+<style>
+  :root{
+    --bg-base:#eef0f4; --bg-card:#fff; --bg-raise:#f4f6f9; --canvas:#f4f5f8;
+    --brand:#4553d6; --brand-hover:#4d5ade; --brand-ink:#3a48c2; --brand-soft:#eef0fd; --bg-sel:#e7ecfc;
+    --fg-strong:#14161c; --fg:#242a35; --fg-2:#4f5869; --fg-muted:#6b7488; --fg-disabled:#aab1be;
+    --line:#e3e6ec; --line-input:#c9cfd9; --field-bg:#f4f5f7;
+    --r-card:16px; --r-ctl:8px; --shadow:0 14px 34px rgba(20,22,40,.10);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#c9ccd4;font-family:"Segoe UI","Microsoft YaHei",system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;color:var(--fg)}
+  .win{width:820px;height:600px;background:var(--bg-base);border-radius:12px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.28);display:flex;flex-direction:column}
+  .titlebar{height:40px;display:flex;align-items:center;gap:10px;padding:0 14px;background:var(--bg-card);border-bottom:1px solid var(--line)}
+  .logo{width:20px;height:20px;border-radius:6px;background:linear-gradient(135deg,#6e7cff,#4655db 52%,#2f37b4)}
+  .appname{font-weight:800;color:var(--brand-ink);font-size:15px}
+  .filestate{margin-left:8px;font-size:12.5px;color:var(--fg-muted)}
+  .winbtns{margin-left:auto;display:flex;gap:14px;color:var(--fg-2);font-size:13px}
+  .body{flex:1;padding:34px 40px;display:flex;flex-direction:column}
+  .head{text-align:center;margin-bottom:26px}
+  .head .t{font-size:20px;font-weight:700;color:var(--fg-strong)}
+  .head .s{font-size:13px;color:var(--fg-2);margin-top:6px}
+  /* 三功能卡（等宽，主次靠 CTA 实心区分） */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .card{background:var(--bg-card);border:1px solid var(--line);border-radius:var(--r-card);padding:22px 18px 20px;display:flex;flex-direction:column;align-items:center;text-align:center;box-shadow:var(--shadow)}
+  .card .ico{width:48px;height:48px;border-radius:14px;background:var(--brand-soft);display:grid;place-items:center;margin-bottom:14px}
+  .card .ico svg{width:26px;height:26px;stroke:var(--brand-ink);fill:none;stroke-width:1.7}
+  .card .ct{font-size:15px;font-weight:600;color:var(--fg-strong);margin-bottom:6px}
+  .card .cd{font-size:12px;color:var(--fg-muted);line-height:1.5;margin-bottom:16px;min-height:34px}
+  .btn{height:36px;padding:0 18px;border-radius:var(--r-ctl);font-size:13.5px;cursor:pointer;border:1px solid var(--line-input);background:var(--bg-card);color:var(--fg)}
+  .btn:hover{background:var(--bg-raise)}
+  .btn.primary{background:var(--brand);border-color:var(--brand);color:#fff}
+  .btn.primary:hover{background:var(--brand-hover)}
+  /* 最近打开：横向缩略/列表 */
+  .recent{margin-top:28px}
+  .recent-h{font-size:12px;color:var(--fg-muted);margin-bottom:12px;display:flex;align-items:center;gap:8px}
+  .recent-h .ln{flex:1;height:1px;background:var(--line)}
+  .rlist{display:flex;gap:14px}
+  .ritem{flex:1;background:var(--bg-card);border:1px solid var(--line);border-radius:var(--r-ctl);padding:10px 12px;display:flex;align-items:center;gap:10px;cursor:pointer}
+  .ritem:hover{border-color:var(--brand-ink);background:var(--brand-soft)}
+  .ritem .th{width:34px;height:34px;border-radius:6px;background:linear-gradient(135deg,#dfe4ff,#c7cffb);flex:none}
+  .ritem .rn{font-size:12.5px;color:var(--fg);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .ritem .rd{font-size:11px;color:var(--fg-muted);margin-top:2px}
+  /* 拖放提示：整页背景暗示 + 底部细条 */
+  .drophint{margin-top:auto;text-align:center;font-size:12px;color:var(--fg-muted);padding-top:18px}
+  .drophint b{color:var(--brand-ink);font-weight:600}
+</style></head>
+<body>
+<div class="win">
+  <div class="titlebar">
+    <div class="logo"></div><div class="appname">Nkart</div>
+    <div class="filestate">未打开图片</div>
+    <div class="winbtns"><span>—</span><span>□</span><span>✕</span></div>
+  </div>
+  <div class="body">
+    <div class="head"><div class="t">开始处理图片</div><div class="s">选择一种方式，或直接把文件拖进窗口</div></div>
+    <div class="cards">
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="M21 16l-5-5-6 6"/></svg></div>
+        <div class="ct">打开图片</div><div class="cd">选一张或多张图片进入看图/编辑</div>
+        <button class="btn primary">选择图片</button>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg></div>
+        <div class="ct">打开文件夹</div><div class="cd">载入整个文件夹内所有图片</div>
+        <button class="btn">选择文件夹</button>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/><circle cx="18" cy="17" r="2.4"/></svg></div>
+        <div class="ct">批量处理</div><div class="cd">压缩/转换/改名/加水印，一次跑一批</div>
+        <button class="btn">进入批量</button>
+      </div>
+    </div>
+    <div class="recent">
+      <div class="recent-h">最近打开 <span class="ln"></span></div>
+      <div class="rlist">
+        <div class="ritem"><div class="th"></div><div><div class="rn">商品主图</div><div class="rd">12月18日 · 46 张</div></div></div>
+        <div class="ritem"><div class="th"></div><div><div class="rn">详情页素材</div><div class="rd">12月15日 · 12 张</div></div></div>
+        <div class="ritem"><div class="th"></div><div><div class="rn">微信图片</div><div class="rd">12月10日 · 8 张</div></div></div>
+      </div>
+    </div>
+    <div class="drophint">把图片或文件夹 <b>拖到窗口任意位置</b> 即可打开</div>
+  </div>
+</div>
+</body></html>

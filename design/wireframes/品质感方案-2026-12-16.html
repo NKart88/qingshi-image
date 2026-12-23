@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh"><head><meta charset="utf-8">
+<title>②设置页 · 现状 vs 品质感方案</title>
+<style>
+:root{
+  /* ===== 现状 tokens ===== */
+  --bg0:#0e1016; --bg-card:#14171e; --bg-raise:#161a22; --bg-input:#1a1f28;
+  --line:#232936; --line-input:#5a6478; --line-lo:#0a0c11;
+  --fg:#dfe5ef; --fg2:#aab3c5; --muted:#8b93a7;
+  --brand:#2d6be0; --brand-soft:#6ea8ff; --ink:#fff;
+  /* ===== 品质感方案：新值（仅右侧用）===== */
+  --e-canvas:#0a0d14; /* 更深底 */
+  --e-card1:#161b26; --e-card2:#1a2130;
+  --e-line:#2a3344; --e-accent:#5b8bff; --e-accent2:#7aa2ff;
+  --e-violet:#9d7bff; --e-teal:#34d0c0;
+}
+*{box-sizing:border-box;margin:0}
+body{font-family:"Microsoft YaHei UI","Segoe UI",sans-serif;background:#05070c;
+  color:var(--fg);padding:30px;line-height:1.5}
+h1{font-size:19px;font-weight:700;margin-bottom:3px}
+.sub{color:#8b93a7;font-size:12px;margin-bottom:24px}
+.cols{display:flex;gap:26px;flex-wrap:wrap}
+.panel{flex:1;min-width:440px}
+.panel>h2{font-size:12px;font-weight:600;color:#aab3c5;letter-spacing:.5px;
+  text-transform:uppercase;margin-bottom:12px}
+.win{border-radius:14px;padding:18px;height:100%}
+.win.cur{background:var(--bg0)}
+.win.elev{background:radial-gradient(120% 80% at 50% -10%, #11161f 0%, var(--e-canvas) 60%)}
+
+/* 通用行 */
+.row{display:flex;gap:10px;align-items:center}
+.lbl{font-size:13px;color:var(--fg)}
+.chip{display:inline-block;border-radius:999px;font-size:11px;padding:2px 9px}
+/* wizard step */
+.steps{display:flex;gap:6px;margin-bottom:16px;font-size:12px}
+.step{padding:6px 12px;border-radius:8px;color:#8b93a7}
+.step.on{font-weight:600}
+.win.cur .step.on{background:var(--bg-raise);color:var(--brand-soft)}
+.win.elev .step.on{background:linear-gradient(180deg,#243b66,#1b2c4f);color:#cfe0ff;
+  box-shadow:inset 0 1px 0 #3d5b96}
+
+/* ===== 现状卡片 ===== */
+.c-cur{background:linear-gradient(180deg,#1e2531,#14171e);border:1px solid var(--line);
+  border-bottom:1px solid var(--line-lo);border-radius:10px;padding:14px;margin-bottom:14px}
+.c-cur>h3{font-size:15px;font-weight:600;color:#f2f5fa;margin-bottom:10px}
+.seg{display:inline-flex;background:var(--bg-input);border:1px solid var(--line-input);
+  border-radius:6px;padding:3px;gap:3px}
+.seg b{font-size:12px;font-weight:500;padding:5px 11px;border-radius:4px;color:var(--fg2)}
+.seg b.on{background:var(--bg-raise);border:1px solid #6b7689;color:var(--brand-soft)}
+.in-cur{background:var(--bg0);border:1px solid var(--line-input);border-radius:6px;
+  height:30px;flex:1;display:flex;align-items:center;justify-content:space-between;
+  padding:0 10px;font-size:13px;color:var(--fg)}
+.in-cur span{color:var(--muted);font-size:11px}
+
+/* ===== 品质感卡片 ===== */
+.c-e{border-radius:14px;padding:16px;margin-bottom:14px;position:relative;
+  background:linear-gradient(180deg,var(--e-card2),var(--e-card1));
+  border:1px solid var(--e-line);
+  box-shadow:0 1px 0 #26324a inset, 0 14px 28px -18px #000, 0 1px 2px rgba(0,0,0,.5)}
+.c-e.hero{border-top:1px solid #3a4f7e}
+.c-e.hero::before{content:"";position:absolute;left:16px;right:16px;top:0;height:1px;
+  background:linear-gradient(90deg,transparent,var(--e-accent),transparent);opacity:.6}
+.eyebrow{font-size:10px;font-weight:700;letter-spacing:1.1px;color:var(--e-accent2);
+  margin-bottom:8px;display:flex;align-items:center;gap:6px}
+.eyebrow::before{content:"";width:3px;height:11px;border-radius:2px;
+  background:linear-gradient(180deg,var(--e-accent),var(--e-violet))}
+.c-e h3{font-size:15px;font-weight:600;color:#f4f7fc;margin-bottom:12px}
+.seg-e{display:inline-flex;background:#10151f;border:1px solid #283248;
+  border-radius:9px;padding:3px;gap:3px}
+.seg-e b{font-size:12px;font-weight:500;padding:6px 12px;border-radius:7px;color:#8f9bb3}
+.seg-e b.on{background:linear-gradient(180deg,#2a3f6b,#22355c);color:#cfe0ff;
+  box-shadow:inset 0 1px 0 #456199,0 2px 6px -2px rgba(0,0,0,.6);font-weight:600}
+.in-e{background:#0c1119;border:1px solid #2c3750;border-radius:9px;height:34px;flex:1;
+  display:flex;align-items:center;justify-content:space-between;padding:0 12px;
+  font-size:13px;color:var(--fg);box-shadow:inset 0 1px 2px rgba(0,0,0,.4)}
+.in-e .unit{font-size:10px;font-weight:700;letter-spacing:.6px;color:#5f7896;
+  background:#141b28;border:1px solid #283248;border-radius:6px;padding:2px 7px}
+.in-e .ic{color:#5f7896;font-size:14px}
+.fieldlbl{font-size:12px;color:var(--muted);margin-bottom:5px}
+.mtr{display:flex;gap:12px;margin-top:13px}
+.mtr .m{flex:1;background:#0e141e;border:1px solid #222d42;border-radius:10px;padding:10px 12px}
+.mtr .m .k{font-size:10px;font-weight:700;letter-spacing:.8px;color:#5f7896}
+.mtr .m .v{font-size:19px;font-weight:700;color:#f4f7fc;margin-top:2px;
+  font-variant-numeric:tabular-nums;letter-spacing:-.3px}
+.mtr .m .v.g{color:var(--e-teal)}
+.btn-e{background:linear-gradient(180deg,#4f86ff,#2f63d8);color:#fff;border:none;
+  border-radius:10px;padding:11px 20px;font-size:14px;font-weight:600;
+  box-shadow:0 1px 0 #7aa6ff inset,0 10px 22px -10px rgba(70,120,255,.7);width:100%}
+.hint{font-size:12px;color:#6b83a6;display:flex;align-items:center;gap:6px;
+  background:#0e1626;border:1px solid #1f3358;border-left:2px solid var(--e-accent);
+  border-radius:8px;padding:8px 11px;margin-bottom:14px}
+
+.legend{margin-top:26px;font-size:12px;color:#9fb0c8;max-width:900px}
+.legend b{color:#cfe0ff}
+.legend li{margin:5px 0;list-style:none;padding-left:16px;position:relative}
+.legend li::before{content:"◆";position:absolute;left:0;color:var(--e-accent);font-size:9px;top:3px}
+</style></head>
+<body>
+<h1>「②设置」页 · 现状 vs 品质感</h1>
+<div class="sub">同样一屏，右边不是推倒重来，是叠了 6 层「高级感」处理。差异点列在最下方。</div>
+
+<div class="cols">
+  <!-- 现状 -->
+  <div class="panel"><h2>现状（折中后 · 干净但普通）</h2>
+    <div class="win cur">
+      <div class="steps"><span class="step">① 添加</span><span class="step on">② 设置</span><span class="step">③ 处理</span></div>
+      <div class="c-cur"><h3>输出尺寸与画质</h3>
+        <div class="row" style="margin-bottom:10px"><div class="in-cur">1600 <span>宽 px</span></div><div class="in-cur">1200 <span>高 px</span></div></div>
+        <div class="row"><span class="lbl">旋转</span><div class="seg"><b>0°</b><b class="on">90°</b><b>180°</b><b>270°</b></div></div>
+      </div>
+      <div class="c-cur"><h3>压缩目标</h3>
+        <div class="row" style="margin-bottom:10px"><div class="in-cur">9 <span>MB / 张</span></div></div>
+        <div class="row"><span class="lbl">格式</span><div class="in-cur" style="max-width:140px">WebP ▾</div></div>
+        <div style="margin-top:14px"><div class="btn" style="background:var(--brand);color:#fff;border-radius:6px;padding:9px 14px;font-size:13px;font-weight:600;display:inline-block">开始处理</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 品质感 -->
+  <div class="panel"><h2>品质感方案（推荐）</h2>
+    <div class="win elev">
+      <div class="steps"><span class="step">① 添加</span><span class="step on">② 设置</span><span class="step">③ 处理</span></div>
+      <div class="hint">💡 WebP 能把这张压到 <b style="color:#cfe0ff">2.1 MB</b>，画质几乎无损</div>
+      <div class="c-e">
+        <div class="eyebrow">输出尺寸</div>
+        <div class="row" style="margin-bottom:12px">
+          <div style="flex:1"><div class="fieldlbl">宽</div><div class="in-e">1600 <span class="unit">PX</span></div></div>
+          <div style="flex:1"><div class="fieldlbl">高</div><div class="in-e">1200 <span class="unit">PX</span></div></div>
+        </div>
+        <div class="row"><span class="lbl" style="width:46px">旋转</span>
+          <div class="seg-e"><b>0°</b><b class="on">90°</b><b>180°</b><b>270°</b></div>
+          <span class="lbl" style="margin-left:8px;color:#5f7896;width:36px">比例</span>
+          <div class="seg-e"><b class="on">原始</b><b>1:1</b><b>4:3</b><b>16:9</b></div>
+        </div>
+      </div>
+      <div class="c-e hero">
+        <div class="eyebrow">压缩目标</div>
+        <div class="row" style="margin-bottom:6px"><span class="lbl" style="width:64px">每张 ≤</span>
+          <div class="in-e">9 <span class="unit">MB</span></div>
+          <div class="in-e" style="max-width:130px">WebP <span class="ic">▾</span></div>
+        </div>
+        <div class="mtr">
+          <div class="m"><div class="k">预计输出</div><div class="v">21.4 MB</div></div>
+          <div class="m"><div class="k">节省</div><div class="v g">↓ 76%</div></div>
+        </div>
+      </div>
+      <button class="btn-e">开始处理 · 12 张 →</button>
+    </div>
+  </div>
+</div>
+
+<div class="legend">
+  <b>右边多了什么（6 个手法，全部可单独接进 theme.qss）：</b>
+  <li><b>品牌签名色</b>：现在的 #2d6be0 是「系统默认蓝」，正是显普通的主因。换成更亮的 #5b8bff + 一点薰衣草/青做语义点缀，立刻有辨识度。</li>
+  <li><b>底有纵深</b>：页面底加极淡的中心提亮（不是纯平黑），卡片就「浮」起来了。</li>
+  <li><b>卡片浮起</b>：底部柔影 + 顶内高光 + 主卡一条渐变 accent 发丝线（只在「当前焦点卡」，非满铺斜角）。</li>
+  <li><b>eyebrow 小标题</b>：分组标题用大写字距 + 渐变竖标，层级和质感都上来。</li>
+  <li><b>输入框做"控件"</b>：内凹投影 + 单位做成 PX/MB 小标签，数字才有「被装在一个框里」的实感。</li>
+  <li><b>数据有体量</b>：把「预计输出/节省」做成大号 tabular 数字指标卡，工具立刻像「专业软件」而非表单。</li>
+</div>
+</body></html>

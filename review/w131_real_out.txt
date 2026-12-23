@@ -1,0 +1,14 @@
+foreground=2362426 target=2362426
+hwnd=2362426 dpi=192 scale=2.00 winrect=(640,230,2560,1720) isZoomed=False
+launch state: BTN '批量处理…' 593 475 92 28
+launch windows: [('看图 / 编辑', 'Qt6121QWindowIcon')]
+buttons: {'看图': (984, 8, 64, 24), '编辑': (1054, 8, 64, 24), '─': (1130, 4, 46, 32), '□': (1182, 4, 46, 32), '✕': (1234, 4, 46, 32), '打开图片…': (599, 401, 81, 26), '整个文件夹…': (587, 437, 104, 28), '批量处理…': (593, 475, 92, 28)}
+click '打开图片…' center=(639,414) phys=(1918,1058) fg=2362426(True) under=2362426 target=2362426
+after click 打开图片… at phys(1918,1058): windows=[('打开图片', '#32770'), ('看图 / 编辑', 'Qt6121QWindowIcon')]
+  PASS 弹出对话框: [('看图 / 编辑', 'Qt6121QWindowIcon')]
+after ESC: windows=[('看图 / 编辑', 'Qt6121QWindowIcon')]
+after click 编辑 at phys(2824,270): BTN '批量处理…' 593 475 92 28
+after click 看图 at phys(2684,270): BTN '批量处理…' 593 475 92 28
+drag titlebar: moved=(-80, -40) (physical)
+  PASS 拖标题栏移动窗口
+RESULT: FAILS=['点击顶栏「编辑」未切到编辑页', '点击顶栏「看图」未切回看图页']

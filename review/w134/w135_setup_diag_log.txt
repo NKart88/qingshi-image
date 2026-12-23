@@ -1,0 +1,16 @@
+== W135 安装器静默退出诊断 v5 ==
+SETUP= C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_w124\NkartSetup.exe
+TMP= C:\Users\82389\.dsh\bot\workspace\w135_inno_tmp USER_TEMP= C:\Users\82389\AppData\Local\Temp
+安装器 pid=35164
+t= 0.00s 新进程 pid=13004 img=C:\Users\82389\AppData\Local\Programs\NkartImageEditor\NkartImageEditor.exe
+t= 0.00s !! 用户桌面出现安装器窗口: hwnd=4066422 cls=Qt6121QWindowIcon title='看图 / 编辑 - Nkart 图片批量处理器' rect=1280x860 vis=True pid=13004 img=C:\Users\82389\AppData\Local\Programs\NkartImageEditor\NkartImageEditor.exe
+taskkill(泄漏) pid=13004 -> 0 SUCCESS: The process with PID 13004 (child process of PID 2468) has been terminated. 
+t= 0.00s 主进程已退出 退出码=3221225794 (0xC0000142)
+隐藏桌面窗口总数: 0
+TMP 最终: []
+用户Temp is-* 目录: ['is-1G62FEXW12-uninstall.tmp', 'is-WQWM2DMJLI-uninstall.tmp']
+setup.log: 不存在
+泄漏窗口数: 1
+taskkill(安装器) pid=35164 -> 128  ERROR: The process "35164" not found.
+taskkill(泄漏清理) pid=13004 -> 128  ERROR: The process "13004" not found.
+诊断结束

@@ -1,0 +1,11 @@
+=== 1. policy keys (SmartScreen / AppLocker / UAC)
+HKLM:\SOFTWARE\Policies\Microsoft\Windows\System :: 
+HKCU:\Software\Microsoft\Windows\CurrentVersion\AppHost :: 
+HKLM:\SOFTWARE\Policies\Microsoft\Windows\SrpV2\Exe :: absent
+HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System :: ConsentPromptBehaviorAdmin=5; ConsentPromptBehaviorEnhancedAdmin=1; ConsentPromptBehaviorUser=3; EnableLUA=1; PromptOnSecureDesktop=1
+=== 2. Mark-of-the-Web streams
+STREAMS NkartSetup_smoke.exe :: :$DATA
+STREAMS tasks_expr_test_V.exe :: :$DATA
+=== 3. child process can write to TEMP?
+CHILD_WRITE exists=True
+=== 4. GUI-mode launch (no /VERYSILENT) of the tiny probe, killed after 6s

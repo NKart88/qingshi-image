@@ -1,0 +1,440 @@
+﻿W98 注册表受控验证  2026-12-16 16:39:03
+解析 associmg 条目 87 条
+静态：全部条目带 uninsdelete* 清理 flag（见上，无 FAIL 行即通过）
+涉及唯一键 71 个
+备份完成：既有键 18 个，原本不存在 53 个
+写入完成，失败 0 条
+---- reg query 原始输出（留证）----
+reg query HKCU\Software\Classes\.avif\OpenWithProgids
+
+HKEY_CURRENT_USER\Software\Classes\.avif\OpenWithProgids
+    NkartImageEditor.avif    REG_SZ
+reg query HKCU\Software\Classes\.bmp\OpenWithProgids
+
+HKEY_CURRENT_USER\Software\Classes\.bmp\OpenWithProgids
+    NkartImageEditor.bmp    REG_SZ
+reg query HKCU\Software\Classes\.dib\OpenWithProgids
+
+HKEY_CURRENT_USER\Software\Classes\.dib\OpenWithProgids
+    NkartImageEditor.dib    REG_SZ
+reg query HKCU\Software\Classes\.gif\OpenWithProgids
+
+HKEY_CURRENT_USER\Software\Classes\.gif\OpenWithProgids
+    NkartImageEditor.gif    REG_SZ
+reg query HKCU\Software\Classes\.ico\OpenWithProgids
+
+HKEY_CURRENT_USER\Software\Classes\.ico\OpenWithProgids
+    NkartImageEditor.ico    REG_SZ
+reg query HKCU\Software\Classes\.j2k\OpenWithProgids
+
+HKEY_CURRENT_USER\Software\Classes\.j2k\OpenWithProgids
+    NkartImageEditor.j2k    REG_SZ
+reg query HKCU\Software\Classes\.jp2\OpenWithProgids
+
+HKEY_CURRENT_USER\Software\Classes\.jp2\OpenWithProgids
+    NkartImageEditor.jp2    REG_SZ
+reg query HKCU\Software\Classes\.jpeg\OpenWithProgids
+
+HKEY_CURRENT_USER\Software\Classes\.jpeg\OpenWithProgids
+    NkartImageEditor.jpeg    REG_SZ
+reg query HKCU\Software\Classes\.jpg\OpenWithProgids
+
+HKEY_CURRENT_USER\Software\Classes\.jpg\OpenWithProgids
+    NkartImageEditor.jpg    REG_SZ
+reg query HKCU\Software\Classes\.jxl\OpenWithProgids
+
+HKEY_CURRENT_USER\Software\Classes\.jxl\OpenWithProgids
+    NkartImageEditor.jxl    REG_SZ
+reg query HKCU\Software\Classes\.pbm\OpenWithProgids
+
+HKEY_CURRENT_USER\Software\Classes\.pbm\OpenWithProgids
+    NkartImageEditor.pbm    REG_SZ
+reg query HKCU\Software\Classes\.pgm\OpenWithProgids
+
+HKEY_CURRENT_USER\Software\Classes\.pgm\OpenWithProgids
+    NkartImageEditor.pgm    REG_SZ
+reg query HKCU\Software\Classes\.png\OpenWithProgids
+
+HKEY_CURRENT_USER\Software\Classes\.png\OpenWithProgids
+    NkartImageEditor.png    REG_SZ
+reg query HKCU\Software\Classes\.ppm\OpenWithProgids
+
+HKEY_CURRENT_USER\Software\Classes\.ppm\OpenWithProgids
+    NkartImageEditor.ppm    REG_SZ
+reg query HKCU\Software\Classes\.tif\OpenWithProgids
+
+HKEY_CURRENT_USER\Software\Classes\.tif\OpenWithProgids
+    NkartImageEditor.tif    REG_SZ
+reg query HKCU\Software\Classes\.tiff\OpenWithProgids
+
+HKEY_CURRENT_USER\Software\Classes\.tiff\OpenWithProgids
+    NkartImageEditor.tiff    REG_SZ
+reg query HKCU\Software\Classes\.webp\OpenWithProgids
+
+HKEY_CURRENT_USER\Software\Classes\.webp\OpenWithProgids
+    NkartImageEditor.webp    REG_SZ
+reg query HKCU\Software\Classes\Applications\NkartImageEditor.exe
+
+HKEY_CURRENT_USER\Software\Classes\Applications\NkartImageEditor.exe
+    FriendlyAppName    REG_SZ    Nkart 图像编辑器
+
+HKEY_CURRENT_USER\Software\Classes\Applications\NkartImageEditor.exe\shell
+HKEY_CURRENT_USER\Software\Classes\Applications\NkartImageEditor.exe\SupportedTypes
+reg query HKCU\Software\Classes\Applications\NkartImageEditor.exe\shell\open\command
+
+HKEY_CURRENT_USER\Software\Classes\Applications\NkartImageEditor.exe\shell\open\command
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe" "%1"
+reg query HKCU\Software\Classes\Applications\NkartImageEditor.exe\SupportedTypes
+
+HKEY_CURRENT_USER\Software\Classes\Applications\NkartImageEditor.exe\SupportedTypes
+    .png    REG_SZ    
+    .jpg    REG_SZ    
+    .jpeg    REG_SZ    
+    .webp    REG_SZ    
+    .avif    REG_SZ    
+    .bmp    REG_SZ    
+    .tif    REG_SZ    
+    .tiff    REG_SZ    
+    .gif    REG_SZ    
+    .jxl    REG_SZ    
+    .jp2    REG_SZ    
+    .j2k    REG_SZ    
+    .ppm    REG_SZ    
+    .pgm    REG_SZ    
+    .pbm    REG_SZ    
+    .dib    REG_SZ    
+    .ico    REG_SZ
+reg query HKCU\Software\Classes\NkartImageEditor.avif
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.avif
+    (Default)    REG_SZ    Nkart 图像编辑器
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.avif\DefaultIcon
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.avif\shell
+reg query HKCU\Software\Classes\NkartImageEditor.avif\DefaultIcon
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.avif\DefaultIcon
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe",0
+reg query HKCU\Software\Classes\NkartImageEditor.avif\shell\open\command
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.avif\shell\open\command
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe" "%1"
+reg query HKCU\Software\Classes\NkartImageEditor.bmp
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.bmp
+    (Default)    REG_SZ    Nkart 图像编辑器
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.bmp\DefaultIcon
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.bmp\shell
+reg query HKCU\Software\Classes\NkartImageEditor.bmp\DefaultIcon
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.bmp\DefaultIcon
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe",0
+reg query HKCU\Software\Classes\NkartImageEditor.bmp\shell\open\command
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.bmp\shell\open\command
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe" "%1"
+reg query HKCU\Software\Classes\NkartImageEditor.dib
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.dib
+    (Default)    REG_SZ    Nkart 图像编辑器
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.dib\DefaultIcon
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.dib\shell
+reg query HKCU\Software\Classes\NkartImageEditor.dib\DefaultIcon
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.dib\DefaultIcon
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe",0
+reg query HKCU\Software\Classes\NkartImageEditor.dib\shell\open\command
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.dib\shell\open\command
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe" "%1"
+reg query HKCU\Software\Classes\NkartImageEditor.gif
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.gif
+    (Default)    REG_SZ    Nkart 图像编辑器
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.gif\DefaultIcon
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.gif\shell
+reg query HKCU\Software\Classes\NkartImageEditor.gif\DefaultIcon
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.gif\DefaultIcon
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe",0
+reg query HKCU\Software\Classes\NkartImageEditor.gif\shell\open\command
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.gif\shell\open\command
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe" "%1"
+reg query HKCU\Software\Classes\NkartImageEditor.ico
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.ico
+    (Default)    REG_SZ    Nkart 图像编辑器
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.ico\DefaultIcon
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.ico\shell
+reg query HKCU\Software\Classes\NkartImageEditor.ico\DefaultIcon
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.ico\DefaultIcon
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe",0
+reg query HKCU\Software\Classes\NkartImageEditor.ico\shell\open\command
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.ico\shell\open\command
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe" "%1"
+reg query HKCU\Software\Classes\NkartImageEditor.j2k
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.j2k
+    (Default)    REG_SZ    Nkart 图像编辑器
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.j2k\DefaultIcon
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.j2k\shell
+reg query HKCU\Software\Classes\NkartImageEditor.j2k\DefaultIcon
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.j2k\DefaultIcon
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe",0
+reg query HKCU\Software\Classes\NkartImageEditor.j2k\shell\open\command
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.j2k\shell\open\command
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe" "%1"
+reg query HKCU\Software\Classes\NkartImageEditor.jp2
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.jp2
+    (Default)    REG_SZ    Nkart 图像编辑器
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.jp2\DefaultIcon
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.jp2\shell
+reg query HKCU\Software\Classes\NkartImageEditor.jp2\DefaultIcon
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.jp2\DefaultIcon
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe",0
+reg query HKCU\Software\Classes\NkartImageEditor.jp2\shell\open\command
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.jp2\shell\open\command
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe" "%1"
+reg query HKCU\Software\Classes\NkartImageEditor.jpeg
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.jpeg
+    (Default)    REG_SZ    Nkart 图像编辑器
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.jpeg\DefaultIcon
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.jpeg\shell
+reg query HKCU\Software\Classes\NkartImageEditor.jpeg\DefaultIcon
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.jpeg\DefaultIcon
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe",0
+reg query HKCU\Software\Classes\NkartImageEditor.jpeg\shell\open\command
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.jpeg\shell\open\command
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe" "%1"
+reg query HKCU\Software\Classes\NkartImageEditor.jpg
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.jpg
+    (Default)    REG_SZ    Nkart 图像编辑器
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.jpg\DefaultIcon
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.jpg\shell
+reg query HKCU\Software\Classes\NkartImageEditor.jpg\DefaultIcon
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.jpg\DefaultIcon
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe",0
+reg query HKCU\Software\Classes\NkartImageEditor.jpg\shell\open\command
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.jpg\shell\open\command
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe" "%1"
+reg query HKCU\Software\Classes\NkartImageEditor.jxl
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.jxl
+    (Default)    REG_SZ    Nkart 图像编辑器
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.jxl\DefaultIcon
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.jxl\shell
+reg query HKCU\Software\Classes\NkartImageEditor.jxl\DefaultIcon
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.jxl\DefaultIcon
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe",0
+reg query HKCU\Software\Classes\NkartImageEditor.jxl\shell\open\command
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.jxl\shell\open\command
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe" "%1"
+reg query HKCU\Software\Classes\NkartImageEditor.pbm
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.pbm
+    (Default)    REG_SZ    Nkart 图像编辑器
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.pbm\DefaultIcon
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.pbm\shell
+reg query HKCU\Software\Classes\NkartImageEditor.pbm\DefaultIcon
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.pbm\DefaultIcon
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe",0
+reg query HKCU\Software\Classes\NkartImageEditor.pbm\shell\open\command
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.pbm\shell\open\command
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe" "%1"
+reg query HKCU\Software\Classes\NkartImageEditor.pgm
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.pgm
+    (Default)    REG_SZ    Nkart 图像编辑器
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.pgm\DefaultIcon
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.pgm\shell
+reg query HKCU\Software\Classes\NkartImageEditor.pgm\DefaultIcon
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.pgm\DefaultIcon
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe",0
+reg query HKCU\Software\Classes\NkartImageEditor.pgm\shell\open\command
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.pgm\shell\open\command
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe" "%1"
+reg query HKCU\Software\Classes\NkartImageEditor.png
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.png
+    (Default)    REG_SZ    Nkart 图像编辑器
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.png\DefaultIcon
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.png\shell
+reg query HKCU\Software\Classes\NkartImageEditor.png\DefaultIcon
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.png\DefaultIcon
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe",0
+reg query HKCU\Software\Classes\NkartImageEditor.png\shell\open\command
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.png\shell\open\command
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe" "%1"
+reg query HKCU\Software\Classes\NkartImageEditor.ppm
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.ppm
+    (Default)    REG_SZ    Nkart 图像编辑器
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.ppm\DefaultIcon
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.ppm\shell
+reg query HKCU\Software\Classes\NkartImageEditor.ppm\DefaultIcon
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.ppm\DefaultIcon
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe",0
+reg query HKCU\Software\Classes\NkartImageEditor.ppm\shell\open\command
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.ppm\shell\open\command
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe" "%1"
+reg query HKCU\Software\Classes\NkartImageEditor.tif
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.tif
+    (Default)    REG_SZ    Nkart 图像编辑器
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.tif\DefaultIcon
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.tif\shell
+reg query HKCU\Software\Classes\NkartImageEditor.tif\DefaultIcon
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.tif\DefaultIcon
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe",0
+reg query HKCU\Software\Classes\NkartImageEditor.tif\shell\open\command
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.tif\shell\open\command
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe" "%1"
+reg query HKCU\Software\Classes\NkartImageEditor.tiff
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.tiff
+    (Default)    REG_SZ    Nkart 图像编辑器
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.tiff\DefaultIcon
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.tiff\shell
+reg query HKCU\Software\Classes\NkartImageEditor.tiff\DefaultIcon
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.tiff\DefaultIcon
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe",0
+reg query HKCU\Software\Classes\NkartImageEditor.tiff\shell\open\command
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.tiff\shell\open\command
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe" "%1"
+reg query HKCU\Software\Classes\NkartImageEditor.webp
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.webp
+    (Default)    REG_SZ    Nkart 图像编辑器
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.webp\DefaultIcon
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.webp\shell
+reg query HKCU\Software\Classes\NkartImageEditor.webp\DefaultIcon
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.webp\DefaultIcon
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe",0
+reg query HKCU\Software\Classes\NkartImageEditor.webp\shell\open\command
+
+HKEY_CURRENT_USER\Software\Classes\NkartImageEditor.webp\shell\open\command
+    (Default)    REG_SZ    "C:\W98VerifyApp\NkartImageEditor.exe" "%1"
+---- 留证结束 ----
+读回断言：
+  OK   png ProgID 默认显示名
+  OK   png OpenWithProgids 有本程序 ProgID
+  OK   png DefaultIcon
+  OK   png 打开命令
+  OK   jpg ProgID 默认显示名
+  OK   jpg OpenWithProgids 有本程序 ProgID
+  OK   jpg DefaultIcon
+  OK   jpg 打开命令
+  OK   jpeg ProgID 默认显示名
+  OK   jpeg OpenWithProgids 有本程序 ProgID
+  OK   jpeg DefaultIcon
+  OK   jpeg 打开命令
+  OK   webp ProgID 默认显示名
+  OK   webp OpenWithProgids 有本程序 ProgID
+  OK   webp DefaultIcon
+  OK   webp 打开命令
+  OK   avif ProgID 默认显示名
+  OK   avif OpenWithProgids 有本程序 ProgID
+  OK   avif DefaultIcon
+  OK   avif 打开命令
+  OK   bmp ProgID 默认显示名
+  OK   bmp OpenWithProgids 有本程序 ProgID
+  OK   bmp DefaultIcon
+  OK   bmp 打开命令
+  OK   tif ProgID 默认显示名
+  OK   tif OpenWithProgids 有本程序 ProgID
+  OK   tif DefaultIcon
+  OK   tif 打开命令
+  OK   tiff ProgID 默认显示名
+  OK   tiff OpenWithProgids 有本程序 ProgID
+  OK   tiff DefaultIcon
+  OK   tiff 打开命令
+  OK   gif ProgID 默认显示名
+  OK   gif OpenWithProgids 有本程序 ProgID
+  OK   gif DefaultIcon
+  OK   gif 打开命令
+  OK   jxl ProgID 默认显示名
+  OK   jxl OpenWithProgids 有本程序 ProgID
+  OK   jxl DefaultIcon
+  OK   jxl 打开命令
+  OK   jp2 ProgID 默认显示名
+  OK   jp2 OpenWithProgids 有本程序 ProgID
+  OK   jp2 DefaultIcon
+  OK   jp2 打开命令
+  OK   j2k ProgID 默认显示名
+  OK   j2k OpenWithProgids 有本程序 ProgID
+  OK   j2k DefaultIcon
+  OK   j2k 打开命令
+  OK   ppm ProgID 默认显示名
+  OK   ppm OpenWithProgids 有本程序 ProgID
+  OK   ppm DefaultIcon
+  OK   ppm 打开命令
+  OK   pgm ProgID 默认显示名
+  OK   pgm OpenWithProgids 有本程序 ProgID
+  OK   pgm DefaultIcon
+  OK   pgm 打开命令
+  OK   pbm ProgID 默认显示名
+  OK   pbm OpenWithProgids 有本程序 ProgID
+  OK   pbm DefaultIcon
+  OK   pbm 打开命令
+  OK   dib ProgID 默认显示名
+  OK   dib OpenWithProgids 有本程序 ProgID
+  OK   dib DefaultIcon
+  OK   dib 打开命令
+  OK   ico ProgID 默认显示名
+  OK   ico OpenWithProgids 有本程序 ProgID
+  OK   ico DefaultIcon
+  OK   ico 打开命令
+  OK   Applications FriendlyAppName
+  OK   Applications 打开命令
+  OK   SupportedTypes 17 个扩展
+  OK   命令串语义（引号包 exe + 引号包 %1）
+清理：删除本脚本触碰的键…
+还原备份…
+还原复核：
+  既有 NkartImageEditor.png 默认值还原后=''（备份期望=''）
+W98 reg 验证全部通过 ✔

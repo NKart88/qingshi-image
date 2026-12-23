@@ -1,0 +1,55 @@
+==================== 08 stage08 ====================
+[08] files: ['轻识好物-01-帆布托特包.jpg', '轻识好物-02-陶瓷马克杯.jpg', '轻识好物-03-无线头戴耳机.jpg', '轻识好物-04-保温随行杯.jpg', '轻识好物-05-轻便运动鞋.jpg', '轻识好物-06-桌面台灯.jpg', '轻识好物-07-落地绿植.jpg', '轻识好物-08-复古相机.jpg', '超大尺寸示例-20000x20000.png']
+qt.gui.imageio: QImageIOHandler: Rejecting image as it exceeds the current allocation limit of 256 megabytes
+任务失败 src=C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\_w235_demo\batch\超大尺寸示例-20000x20000.png dst=C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\_w235_demo\_run_out\超大尺寸示例-20000x20000.jpg 阶段=-
+Traceback (most recent call last):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\app.py", line 358, in run
+    result = core.run_job(job=self.job, progress=prog,
+                          should_cancel=should_cancel)
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\core.py", line 3170, in run_job
+    result = compress_to_size(job, progress, should_cancel)
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\core.py", line 1550, in compress_to_size
+    raw_w, raw_h = read_size(job.src)      # 原始尺寸（构造 ffmpeg 裁剪滤镜要用）
+                   ~~~~~~~~~^^^^^^^^^
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\core.py", line 414, in read_size
+    with Image.open(path) as im:
+         ~~~~~~~~~~^^^^^^
+  File "C:\Users\82389\AppData\Roaming\Python\Python314\site-packages\PIL\Image.py", line 3689, in open
+    im = _open_core(fp, filename, prefix, formats)
+  File "C:\Users\82389\AppData\Roaming\Python\Python314\site-packages\PIL\Image.py", line 3678, in _open_core
+    _decompression_bomb_check(im.size)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\82389\AppData\Roaming\Python\Python314\site-packages\PIL\Image.py", line 3575, in _decompression_bomb_check
+    raise DecompressionBombError(msg)
+PIL.Image.DecompressionBombError: Image size (400000000 pixels) exceeds limit of 178956970 pixels, could be decompression bomb DOS attack.
+
+任务失败 src=C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\_w235_demo\batch\超大尺寸示例-20000x20000.png dst=C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\_w235_demo\_run_out\超大尺寸示例-20000x20000.jpg 阶段=-
+Traceback (most recent call last):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\app.py", line 358, in run
+    result = core.run_job(job=self.job, progress=prog,
+                          should_cancel=should_cancel)
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\core.py", line 3170, in run_job
+    result = compress_to_size(job, progress, should_cancel)
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\core.py", line 1550, in compress_to_size
+    raw_w, raw_h = read_size(job.src)      # 原始尺寸（构造 ffmpeg 裁剪滤镜要用）
+                   ~~~~~~~~~^^^^^^^^^
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\core.py", line 414, in read_size
+    with Image.open(path) as im:
+         ~~~~~~~~~~^^^^^^
+  File "C:\Users\82389\AppData\Roaming\Python\Python314\site-packages\PIL\Image.py", line 3689, in open
+    im = _open_core(fp, filename, prefix, formats)
+  File "C:\Users\82389\AppData\Roaming\Python\Python314\site-packages\PIL\Image.py", line 3678, in _open_core
+    _decompression_bomb_check(im.size)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\82389\AppData\Roaming\Python\Python314\site-packages\PIL\Image.py", line 3575, in _decompression_bomb_check
+    raise DecompressionBombError(msg)
+PIL.Image.DecompressionBombError: Image size (400000000 pixels) exceeds limit of 178956970 pixels, could be decompression bomb DOS attack.
+
+[08] batch 0.0s status: {'失败': 1, '完成': 8}
+[08] summary visible=False text='成功 8 张 · 源 673.26 KB → 584.79 KB（省 13%）' bar=66
+[08-结果回执-成功失败清单-深色.png] 3640x2048 220305 bytes OK
+[08b] dialog rel (380,279) k=2.00 size 1200x940
+[08b-导出汇总-成功失败清单-深色.png] 3640x2048 342652 bytes OK
+[08] DONE 15.0s
+
+W235 SHOTS PASS (2/2)

@@ -1,0 +1,36 @@
+C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w244_info_check.py:147: DeprecationWarning: 'mode' parameter for changing data types is deprecated and will be removed in Pillow 13 (2026-10-15)
+  Image.fromarray(arr, mode="I;16").save(p16)
+============================================================
+[A] demo_exif.jpg 字段值 vs Pillow 直读
+DEMO exists: True C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w242_shots\_src\demo_exif.jpg
+Pillow raw EXIF keys: [271, 272, 305, 34665, 34853]
+image_info exif: {'相机': 'NKart Demo Cam', '镜头': 'NK 35mm f/1.8', '拍摄时间': '2026:12:23 01:30:00', '光圈': 'f/2.8', '快门': '1/250 s', 'ISO': 'ISO 400', '焦距': '35 mm', 'GPS': '39.907222° N, 116.391389° E', 'Software': 'Stable Diffusion WebUI', 'AI 标记': '文本匹配：Stable Diffusion'}
+image_info details: [('色度采样', '4:2:0'), ('扫描方式', '基线'), ('估计质量', '约 90（估计）'), ('EXIF 缩略图', '无')]
+image_info color: {'icc': '无', 'alpha': False}
+ok A1 有 EXIF（demo_exif.jpg）
+ok A12 AI 标记真阳性（Software=Stable Diffusion WebUI）：'文本匹配：Stable Diffusion'
+ok A13 无 AI 元数据不误标：None
+ok A2 尺寸一致 1600x1000
+ok A3 格式 JPEG
+ok A4 文件字节一致
+ok A5 相机 'NKart Demo Cam' == Pillow 'NKart Demo Cam'
+ok A6 光圈 'f/2.8' ↔ 2.8
+ok A7 ISO 'ISO 400' ↔ 400
+ok A8 快门 '1/250 s' ↔ 0.004
+ok A9 焦距 '35 mm' ↔ 35.0
+ok A10 Software 'Stable Diffusion WebUI' ↔ 'Stable Diffusion WebUI'
+ok A11 GPS 存在 ↔ 显示 GPS（39.907222° N, 116.391389° E）
+
+[B] 无 EXIF 图：拍摄信息卡整组隐藏
+ok B1 无 EXIF 数据：{}
+ok B2 拍摄信息卡应整组隐藏
+ok B3 反向对照：有 EXIF 必须显示
+
+[C] 16bit PNG：手写 chunk 位深
+chunk 手读 bit depth: 16
+ok C1 文件 IHDR 确为 16bit
+image_info details: [('位深', '16 bit'), ('颜色类型', '0（灰度）'), ('隔行', '否'), ('gAMA', '无'), ('iCCP', '无'), ('文本块', '无')]
+ok C2 image_info 位深=16 bit：'16 bit'
+
+============================================================
+W244_INFO_CHECK: PASS

@@ -1,0 +1,6 @@
+HEAD=97ec77a0a8bab45bf27ca312097990b2085d3c4c
+EXE=dist\NkartImageEditor\NkartImageEditor.exe
+EXE_SHA256=e2df21ca2d04cf9fc5d5d337775dc3256134e79362c6900a2ee46bdc983fa53a
+SETUP=dist\NkartSetup.exe
+SETUP_SHA256=7c4f0ddeb743c1fac50e1019259d7be357be1c6e3ea1e7ff11f8479a192b7515
+BUILD=build_w112f_src (git archive of HEAD) 2026-12-18 final W112 1.3.0

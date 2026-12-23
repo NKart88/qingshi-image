@@ -1,0 +1,6 @@
+GATE_test=0
+GATE_gui=0
+GATE_tokens=0
+GATE_build_theme=0
+GATE_w2=0
+GATE_w14=0

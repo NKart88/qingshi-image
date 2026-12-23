@@ -1,0 +1,7 @@
+platform windows DPR 2.0
+max True window geo (0, 48, 1920, 1032) frame (1, -6, 1918, 1085)
+custom frame True
+global 0 0
+grab 3840 2064
+strip 1040 180 at 0 0
+DONE

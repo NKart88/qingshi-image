@@ -1,0 +1,19 @@
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+[w254-窗口-看图-浅.png] 1280x860 38773 bytes OK
+[w254-悬浮条-放大-浅.png] 456x138 24496 bytes OK
+[w254-顶栏-胶囊关于-放大-浅.png] 414x129 21474 bytes OK
+[w254-窗口-编辑-浅.png] 1280x860 58316 bytes OK
+[w255-底栏-放大-浅.png] 1740x100 44257 bytes OK
+[w255-底栏-四钮-放大-浅.png] 692x100 25336 bytes OK
+[w254-窗口-看图-深.png] 1280x860 40447 bytes OK
+[w254-悬浮条-放大-深.png] 456x138 27419 bytes OK
+[w254-顶栏-胶囊关于-放大-深.png] 414x129 24452 bytes OK
+[w254-窗口-编辑-深.png] 1280x860 58949 bytes OK
+[w255-底栏-放大-深.png] 1740x100 48202 bytes OK
+[w255-底栏-四钮-放大-深.png] 692x100 27865 bytes OK
+W254SHOTS PASS 12/12

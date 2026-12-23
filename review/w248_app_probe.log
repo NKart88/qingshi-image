@@ -1,0 +1,6 @@
+CARCH keys: ['app', 'PYZ.pyz']
+PYZ no app KeyError("No entry named 'app' found in the archive!")
+PYZ no app.py KeyError("No entry named 'app.py' found in the archive!")
+PYZ no main KeyError("No entry named 'main' found in the archive!")
+PYZ no __main__ KeyError("No entry named '__main__' found in the archive!")
+PYZ top-level names containing app: []

@@ -1,0 +1,62 @@
+﻿cmd : QFontDatabase: Cannot find font directory C:/Users/82389/AppData/Roaming/Python/Python314/site-packages/PySide6/l
+ib/fonts.
+所在位置 行:1 字符: 163
++ ... offscreen'; cmd /c "C:\Python314\python.exe -X utf8 review\w242_probe ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (QFontDatabase: ...ide6/lib/fonts.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontcon
+fig.
+JPEG details: [('色度采样', '4:2:0'), ('扫描方式', '基线'), ('估计质量', '约 90（估计）'), ('EXIF 缩略图', '无')]
+ok JPEG 色度采样
+ok JPEG 基线
+ok JPEG 估计质量 90
+ok JPEG EXIF 缩略图字段
+ok JPEG ICC
+ok JPEG palette 1..5
+ok palette pct
+ok info 不直接含长宽比（UI 计算）
+PNG details: [('位深', '8 bit'), ('颜色类型', '6（RGBA）'), ('隔行', '否'), ('gAMA', '无'), ('iCCP', '无'), ('文本块', '有')] {'Software': 'Stable Diffusion WebUI', 'AI 标记': '文本匹配：Stable Diffusion'} {'icc': '无', 'alpha': True}
+ok PNG 位深
+ok PNG 颜色类型
+ok PNG 文本块
+ok PNG alpha
+ok PNG AI 文本匹配
+ok PNG Software
+GIF details: [('帧数', '3'), ('循环', '无限循环'), ('延时', '总 0.30 s · 平均 100 ms')]
+ok GIF 帧数
+ok GIF 循环
+ok GIF 延时
+WEBP False [('压缩方式', '有损（VP8）')]
+ok WEBP 有损
+WEBP True [('压缩方式', '无损（VP8L）')]
+ok WEBP 无损
+TIFF details: [('页数', '2'), ('首页压缩', 'LZW')] pages 2
+ok TIFF 多页
+ok TIFF 页数 detail
+ok TIFF LZW
+EXIF: {'相机': 'TestCam X100', '拍摄时间': '2024:01:02 03:04:05', '光圈': 'f/2.8', '快门': '1/250 s', 'ISO': 'ISO 400', '焦距': '50 mm', 'GPS': '39.907222° N, 116.391389° E', 'Software': 'Photoshop'}
+ok EXIF 相机
+ok EXIF 拍摄时间
+ok EXIF 光圈
+ok EXIF 快门
+ok EXIF ISO
+ok EXIF 焦距
+ok EXIF GPS
+ok EXIF Software
+ok 无 AI 文本时无标记
+ok InfoPanel 固定 256
+ok 面板 PDF 页数
+ok 面板精确字节
+ok 无 EXIF 时拍摄卡隐藏
+ok PDF 格式卡页数
+ok 面板尺寸
+ok 面板长宽比
+ok 面板百万像素
+ok 面板方向
+ok 面板 DPI
+ok 面板 EXIF
+ok 有 EXIF 时拍摄卡显示
+ok 面板色板
+PROBE_FAILS 0 []

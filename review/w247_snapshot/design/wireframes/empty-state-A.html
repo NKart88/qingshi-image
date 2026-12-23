@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<!-- Nkart 看图空态 · 方案 A「聚焦单 CTA + 拖放容器」极简引导页
+     令牌取自 design/tokens_light.py（浅色默认主题）。深色版仅换色板，几何不变。
+     这是线框 mock，非业务代码。 -->
+<html lang="zh-CN"><head><meta charset="utf-8"><title>空态 A · 聚焦引导</title>
+<style>
+  :root{
+    --bg-base:#eef0f4; --bg-card:#fff; --bg-raise:#f4f6f9; --canvas:#f4f5f8;
+    --brand:#4553d6; --brand-hover:#4d5ade; --brand-ink:#3a48c2; --brand-soft:#eef0fd; --bg-sel:#e7ecfc;
+    --fg-strong:#14161c; --fg:#242a35; --fg-2:#4f5869; --fg-muted:#6b7488; --fg-disabled:#aab1be;
+    --line:#e3e6ec; --line-input:#c9cfd9; --field-bg:#f4f5f7;
+    --r-card:16px; --r-field:12px; --r-ctl:8px; --r-sm:6px;
+    --shadow:0 14px 34px rgba(20,22,40,.10); /* theme_manager._SHADOW 浅色 blur34/offset14 */
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#c9ccd4;font-family:"Segoe UI","Microsoft YaHei",system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;color:var(--fg)}
+  .win{width:820px;height:600px;background:var(--bg-base);border-radius:12px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.28);display:flex;flex-direction:column}
+  /* 顶栏 */
+  .titlebar{height:40px;display:flex;align-items:center;gap:10px;padding:0 14px;background:var(--bg-card);border-bottom:1px solid var(--line)}
+  .logo{width:20px;height:20px;border-radius:6px;background:linear-gradient(135deg,#6e7cff,#4655db 52%,#2f37b4)}
+  .appname{font-weight:800;color:var(--brand-ink);font-size:15px;letter-spacing:.3px}
+  .filestate{margin-left:8px;font-size:12.5px;color:var(--fg-muted)} /* 「未打开图片」 */
+  .winbtns{margin-left:auto;display:flex;gap:14px;color:var(--fg-2);font-size:13px}
+  /* 主体：拖放容器 = 视觉重心 */
+  .stage{flex:1;display:flex;align-items:center;justify-content:center;padding:28px}
+  .dropzone{width:560px;height:100%;max-height:440px;border:1.5px dashed var(--line-input);border-radius:var(--r-card);
+    background:linear-gradient(180deg,var(--bg-card),#fbfcff);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;text-align:center}
+  .eyebrow{font-size:11px;letter-spacing:2px;color:var(--brand-ink);text-transform:uppercase;margin-bottom:14px}
+  .dz-ico{width:64px;height:64px;border-radius:18px;background:var(--brand-soft);display:grid;place-items:center;margin-bottom:18px}
+  .dz-ico svg{width:34px;height:34px;stroke:var(--brand-ink);fill:none;stroke-width:1.7}
+  .dz-title{font-size:22px;font-weight:700;color:var(--fg-strong);margin-bottom:8px}
+  .dz-sub{font-size:13.5px;color:var(--fg-2);margin-bottom:26px}
+  /* 唯一主 CTA */
+  .cta{height:46px;padding:0 30px;border:none;border-radius:var(--r-ctl);background:var(--brand);color:#fff;font-size:15px;font-weight:600;box-shadow:var(--shadow);cursor:pointer}
+  .cta:hover{background:var(--brand-hover)}
+  /* 次级动作：文字链，降级 */
+  .links{display:flex;gap:22px;margin-top:20px;font-size:13.5px}
+  .links a{color:var(--fg-2);text-decoration:none;cursor:pointer}
+  .links a:hover{color:var(--brand-ink)}
+  .links .sep{color:var(--line-input)}
+  /* 最近打开 */
+  .recent{margin-top:30px;width:100%;max-width:420px}
+  .recent-h{font-size:11.5px;color:var(--fg-muted);letter-spacing:.5px;text-align:left;margin-bottom:10px}
+  .chips{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+  .chip{height:30px;padding:0 12px;border-radius:15px;background:var(--field-bg);color:var(--fg-2);font-size:12.5px;display:flex;align-items:center;gap:7px;cursor:pointer}
+  .chip:hover{background:var(--bg-sel);color:var(--brand-ink)}
+  .chip .dot{width:6px;height:6px;border-radius:50%;background:var(--brand-ink);opacity:.55}
+  /* 底部悬浮任务条：空态隐藏 */
+  .taskbar{margin:0 20px 16px;height:0;overflow:hidden}
+  .note{position:absolute;right:24px;bottom:20px;font-size:11px;color:var(--fg-disabled)}
+  .wrap{position:relative}
+</style></head>
+<body>
+<div class="win">
+  <div class="titlebar">
+    <div class="logo"></div><div class="appname">Nkart</div>
+    <div class="filestate">未打开图片</div>
+    <div class="winbtns"><span>—</span><span>□</span><span>✕</span></div>
+  </div>
+  <div class="stage">
+    <div class="dropzone">
+      <div class="eyebrow">Nkart · 图片批量处理</div>
+      <div class="dz-ico"><svg viewBox="0 0 24 24"><path d="M12 16V4M8 8l4-4 4 4"/><path d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg></div>
+      <div class="dz-title">拖入图片，开始处理</div>
+      <div class="dz-sub">把图片或整个文件夹拖到这里，或点击下方打开</div>
+      <button class="cta">打开图片</button>
+      <div class="links"><a>打开整个文件夹</a><span class="sep">·</span><a>批量处理</a></div>
+      <div class="recent">
+        <div class="recent-h">最近打开</div>
+        <div class="chips">
+          <div class="chip"><span class="dot"></span>商品主图 · 12月18日</div>
+          <div class="chip"><span class="dot"></span>详情页素材</div>
+          <div class="chip"><span class="dot"></span>微信图片_2026</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="taskbar"></div>
+</div>
+<div class="wrap"><div class="note">空态：底部悬浮任务条隐藏（无文件队列）</div></div>
+</body></html>

@@ -1,0 +1,1588 @@
+﻿2026-12-21 10:55:58.964   Log opened. (Time zone: UTC+08:00)
+2026-12-21 10:55:58.964   Setup version: Inno Setup version 6.7.3
+2026-12-21 10:55:58.965   Original Setup EXE: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\NkartSetup_smoke.exe
+2026-12-21 10:55:58.965   Setup command line: /SL5="$120A4C,47240154,897536,C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\NkartSetup_smoke.exe" /SP- /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /NOICONS /DIR="C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common" /TASKS="assoc_png,assoc_jpg" /LOG="C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w134_smoke\install_A_two_common.log"
+2026-12-21 10:55:58.965   Windows version: 10.0.26300
+2026-12-21 10:55:58.965   Windows architecture: x64 (64-bit)
+2026-12-21 10:55:58.965   Machine types supported by system: x86 x64
+2026-12-21 10:55:58.965   User privileges: None
+2026-12-21 10:55:58.968   Administrative install mode: No
+2026-12-21 10:55:58.968   Install mode root key: HKEY_CURRENT_USER
+2026-12-21 10:55:58.968   64-bit install mode: Yes
+2026-12-21 10:55:58.968   RedirectionGuard status for current process: Enabled in enforcing mode
+2026-12-21 10:55:58.969   Created temporary directory: C:\Users\82389\AppData\Local\Temp\is-F8FE71V32W.tmp
+2026-12-21 10:55:59.085   Found 98 files to register with RestartManager.
+2026-12-21 10:55:59.085   Calling RestartManager's RmGetList.
+2026-12-21 10:55:59.095   RmGetList finished successfully.
+2026-12-21 10:55:59.095   RestartManager found no applications using one of our files.
+2026-12-21 10:55:59.099   Starting the installation process.
+2026-12-21 10:55:59.100   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common
+2026-12-21 10:55:59.101   Directory for uninstall files: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common
+2026-12-21 10:55:59.101   Creating new uninstall log: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\unins000.dat
+2026-12-21 10:55:59.103   -- File entry --
+2026-12-21 10:55:59.103   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\unins000.exe
+2026-12-21 10:55:59.103   Non-default bitness: 32-bit
+2026-12-21 10:55:59.105   Time stamp of our file: 2026-12-21 10:55:58.548
+2026-12-21 10:55:59.105   Installing the file.
+2026-12-21 10:55:59.114   Successfully installed the file.
+2026-12-21 10:55:59.114   -- File entry --
+2026-12-21 10:55:59.114   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\NkartImageEditor.exe
+2026-12-21 10:55:59.114   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.114   Installing the file.
+2026-12-21 10:55:59.179   Successfully installed the file.
+2026-12-21 10:55:59.179   -- File entry --
+2026-12-21 10:55:59.179   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\README.txt
+2026-12-21 10:55:59.180   Time stamp of our file: 2026-12-18 11:24:04.000
+2026-12-21 10:55:59.180   Installing the file.
+2026-12-21 10:55:59.181   Successfully installed the file.
+2026-12-21 10:55:59.181   -- File entry --
+2026-12-21 10:55:59.181   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\logs\nkart.log
+2026-12-21 10:55:59.181   Time stamp of our file: 2026-12-19 19:16:42.000
+2026-12-21 10:55:59.181   Installing the file.
+2026-12-21 10:55:59.181   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\logs
+2026-12-21 10:55:59.182   Successfully installed the file.
+2026-12-21 10:55:59.182   -- File entry --
+2026-12-21 10:55:59.182   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-core-console-l1-1-0.dll
+2026-12-21 10:55:59.182   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.182   Installing the file.
+2026-12-21 10:55:59.182   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal
+2026-12-21 10:55:59.183   Successfully installed the file.
+2026-12-21 10:55:59.183   -- File entry --
+2026-12-21 10:55:59.183   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-core-datetime-l1-1-0.dll
+2026-12-21 10:55:59.184   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.184   Installing the file.
+2026-12-21 10:55:59.185   Successfully installed the file.
+2026-12-21 10:55:59.185   -- File entry --
+2026-12-21 10:55:59.185   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-core-debug-l1-1-0.dll
+2026-12-21 10:55:59.185   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.185   Installing the file.
+2026-12-21 10:55:59.186   Successfully installed the file.
+2026-12-21 10:55:59.186   -- File entry --
+2026-12-21 10:55:59.186   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-core-errorhandling-l1-1-0.dll
+2026-12-21 10:55:59.186   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.187   Installing the file.
+2026-12-21 10:55:59.188   Successfully installed the file.
+2026-12-21 10:55:59.188   -- File entry --
+2026-12-21 10:55:59.188   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-core-file-l1-1-0.dll
+2026-12-21 10:55:59.188   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.188   Installing the file.
+2026-12-21 10:55:59.189   Successfully installed the file.
+2026-12-21 10:55:59.189   -- File entry --
+2026-12-21 10:55:59.189   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-core-file-l1-2-0.dll
+2026-12-21 10:55:59.189   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.189   Installing the file.
+2026-12-21 10:55:59.190   Successfully installed the file.
+2026-12-21 10:55:59.190   -- File entry --
+2026-12-21 10:55:59.190   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-core-file-l2-1-0.dll
+2026-12-21 10:55:59.191   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.191   Installing the file.
+2026-12-21 10:55:59.192   Successfully installed the file.
+2026-12-21 10:55:59.192   -- File entry --
+2026-12-21 10:55:59.192   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-core-handle-l1-1-0.dll
+2026-12-21 10:55:59.192   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.192   Installing the file.
+2026-12-21 10:55:59.193   Successfully installed the file.
+2026-12-21 10:55:59.193   -- File entry --
+2026-12-21 10:55:59.193   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-core-heap-l1-1-0.dll
+2026-12-21 10:55:59.193   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.193   Installing the file.
+2026-12-21 10:55:59.194   Successfully installed the file.
+2026-12-21 10:55:59.194   -- File entry --
+2026-12-21 10:55:59.194   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-core-interlocked-l1-1-0.dll
+2026-12-21 10:55:59.194   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.194   Installing the file.
+2026-12-21 10:55:59.195   Successfully installed the file.
+2026-12-21 10:55:59.195   -- File entry --
+2026-12-21 10:55:59.195   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-core-libraryloader-l1-1-0.dll
+2026-12-21 10:55:59.195   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.195   Installing the file.
+2026-12-21 10:55:59.196   Successfully installed the file.
+2026-12-21 10:55:59.196   -- File entry --
+2026-12-21 10:55:59.197   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-core-localization-l1-2-0.dll
+2026-12-21 10:55:59.197   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.197   Installing the file.
+2026-12-21 10:55:59.198   Successfully installed the file.
+2026-12-21 10:55:59.198   -- File entry --
+2026-12-21 10:55:59.198   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-core-memory-l1-1-0.dll
+2026-12-21 10:55:59.198   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.198   Installing the file.
+2026-12-21 10:55:59.199   Successfully installed the file.
+2026-12-21 10:55:59.199   -- File entry --
+2026-12-21 10:55:59.199   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-core-namedpipe-l1-1-0.dll
+2026-12-21 10:55:59.199   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.199   Installing the file.
+2026-12-21 10:55:59.200   Successfully installed the file.
+2026-12-21 10:55:59.200   -- File entry --
+2026-12-21 10:55:59.201   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-core-processenvironment-l1-1-0.dll
+2026-12-21 10:55:59.201   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.201   Installing the file.
+2026-12-21 10:55:59.202   Successfully installed the file.
+2026-12-21 10:55:59.202   -- File entry --
+2026-12-21 10:55:59.202   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-core-processthreads-l1-1-0.dll
+2026-12-21 10:55:59.202   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.202   Installing the file.
+2026-12-21 10:55:59.203   Successfully installed the file.
+2026-12-21 10:55:59.203   -- File entry --
+2026-12-21 10:55:59.204   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-core-processthreads-l1-1-1.dll
+2026-12-21 10:55:59.204   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.204   Installing the file.
+2026-12-21 10:55:59.205   Successfully installed the file.
+2026-12-21 10:55:59.205   -- File entry --
+2026-12-21 10:55:59.205   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-core-profile-l1-1-0.dll
+2026-12-21 10:55:59.205   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.205   Installing the file.
+2026-12-21 10:55:59.206   Successfully installed the file.
+2026-12-21 10:55:59.206   -- File entry --
+2026-12-21 10:55:59.206   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-core-rtlsupport-l1-1-0.dll
+2026-12-21 10:55:59.206   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.206   Installing the file.
+2026-12-21 10:55:59.207   Successfully installed the file.
+2026-12-21 10:55:59.207   -- File entry --
+2026-12-21 10:55:59.207   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-core-string-l1-1-0.dll
+2026-12-21 10:55:59.207   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.207   Installing the file.
+2026-12-21 10:55:59.208   Successfully installed the file.
+2026-12-21 10:55:59.208   -- File entry --
+2026-12-21 10:55:59.208   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-core-synch-l1-1-0.dll
+2026-12-21 10:55:59.208   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.208   Installing the file.
+2026-12-21 10:55:59.209   Successfully installed the file.
+2026-12-21 10:55:59.209   -- File entry --
+2026-12-21 10:55:59.209   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-core-synch-l1-2-0.dll
+2026-12-21 10:55:59.209   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.209   Installing the file.
+2026-12-21 10:55:59.210   Successfully installed the file.
+2026-12-21 10:55:59.210   -- File entry --
+2026-12-21 10:55:59.210   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-core-sysinfo-l1-1-0.dll
+2026-12-21 10:55:59.210   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.210   Installing the file.
+2026-12-21 10:55:59.211   Successfully installed the file.
+2026-12-21 10:55:59.211   -- File entry --
+2026-12-21 10:55:59.211   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-core-timezone-l1-1-0.dll
+2026-12-21 10:55:59.212   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.212   Installing the file.
+2026-12-21 10:55:59.213   Successfully installed the file.
+2026-12-21 10:55:59.213   -- File entry --
+2026-12-21 10:55:59.213   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-core-util-l1-1-0.dll
+2026-12-21 10:55:59.213   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.213   Installing the file.
+2026-12-21 10:55:59.214   Successfully installed the file.
+2026-12-21 10:55:59.214   -- File entry --
+2026-12-21 10:55:59.214   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-crt-conio-l1-1-0.dll
+2026-12-21 10:55:59.214   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.214   Installing the file.
+2026-12-21 10:55:59.215   Successfully installed the file.
+2026-12-21 10:55:59.215   -- File entry --
+2026-12-21 10:55:59.215   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-crt-convert-l1-1-0.dll
+2026-12-21 10:55:59.215   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.215   Installing the file.
+2026-12-21 10:55:59.216   Successfully installed the file.
+2026-12-21 10:55:59.216   -- File entry --
+2026-12-21 10:55:59.216   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-crt-environment-l1-1-0.dll
+2026-12-21 10:55:59.217   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.217   Installing the file.
+2026-12-21 10:55:59.218   Successfully installed the file.
+2026-12-21 10:55:59.218   -- File entry --
+2026-12-21 10:55:59.218   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-crt-filesystem-l1-1-0.dll
+2026-12-21 10:55:59.218   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.218   Installing the file.
+2026-12-21 10:55:59.219   Successfully installed the file.
+2026-12-21 10:55:59.219   -- File entry --
+2026-12-21 10:55:59.219   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-crt-heap-l1-1-0.dll
+2026-12-21 10:55:59.219   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.219   Installing the file.
+2026-12-21 10:55:59.220   Successfully installed the file.
+2026-12-21 10:55:59.220   -- File entry --
+2026-12-21 10:55:59.220   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-crt-locale-l1-1-0.dll
+2026-12-21 10:55:59.220   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.221   Installing the file.
+2026-12-21 10:55:59.221   Successfully installed the file.
+2026-12-21 10:55:59.221   -- File entry --
+2026-12-21 10:55:59.222   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-crt-math-l1-1-0.dll
+2026-12-21 10:55:59.222   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.222   Installing the file.
+2026-12-21 10:55:59.223   Successfully installed the file.
+2026-12-21 10:55:59.223   -- File entry --
+2026-12-21 10:55:59.223   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-crt-private-l1-1-0.dll
+2026-12-21 10:55:59.223   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.223   Installing the file.
+2026-12-21 10:55:59.225   Successfully installed the file.
+2026-12-21 10:55:59.225   -- File entry --
+2026-12-21 10:55:59.225   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-crt-process-l1-1-0.dll
+2026-12-21 10:55:59.225   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.225   Installing the file.
+2026-12-21 10:55:59.226   Successfully installed the file.
+2026-12-21 10:55:59.226   -- File entry --
+2026-12-21 10:55:59.226   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-crt-runtime-l1-1-0.dll
+2026-12-21 10:55:59.226   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.226   Installing the file.
+2026-12-21 10:55:59.227   Successfully installed the file.
+2026-12-21 10:55:59.227   -- File entry --
+2026-12-21 10:55:59.227   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-crt-stdio-l1-1-0.dll
+2026-12-21 10:55:59.228   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.228   Installing the file.
+2026-12-21 10:55:59.229   Successfully installed the file.
+2026-12-21 10:55:59.229   -- File entry --
+2026-12-21 10:55:59.229   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-crt-string-l1-1-0.dll
+2026-12-21 10:55:59.229   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.229   Installing the file.
+2026-12-21 10:55:59.230   Successfully installed the file.
+2026-12-21 10:55:59.230   -- File entry --
+2026-12-21 10:55:59.230   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-crt-time-l1-1-0.dll
+2026-12-21 10:55:59.230   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.230   Installing the file.
+2026-12-21 10:55:59.231   Successfully installed the file.
+2026-12-21 10:55:59.232   -- File entry --
+2026-12-21 10:55:59.232   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-crt-utility-l1-1-0.dll
+2026-12-21 10:55:59.232   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.232   Installing the file.
+2026-12-21 10:55:59.233   Successfully installed the file.
+2026-12-21 10:55:59.233   -- File entry --
+2026-12-21 10:55:59.233   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\base_library.zip
+2026-12-21 10:55:59.233   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.233   Installing the file.
+2026-12-21 10:55:59.256   Successfully installed the file.
+2026-12-21 10:55:59.256   -- File entry --
+2026-12-21 10:55:59.256   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\icon.ico
+2026-12-21 10:55:59.256   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.256   Installing the file.
+2026-12-21 10:55:59.258   Successfully installed the file.
+2026-12-21 10:55:59.258   -- File entry --
+2026-12-21 10:55:59.258   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\libcrypto-3.dll
+2026-12-21 10:55:59.258   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.258   Installing the file.
+2026-12-21 10:55:59.364   Successfully installed the file.
+2026-12-21 10:55:59.364   -- File entry --
+2026-12-21 10:55:59.364   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\libffi-8.dll
+2026-12-21 10:55:59.364   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.364   Installing the file.
+2026-12-21 10:55:59.366   Successfully installed the file.
+2026-12-21 10:55:59.366   -- File entry --
+2026-12-21 10:55:59.366   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\libssl-3.dll
+2026-12-21 10:55:59.366   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.366   Installing the file.
+2026-12-21 10:55:59.391   Successfully installed the file.
+2026-12-21 10:55:59.391   -- File entry --
+2026-12-21 10:55:59.391   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\logo.png
+2026-12-21 10:55:59.391   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.391   Installing the file.
+2026-12-21 10:55:59.393   Successfully installed the file.
+2026-12-21 10:55:59.393   -- File entry --
+2026-12-21 10:55:59.393   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\pyexpat.pyd
+2026-12-21 10:55:59.393   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.393   Installing the file.
+2026-12-21 10:55:59.399   Successfully installed the file.
+2026-12-21 10:55:59.399   -- File entry --
+2026-12-21 10:55:59.399   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\python3.dll
+2026-12-21 10:55:59.399   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.399   Installing the file.
+2026-12-21 10:55:59.401   Successfully installed the file.
+2026-12-21 10:55:59.401   -- File entry --
+2026-12-21 10:55:59.401   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\python314.dll
+2026-12-21 10:55:59.401   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.401   Installing the file.
+2026-12-21 10:55:59.529   Successfully installed the file.
+2026-12-21 10:55:59.529   -- File entry --
+2026-12-21 10:55:59.529   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\README.txt
+2026-12-21 10:55:59.529   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.529   Installing the file.
+2026-12-21 10:55:59.530   Successfully installed the file.
+2026-12-21 10:55:59.530   -- File entry --
+2026-12-21 10:55:59.530   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\select.pyd
+2026-12-21 10:55:59.530   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.530   Installing the file.
+2026-12-21 10:55:59.531   Successfully installed the file.
+2026-12-21 10:55:59.532   -- File entry --
+2026-12-21 10:55:59.532   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\ucrtbase.dll
+2026-12-21 10:55:59.532   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.532   Installing the file.
+2026-12-21 10:55:59.565   Successfully installed the file.
+2026-12-21 10:55:59.565   -- File entry --
+2026-12-21 10:55:59.565   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\unicodedata.pyd
+2026-12-21 10:55:59.565   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.565   Installing the file.
+2026-12-21 10:55:59.587   Successfully installed the file.
+2026-12-21 10:55:59.587   -- File entry --
+2026-12-21 10:55:59.587   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\VCRUNTIME140.dll
+2026-12-21 10:55:59.587   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.587   Installing the file.
+2026-12-21 10:55:59.591   Successfully installed the file.
+2026-12-21 10:55:59.591   -- File entry --
+2026-12-21 10:55:59.591   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\VCRUNTIME140_1.dll
+2026-12-21 10:55:59.591   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.591   Installing the file.
+2026-12-21 10:55:59.593   Successfully installed the file.
+2026-12-21 10:55:59.593   -- File entry --
+2026-12-21 10:55:59.593   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\_asyncio.pyd
+2026-12-21 10:55:59.593   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.593   Installing the file.
+2026-12-21 10:55:59.596   Successfully installed the file.
+2026-12-21 10:55:59.596   -- File entry --
+2026-12-21 10:55:59.596   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\_bz2.pyd
+2026-12-21 10:55:59.596   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.596   Installing the file.
+2026-12-21 10:55:59.599   Successfully installed the file.
+2026-12-21 10:55:59.599   -- File entry --
+2026-12-21 10:55:59.599   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\_ctypes.pyd
+2026-12-21 10:55:59.600   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.600   Installing the file.
+2026-12-21 10:55:59.604   Successfully installed the file.
+2026-12-21 10:55:59.604   -- File entry --
+2026-12-21 10:55:59.604   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\_decimal.pyd
+2026-12-21 10:55:59.604   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.604   Installing the file.
+2026-12-21 10:55:59.612   Successfully installed the file.
+2026-12-21 10:55:59.612   -- File entry --
+2026-12-21 10:55:59.612   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\_elementtree.pyd
+2026-12-21 10:55:59.612   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.612   Installing the file.
+2026-12-21 10:55:59.616   Successfully installed the file.
+2026-12-21 10:55:59.616   -- File entry --
+2026-12-21 10:55:59.616   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\_hashlib.pyd
+2026-12-21 10:55:59.616   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.616   Installing the file.
+2026-12-21 10:55:59.618   Successfully installed the file.
+2026-12-21 10:55:59.618   -- File entry --
+2026-12-21 10:55:59.618   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\_lzma.pyd
+2026-12-21 10:55:59.619   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.619   Installing the file.
+2026-12-21 10:55:59.623   Successfully installed the file.
+2026-12-21 10:55:59.624   -- File entry --
+2026-12-21 10:55:59.624   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\_multiprocessing.pyd
+2026-12-21 10:55:59.624   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.624   Installing the file.
+2026-12-21 10:55:59.625   Successfully installed the file.
+2026-12-21 10:55:59.625   -- File entry --
+2026-12-21 10:55:59.625   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\_overlapped.pyd
+2026-12-21 10:55:59.625   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.625   Installing the file.
+2026-12-21 10:55:59.627   Successfully installed the file.
+2026-12-21 10:55:59.627   -- File entry --
+2026-12-21 10:55:59.628   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\_queue.pyd
+2026-12-21 10:55:59.628   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.628   Installing the file.
+2026-12-21 10:55:59.629   Successfully installed the file.
+2026-12-21 10:55:59.629   -- File entry --
+2026-12-21 10:55:59.629   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\_socket.pyd
+2026-12-21 10:55:59.629   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.629   Installing the file.
+2026-12-21 10:55:59.632   Successfully installed the file.
+2026-12-21 10:55:59.632   -- File entry --
+2026-12-21 10:55:59.632   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\_ssl.pyd
+2026-12-21 10:55:59.632   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.632   Installing the file.
+2026-12-21 10:55:59.636   Successfully installed the file.
+2026-12-21 10:55:59.636   -- File entry --
+2026-12-21 10:55:59.636   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\_wmi.pyd
+2026-12-21 10:55:59.636   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.636   Installing the file.
+2026-12-21 10:55:59.638   Successfully installed the file.
+2026-12-21 10:55:59.638   -- File entry --
+2026-12-21 10:55:59.638   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\_zstd.pyd
+2026-12-21 10:55:59.638   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.638   Installing the file.
+2026-12-21 10:55:59.649   Successfully installed the file.
+2026-12-21 10:55:59.650   -- File entry --
+2026-12-21 10:55:59.650   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\assets\brand\nkart-logo-128.png
+2026-12-21 10:55:59.650   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.650   Installing the file.
+2026-12-21 10:55:59.650   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\assets
+2026-12-21 10:55:59.650   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\assets\brand
+2026-12-21 10:55:59.652   Successfully installed the file.
+2026-12-21 10:55:59.652   -- File entry --
+2026-12-21 10:55:59.652   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\assets\brand\nkart-logo-256.png
+2026-12-21 10:55:59.652   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.652   Installing the file.
+2026-12-21 10:55:59.654   Successfully installed the file.
+2026-12-21 10:55:59.654   -- File entry --
+2026-12-21 10:55:59.654   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\assets\brand\nkart-logo-512.png
+2026-12-21 10:55:59.654   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.654   Installing the file.
+2026-12-21 10:55:59.656   Successfully installed the file.
+2026-12-21 10:55:59.656   -- File entry --
+2026-12-21 10:55:59.656   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\assets\brand\nkart-logo.svg
+2026-12-21 10:55:59.656   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.656   Installing the file.
+2026-12-21 10:55:59.657   Successfully installed the file.
+2026-12-21 10:55:59.657   -- File entry --
+2026-12-21 10:55:59.657   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\assets\brand\nkart.ico
+2026-12-21 10:55:59.657   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.657   Installing the file.
+2026-12-21 10:55:59.660   Successfully installed the file.
+2026-12-21 10:55:59.660   -- File entry --
+2026-12-21 10:55:59.660   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\charset_normalizer\cd.cp314-win_amd64.pyd
+2026-12-21 10:55:59.660   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.660   Installing the file.
+2026-12-21 10:55:59.660   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\charset_normalizer
+2026-12-21 10:55:59.664   Successfully installed the file.
+2026-12-21 10:55:59.664   -- File entry --
+2026-12-21 10:55:59.664   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\charset_normalizer\md.cp314-win_amd64.pyd
+2026-12-21 10:55:59.665   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.665   Installing the file.
+2026-12-21 10:55:59.669   Successfully installed the file.
+2026-12-21 10:55:59.669   -- File entry --
+2026-12-21 10:55:59.669   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\design\theme.generated.qss
+2026-12-21 10:55:59.670   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.670   Installing the file.
+2026-12-21 10:55:59.670   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\design
+2026-12-21 10:55:59.671   Successfully installed the file.
+2026-12-21 10:55:59.671   -- File entry --
+2026-12-21 10:55:59.671   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\design\theme.qss
+2026-12-21 10:55:59.671   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.671   Installing the file.
+2026-12-21 10:55:59.672   Successfully installed the file.
+2026-12-21 10:55:59.672   -- File entry --
+2026-12-21 10:55:59.673   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\design\theme_light.generated.qss
+2026-12-21 10:55:59.673   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.673   Installing the file.
+2026-12-21 10:55:59.674   Successfully installed the file.
+2026-12-21 10:55:59.674   -- File entry --
+2026-12-21 10:55:59.674   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\design\theme_light.qss
+2026-12-21 10:55:59.674   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.674   Installing the file.
+2026-12-21 10:55:59.675   Successfully installed the file.
+2026-12-21 10:55:59.676   -- File entry --
+2026-12-21 10:55:59.676   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\design\icons\check.svg
+2026-12-21 10:55:59.676   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.676   Installing the file.
+2026-12-21 10:55:59.676   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\design\icons
+2026-12-21 10:55:59.677   Successfully installed the file.
+2026-12-21 10:55:59.677   -- File entry --
+2026-12-21 10:55:59.677   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\design\icons\check_2x.svg
+2026-12-21 10:55:59.677   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.677   Installing the file.
+2026-12-21 10:55:59.678   Successfully installed the file.
+2026-12-21 10:55:59.678   -- File entry --
+2026-12-21 10:55:59.678   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy\fft\_pocketfft_umath.cp314-win_amd64.pyd
+2026-12-21 10:55:59.678   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.678   Installing the file.
+2026-12-21 10:55:59.678   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy
+2026-12-21 10:55:59.679   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy\fft
+2026-12-21 10:55:59.686   Successfully installed the file.
+2026-12-21 10:55:59.686   -- File entry --
+2026-12-21 10:55:59.686   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy\linalg\_umath_linalg.cp314-win_amd64.pyd
+2026-12-21 10:55:59.686   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.686   Installing the file.
+2026-12-21 10:55:59.686   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy\linalg
+2026-12-21 10:55:59.690   Successfully installed the file.
+2026-12-21 10:55:59.690   -- File entry --
+2026-12-21 10:55:59.690   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy\random\bit_generator.cp314-win_amd64.pyd
+2026-12-21 10:55:59.690   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.690   Installing the file.
+2026-12-21 10:55:59.690   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy\random
+2026-12-21 10:55:59.696   Successfully installed the file.
+2026-12-21 10:55:59.696   -- File entry --
+2026-12-21 10:55:59.696   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy\random\mtrand.cp314-win_amd64.pyd
+2026-12-21 10:55:59.696   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.696   Installing the file.
+2026-12-21 10:55:59.709   Successfully installed the file.
+2026-12-21 10:55:59.709   -- File entry --
+2026-12-21 10:55:59.709   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy\random\_bounded_integers.cp314-win_amd64.pyd
+2026-12-21 10:55:59.709   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.709   Installing the file.
+2026-12-21 10:55:59.714   Successfully installed the file.
+2026-12-21 10:55:59.714   -- File entry --
+2026-12-21 10:55:59.714   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy\random\_common.cp314-win_amd64.pyd
+2026-12-21 10:55:59.714   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.714   Installing the file.
+2026-12-21 10:55:59.719   Successfully installed the file.
+2026-12-21 10:55:59.719   -- File entry --
+2026-12-21 10:55:59.719   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy\random\_generator.cp314-win_amd64.pyd
+2026-12-21 10:55:59.719   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.719   Installing the file.
+2026-12-21 10:55:59.733   Successfully installed the file.
+2026-12-21 10:55:59.733   -- File entry --
+2026-12-21 10:55:59.733   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy\random\_mt19937.cp314-win_amd64.pyd
+2026-12-21 10:55:59.733   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.733   Installing the file.
+2026-12-21 10:55:59.736   Successfully installed the file.
+2026-12-21 10:55:59.736   -- File entry --
+2026-12-21 10:55:59.736   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy\random\_pcg64.cp314-win_amd64.pyd
+2026-12-21 10:55:59.736   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.736   Installing the file.
+2026-12-21 10:55:59.739   Successfully installed the file.
+2026-12-21 10:55:59.739   -- File entry --
+2026-12-21 10:55:59.739   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy\random\_philox.cp314-win_amd64.pyd
+2026-12-21 10:55:59.740   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.740   Installing the file.
+2026-12-21 10:55:59.742   Successfully installed the file.
+2026-12-21 10:55:59.742   -- File entry --
+2026-12-21 10:55:59.742   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy\random\_sfc64.cp314-win_amd64.pyd
+2026-12-21 10:55:59.742   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.742   Installing the file.
+2026-12-21 10:55:59.744   Successfully installed the file.
+2026-12-21 10:55:59.744   -- File entry --
+2026-12-21 10:55:59.744   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy\_core\_multiarray_tests.cp314-win_amd64.pyd
+2026-12-21 10:55:59.744   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.744   Installing the file.
+2026-12-21 10:55:59.744   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy\_core
+2026-12-21 10:55:59.747   Successfully installed the file.
+2026-12-21 10:55:59.747   -- File entry --
+2026-12-21 10:55:59.747   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy\_core\_multiarray_umath.cp314-win_amd64.pyd
+2026-12-21 10:55:59.747   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.747   Installing the file.
+2026-12-21 10:55:59.822   Successfully installed the file.
+2026-12-21 10:55:59.822   -- File entry --
+2026-12-21 10:55:59.822   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\DELVEWHEEL
+2026-12-21 10:55:59.822   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.822   Installing the file.
+2026-12-21 10:55:59.822   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info
+2026-12-21 10:55:59.824   Successfully installed the file.
+2026-12-21 10:55:59.824   -- File entry --
+2026-12-21 10:55:59.824   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\entry_points.txt
+2026-12-21 10:55:59.824   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.824   Installing the file.
+2026-12-21 10:55:59.825   Successfully installed the file.
+2026-12-21 10:55:59.825   -- File entry --
+2026-12-21 10:55:59.825   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\INSTALLER
+2026-12-21 10:55:59.825   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.825   Installing the file.
+2026-12-21 10:55:59.826   Successfully installed the file.
+2026-12-21 10:55:59.826   -- File entry --
+2026-12-21 10:55:59.826   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\METADATA
+2026-12-21 10:55:59.826   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.826   Installing the file.
+2026-12-21 10:55:59.827   Successfully installed the file.
+2026-12-21 10:55:59.828   -- File entry --
+2026-12-21 10:55:59.828   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\RECORD
+2026-12-21 10:55:59.828   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.828   Installing the file.
+2026-12-21 10:55:59.832   Successfully installed the file.
+2026-12-21 10:55:59.832   -- File entry --
+2026-12-21 10:55:59.832   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\REQUESTED
+2026-12-21 10:55:59.832   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.832   Installing the file.
+2026-12-21 10:55:59.833   Successfully installed the file.
+2026-12-21 10:55:59.833   -- File entry --
+2026-12-21 10:55:59.833   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\WHEEL
+2026-12-21 10:55:59.833   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.833   Installing the file.
+2026-12-21 10:55:59.834   Successfully installed the file.
+2026-12-21 10:55:59.834   -- File entry --
+2026-12-21 10:55:59.834   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\LICENSE.txt
+2026-12-21 10:55:59.834   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.834   Installing the file.
+2026-12-21 10:55:59.835   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses
+2026-12-21 10:55:59.837   Successfully installed the file.
+2026-12-21 10:55:59.837   -- File entry --
+2026-12-21 10:55:59.837   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\fft\pocketfft\LICENSE.md
+2026-12-21 10:55:59.837   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.837   Installing the file.
+2026-12-21 10:55:59.837   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy
+2026-12-21 10:55:59.838   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\fft
+2026-12-21 10:55:59.838   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\fft\pocketfft
+2026-12-21 10:55:59.839   Successfully installed the file.
+2026-12-21 10:55:59.839   -- File entry --
+2026-12-21 10:55:59.839   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\linalg\lapack_lite\LICENSE.txt
+2026-12-21 10:55:59.839   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.839   Installing the file.
+2026-12-21 10:55:59.839   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\linalg
+2026-12-21 10:55:59.839   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\linalg\lapack_lite
+2026-12-21 10:55:59.840   Successfully installed the file.
+2026-12-21 10:55:59.840   -- File entry --
+2026-12-21 10:55:59.840   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\ma\LICENSE
+2026-12-21 10:55:59.841   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.841   Installing the file.
+2026-12-21 10:55:59.841   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\ma
+2026-12-21 10:55:59.842   Successfully installed the file.
+2026-12-21 10:55:59.842   -- File entry --
+2026-12-21 10:55:59.842   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\random\LICENSE.md
+2026-12-21 10:55:59.842   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.842   Installing the file.
+2026-12-21 10:55:59.842   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\random
+2026-12-21 10:55:59.843   Successfully installed the file.
+2026-12-21 10:55:59.843   -- File entry --
+2026-12-21 10:55:59.843   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\random\src\distributions\LICENSE.md
+2026-12-21 10:55:59.843   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.843   Installing the file.
+2026-12-21 10:55:59.843   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\random\src
+2026-12-21 10:55:59.844   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\random\src\distributions
+2026-12-21 10:55:59.845   Successfully installed the file.
+2026-12-21 10:55:59.845   -- File entry --
+2026-12-21 10:55:59.845   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\random\src\mt19937\LICENSE.md
+2026-12-21 10:55:59.845   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.845   Installing the file.
+2026-12-21 10:55:59.845   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\random\src\mt19937
+2026-12-21 10:55:59.846   Successfully installed the file.
+2026-12-21 10:55:59.846   -- File entry --
+2026-12-21 10:55:59.846   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\random\src\pcg64\LICENSE.md
+2026-12-21 10:55:59.846   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.846   Installing the file.
+2026-12-21 10:55:59.846   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\random\src\pcg64
+2026-12-21 10:55:59.847   Successfully installed the file.
+2026-12-21 10:55:59.847   -- File entry --
+2026-12-21 10:55:59.848   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\random\src\philox\LICENSE.md
+2026-12-21 10:55:59.848   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.848   Installing the file.
+2026-12-21 10:55:59.848   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\random\src\philox
+2026-12-21 10:55:59.849   Successfully installed the file.
+2026-12-21 10:55:59.849   -- File entry --
+2026-12-21 10:55:59.849   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\random\src\sfc64\LICENSE.md
+2026-12-21 10:55:59.849   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.849   Installing the file.
+2026-12-21 10:55:59.849   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\random\src\sfc64
+2026-12-21 10:55:59.851   Successfully installed the file.
+2026-12-21 10:55:59.851   -- File entry --
+2026-12-21 10:55:59.851   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\random\src\splitmix64\LICENSE.md
+2026-12-21 10:55:59.851   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.851   Installing the file.
+2026-12-21 10:55:59.851   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\random\src\splitmix64
+2026-12-21 10:55:59.852   Successfully installed the file.
+2026-12-21 10:55:59.852   -- File entry --
+2026-12-21 10:55:59.852   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\_core\include\numpy\libdivide\LICENSE.txt
+2026-12-21 10:55:59.852   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.852   Installing the file.
+2026-12-21 10:55:59.853   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\_core
+2026-12-21 10:55:59.853   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\_core\include
+2026-12-21 10:55:59.853   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\_core\include\numpy
+2026-12-21 10:55:59.853   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\_core\include\numpy\libdivide
+2026-12-21 10:55:59.854   Successfully installed the file.
+2026-12-21 10:55:59.854   -- File entry --
+2026-12-21 10:55:59.854   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\_core\src\common\pythoncapi-compat\COPYING
+2026-12-21 10:55:59.854   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.854   Installing the file.
+2026-12-21 10:55:59.855   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\_core\src
+2026-12-21 10:55:59.855   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\_core\src\common
+2026-12-21 10:55:59.855   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\_core\src\common\pythoncapi-compat
+2026-12-21 10:55:59.856   Successfully installed the file.
+2026-12-21 10:55:59.856   -- File entry --
+2026-12-21 10:55:59.856   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\_core\src\highway\LICENSE
+2026-12-21 10:55:59.856   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.856   Installing the file.
+2026-12-21 10:55:59.856   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\_core\src\highway
+2026-12-21 10:55:59.858   Successfully installed the file.
+2026-12-21 10:55:59.858   -- File entry --
+2026-12-21 10:55:59.858   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\_core\src\multiarray\dragon4_LICENSE.txt
+2026-12-21 10:55:59.858   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.858   Installing the file.
+2026-12-21 10:55:59.858   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\_core\src\multiarray
+2026-12-21 10:55:59.859   Successfully installed the file.
+2026-12-21 10:55:59.859   -- File entry --
+2026-12-21 10:55:59.859   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\_core\src\npysort\x86-simd-sort\LICENSE.md
+2026-12-21 10:55:59.859   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.859   Installing the file.
+2026-12-21 10:55:59.859   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\_core\src\npysort
+2026-12-21 10:55:59.860   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\_core\src\npysort\x86-simd-sort
+2026-12-21 10:55:59.861   Successfully installed the file.
+2026-12-21 10:55:59.861   -- File entry --
+2026-12-21 10:55:59.861   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\_core\src\umath\svml\LICENSE
+2026-12-21 10:55:59.861   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.861   Installing the file.
+2026-12-21 10:55:59.861   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\_core\src\umath
+2026-12-21 10:55:59.861   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy-2.5.1.dist-info\licenses\numpy\_core\src\umath\svml
+2026-12-21 10:55:59.862   Successfully installed the file.
+2026-12-21 10:55:59.862   -- File entry --
+2026-12-21 10:55:59.862   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy.libs\libscipy_openblas64_-b788215d9d47792bcba3a2e2a7114320.dll
+2026-12-21 10:55:59.862   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:55:59.862   Installing the file.
+2026-12-21 10:55:59.862   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy.libs
+2026-12-21 10:56:00.155   Successfully installed the file.
+2026-12-21 10:56:00.155   -- File entry --
+2026-12-21 10:56:00.155   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\numpy.libs\msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll
+2026-12-21 10:56:00.155   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:00.155   Installing the file.
+2026-12-21 10:56:00.168   Successfully installed the file.
+2026-12-21 10:56:00.168   -- File entry --
+2026-12-21 10:56:00.168   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PIL\_avif.cp314-win_amd64.pyd
+2026-12-21 10:56:00.168   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:00.168   Installing the file.
+2026-12-21 10:56:00.168   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PIL
+2026-12-21 10:56:00.306   Successfully installed the file.
+2026-12-21 10:56:00.306   -- File entry --
+2026-12-21 10:56:00.306   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PIL\_imaging.cp314-win_amd64.pyd
+2026-12-21 10:56:00.306   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:00.306   Installing the file.
+2026-12-21 10:56:00.359   Successfully installed the file.
+2026-12-21 10:56:00.359   -- File entry --
+2026-12-21 10:56:00.359   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PIL\_imagingcms.cp314-win_amd64.pyd
+2026-12-21 10:56:00.359   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:00.359   Installing the file.
+2026-12-21 10:56:00.366   Successfully installed the file.
+2026-12-21 10:56:00.366   -- File entry --
+2026-12-21 10:56:00.366   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PIL\_imagingft.cp314-win_amd64.pyd
+2026-12-21 10:56:00.366   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:00.366   Installing the file.
+2026-12-21 10:56:00.410   Successfully installed the file.
+2026-12-21 10:56:00.410   -- File entry --
+2026-12-21 10:56:00.410   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PIL\_imagingmath.cp314-win_amd64.pyd
+2026-12-21 10:56:00.411   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:00.411   Installing the file.
+2026-12-21 10:56:00.412   Successfully installed the file.
+2026-12-21 10:56:00.412   -- File entry --
+2026-12-21 10:56:00.412   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PIL\_imagingtk.cp314-win_amd64.pyd
+2026-12-21 10:56:00.412   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:00.412   Installing the file.
+2026-12-21 10:56:00.413   Successfully installed the file.
+2026-12-21 10:56:00.414   -- File entry --
+2026-12-21 10:56:00.414   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PIL\_webp.cp314-win_amd64.pyd
+2026-12-21 10:56:00.414   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:00.414   Installing the file.
+2026-12-21 10:56:00.419   Successfully installed the file.
+2026-12-21 10:56:00.420   -- File entry --
+2026-12-21 10:56:00.420   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\psutil\_psutil_windows.pyd
+2026-12-21 10:56:00.420   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:00.420   Installing the file.
+2026-12-21 10:56:00.420   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\psutil
+2026-12-21 10:56:00.422   Successfully installed the file.
+2026-12-21 10:56:00.422   -- File entry --
+2026-12-21 10:56:00.422   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\MSVCP140.dll
+2026-12-21 10:56:00.422   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:00.422   Installing the file.
+2026-12-21 10:56:00.423   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6
+2026-12-21 10:56:00.432   Successfully installed the file.
+2026-12-21 10:56:00.432   -- File entry --
+2026-12-21 10:56:00.432   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\MSVCP140_1.dll
+2026-12-21 10:56:00.432   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:00.432   Installing the file.
+2026-12-21 10:56:00.433   Successfully installed the file.
+2026-12-21 10:56:00.433   -- File entry --
+2026-12-21 10:56:00.433   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\MSVCP140_2.dll
+2026-12-21 10:56:00.434   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:00.434   Installing the file.
+2026-12-21 10:56:00.439   Successfully installed the file.
+2026-12-21 10:56:00.439   -- File entry --
+2026-12-21 10:56:00.439   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\opengl32sw.dll
+2026-12-21 10:56:00.439   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:00.439   Installing the file.
+2026-12-21 10:56:00.932   Successfully installed the file.
+2026-12-21 10:56:00.932   -- File entry --
+2026-12-21 10:56:00.932   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\pyside6.abi3.dll
+2026-12-21 10:56:00.933   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:00.933   Installing the file.
+2026-12-21 10:56:00.943   Successfully installed the file.
+2026-12-21 10:56:00.943   -- File entry --
+2026-12-21 10:56:00.943   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\Qt6Core.dll
+2026-12-21 10:56:00.943   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:00.943   Installing the file.
+2026-12-21 10:56:01.193   Successfully installed the file.
+2026-12-21 10:56:01.193   -- File entry --
+2026-12-21 10:56:01.193   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\Qt6Gui.dll
+2026-12-21 10:56:01.193   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:01.193   Installing the file.
+2026-12-21 10:56:01.432   Successfully installed the file.
+2026-12-21 10:56:01.432   -- File entry --
+2026-12-21 10:56:01.432   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\Qt6Network.dll
+2026-12-21 10:56:01.433   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:01.433   Installing the file.
+2026-12-21 10:56:01.472   Successfully installed the file.
+2026-12-21 10:56:01.472   -- File entry --
+2026-12-21 10:56:01.472   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\Qt6OpenGL.dll
+2026-12-21 10:56:01.473   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:01.473   Installing the file.
+2026-12-21 10:56:01.502   Successfully installed the file.
+2026-12-21 10:56:01.503   -- File entry --
+2026-12-21 10:56:01.503   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\Qt6Pdf.dll
+2026-12-21 10:56:01.503   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:01.503   Installing the file.
+2026-12-21 10:56:01.628   Successfully installed the file.
+2026-12-21 10:56:01.629   -- File entry --
+2026-12-21 10:56:01.629   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\Qt6PrintSupport.dll
+2026-12-21 10:56:01.629   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:01.629   Installing the file.
+2026-12-21 10:56:01.640   Successfully installed the file.
+2026-12-21 10:56:01.640   -- File entry --
+2026-12-21 10:56:01.640   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\Qt6Qml.dll
+2026-12-21 10:56:01.640   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:01.640   Installing the file.
+2026-12-21 10:56:01.745   Successfully installed the file.
+2026-12-21 10:56:01.745   -- File entry --
+2026-12-21 10:56:01.745   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\Qt6QmlMeta.dll
+2026-12-21 10:56:01.746   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:01.746   Installing the file.
+2026-12-21 10:56:01.750   Successfully installed the file.
+2026-12-21 10:56:01.750   -- File entry --
+2026-12-21 10:56:01.750   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\Qt6QmlModels.dll
+2026-12-21 10:56:01.750   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:01.750   Installing the file.
+2026-12-21 10:56:01.770   Successfully installed the file.
+2026-12-21 10:56:01.770   -- File entry --
+2026-12-21 10:56:01.770   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\Qt6QmlWorkerScript.dll
+2026-12-21 10:56:01.770   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:01.770   Installing the file.
+2026-12-21 10:56:01.773   Successfully installed the file.
+2026-12-21 10:56:01.773   -- File entry --
+2026-12-21 10:56:01.773   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\Qt6Quick.dll
+2026-12-21 10:56:01.773   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:01.773   Installing the file.
+2026-12-21 10:56:01.920   Successfully installed the file.
+2026-12-21 10:56:01.920   -- File entry --
+2026-12-21 10:56:01.920   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\Qt6Svg.dll
+2026-12-21 10:56:01.920   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:01.920   Installing the file.
+2026-12-21 10:56:01.933   Successfully installed the file.
+2026-12-21 10:56:01.933   -- File entry --
+2026-12-21 10:56:01.933   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\Qt6VirtualKeyboard.dll
+2026-12-21 10:56:01.933   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:01.933   Installing the file.
+2026-12-21 10:56:01.940   Successfully installed the file.
+2026-12-21 10:56:01.941   -- File entry --
+2026-12-21 10:56:01.941   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\Qt6Widgets.dll
+2026-12-21 10:56:01.941   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:01.941   Installing the file.
+2026-12-21 10:56:02.085   Successfully installed the file.
+2026-12-21 10:56:02.085   -- File entry --
+2026-12-21 10:56:02.085   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\QtCore.pyd
+2026-12-21 10:56:02.085   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.085   Installing the file.
+2026-12-21 10:56:02.150   Successfully installed the file.
+2026-12-21 10:56:02.150   -- File entry --
+2026-12-21 10:56:02.150   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\QtGui.pyd
+2026-12-21 10:56:02.150   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.150   Installing the file.
+2026-12-21 10:56:02.219   Successfully installed the file.
+2026-12-21 10:56:02.220   -- File entry --
+2026-12-21 10:56:02.220   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\QtNetwork.pyd
+2026-12-21 10:56:02.220   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.220   Installing the file.
+2026-12-21 10:56:02.238   Successfully installed the file.
+2026-12-21 10:56:02.238   -- File entry --
+2026-12-21 10:56:02.238   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\QtPrintSupport.pyd
+2026-12-21 10:56:02.238   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.238   Installing the file.
+2026-12-21 10:56:02.252   Successfully installed the file.
+2026-12-21 10:56:02.252   -- File entry --
+2026-12-21 10:56:02.252   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\QtWidgets.pyd
+2026-12-21 10:56:02.252   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.252   Installing the file.
+2026-12-21 10:56:02.332   Successfully installed the file.
+2026-12-21 10:56:02.332   -- File entry --
+2026-12-21 10:56:02.332   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\VCRUNTIME140.dll
+2026-12-21 10:56:02.332   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.332   Installing the file.
+2026-12-21 10:56:02.337   Successfully installed the file.
+2026-12-21 10:56:02.337   -- File entry --
+2026-12-21 10:56:02.337   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\VCRUNTIME140_1.dll
+2026-12-21 10:56:02.337   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.337   Installing the file.
+2026-12-21 10:56:02.338   Successfully installed the file.
+2026-12-21 10:56:02.339   -- File entry --
+2026-12-21 10:56:02.339   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\plugins\generic\qtuiotouchplugin.dll
+2026-12-21 10:56:02.339   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.339   Installing the file.
+2026-12-21 10:56:02.339   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\plugins
+2026-12-21 10:56:02.339   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\plugins\generic
+2026-12-21 10:56:02.342   Successfully installed the file.
+2026-12-21 10:56:02.342   -- File entry --
+2026-12-21 10:56:02.342   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\plugins\iconengines\qsvgicon.dll
+2026-12-21 10:56:02.342   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.342   Installing the file.
+2026-12-21 10:56:02.342   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\plugins\iconengines
+2026-12-21 10:56:02.344   Successfully installed the file.
+2026-12-21 10:56:02.344   -- File entry --
+2026-12-21 10:56:02.345   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\plugins\imageformats\qgif.dll
+2026-12-21 10:56:02.345   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.345   Installing the file.
+2026-12-21 10:56:02.345   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\plugins\imageformats
+2026-12-21 10:56:02.346   Successfully installed the file.
+2026-12-21 10:56:02.347   -- File entry --
+2026-12-21 10:56:02.347   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\plugins\imageformats\qicns.dll
+2026-12-21 10:56:02.347   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.347   Installing the file.
+2026-12-21 10:56:02.349   Successfully installed the file.
+2026-12-21 10:56:02.349   -- File entry --
+2026-12-21 10:56:02.349   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\plugins\imageformats\qico.dll
+2026-12-21 10:56:02.350   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.350   Installing the file.
+2026-12-21 10:56:02.352   Successfully installed the file.
+2026-12-21 10:56:02.352   -- File entry --
+2026-12-21 10:56:02.352   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\plugins\imageformats\qjpeg.dll
+2026-12-21 10:56:02.352   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.352   Installing the file.
+2026-12-21 10:56:02.364   Successfully installed the file.
+2026-12-21 10:56:02.364   -- File entry --
+2026-12-21 10:56:02.364   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\plugins\imageformats\qpdf.dll
+2026-12-21 10:56:02.364   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.364   Installing the file.
+2026-12-21 10:56:02.366   Successfully installed the file.
+2026-12-21 10:56:02.366   -- File entry --
+2026-12-21 10:56:02.366   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\plugins\imageformats\qsvg.dll
+2026-12-21 10:56:02.367   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.367   Installing the file.
+2026-12-21 10:56:02.368   Successfully installed the file.
+2026-12-21 10:56:02.368   -- File entry --
+2026-12-21 10:56:02.368   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\plugins\imageformats\qtga.dll
+2026-12-21 10:56:02.368   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.369   Installing the file.
+2026-12-21 10:56:02.370   Successfully installed the file.
+2026-12-21 10:56:02.370   -- File entry --
+2026-12-21 10:56:02.370   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\plugins\imageformats\qtiff.dll
+2026-12-21 10:56:02.370   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.370   Installing the file.
+2026-12-21 10:56:02.385   Successfully installed the file.
+2026-12-21 10:56:02.385   -- File entry --
+2026-12-21 10:56:02.386   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\plugins\imageformats\qwbmp.dll
+2026-12-21 10:56:02.386   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.386   Installing the file.
+2026-12-21 10:56:02.387   Successfully installed the file.
+2026-12-21 10:56:02.387   -- File entry --
+2026-12-21 10:56:02.387   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\plugins\imageformats\qwebp.dll
+2026-12-21 10:56:02.387   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.387   Installing the file.
+2026-12-21 10:56:02.402   Successfully installed the file.
+2026-12-21 10:56:02.402   -- File entry --
+2026-12-21 10:56:02.403   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\plugins\networkinformation\qnetworklistmanager.dll
+2026-12-21 10:56:02.403   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.403   Installing the file.
+2026-12-21 10:56:02.403   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\plugins\networkinformation
+2026-12-21 10:56:02.405   Successfully installed the file.
+2026-12-21 10:56:02.405   -- File entry --
+2026-12-21 10:56:02.405   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\plugins\platforminputcontexts\qtvirtualkeyboardplugin.dll
+2026-12-21 10:56:02.406   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.406   Installing the file.
+2026-12-21 10:56:02.406   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\plugins\platforminputcontexts
+2026-12-21 10:56:02.407   Successfully installed the file.
+2026-12-21 10:56:02.407   -- File entry --
+2026-12-21 10:56:02.407   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\plugins\platforms\qdirect2d.dll
+2026-12-21 10:56:02.407   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.407   Installing the file.
+2026-12-21 10:56:02.407   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\plugins\platforms
+2026-12-21 10:56:02.433   Successfully installed the file.
+2026-12-21 10:56:02.433   -- File entry --
+2026-12-21 10:56:02.433   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\plugins\platforms\qminimal.dll
+2026-12-21 10:56:02.433   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.433   Installing the file.
+2026-12-21 10:56:02.435   Successfully installed the file.
+2026-12-21 10:56:02.435   -- File entry --
+2026-12-21 10:56:02.435   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\plugins\platforms\qoffscreen.dll
+2026-12-21 10:56:02.435   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.435   Installing the file.
+2026-12-21 10:56:02.438   Successfully installed the file.
+2026-12-21 10:56:02.438   -- File entry --
+2026-12-21 10:56:02.438   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\plugins\platforms\qwindows.dll
+2026-12-21 10:56:02.438   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.438   Installing the file.
+2026-12-21 10:56:02.451   Successfully installed the file.
+2026-12-21 10:56:02.451   -- File entry --
+2026-12-21 10:56:02.452   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\plugins\styles\qmodernwindowsstyle.dll
+2026-12-21 10:56:02.452   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.452   Installing the file.
+2026-12-21 10:56:02.452   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\plugins\styles
+2026-12-21 10:56:02.458   Successfully installed the file.
+2026-12-21 10:56:02.458   -- File entry --
+2026-12-21 10:56:02.458   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\plugins\tls\qcertonlybackend.dll
+2026-12-21 10:56:02.458   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.458   Installing the file.
+2026-12-21 10:56:02.458   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\plugins\tls
+2026-12-21 10:56:02.461   Successfully installed the file.
+2026-12-21 10:56:02.461   -- File entry --
+2026-12-21 10:56:02.461   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\plugins\tls\qopensslbackend.dll
+2026-12-21 10:56:02.461   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.461   Installing the file.
+2026-12-21 10:56:02.468   Successfully installed the file.
+2026-12-21 10:56:02.468   -- File entry --
+2026-12-21 10:56:02.468   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\plugins\tls\qschannelbackend.dll
+2026-12-21 10:56:02.468   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.468   Installing the file.
+2026-12-21 10:56:02.473   Successfully installed the file.
+2026-12-21 10:56:02.473   -- File entry --
+2026-12-21 10:56:02.473   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qtbase_ar.qm
+2026-12-21 10:56:02.473   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.473   Installing the file.
+2026-12-21 10:56:02.473   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations
+2026-12-21 10:56:02.477   Successfully installed the file.
+2026-12-21 10:56:02.477   -- File entry --
+2026-12-21 10:56:02.477   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qtbase_bg.qm
+2026-12-21 10:56:02.478   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.478   Installing the file.
+2026-12-21 10:56:02.481   Successfully installed the file.
+2026-12-21 10:56:02.481   -- File entry --
+2026-12-21 10:56:02.481   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qtbase_ca.qm
+2026-12-21 10:56:02.481   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.481   Installing the file.
+2026-12-21 10:56:02.486   Successfully installed the file.
+2026-12-21 10:56:02.486   -- File entry --
+2026-12-21 10:56:02.486   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qtbase_cs.qm
+2026-12-21 10:56:02.486   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.487   Installing the file.
+2026-12-21 10:56:02.489   Successfully installed the file.
+2026-12-21 10:56:02.489   -- File entry --
+2026-12-21 10:56:02.489   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qtbase_da.qm
+2026-12-21 10:56:02.490   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.490   Installing the file.
+2026-12-21 10:56:02.493   Successfully installed the file.
+2026-12-21 10:56:02.493   -- File entry --
+2026-12-21 10:56:02.493   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qtbase_de.qm
+2026-12-21 10:56:02.493   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.493   Installing the file.
+2026-12-21 10:56:02.496   Successfully installed the file.
+2026-12-21 10:56:02.497   -- File entry --
+2026-12-21 10:56:02.497   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qtbase_en.qm
+2026-12-21 10:56:02.497   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.497   Installing the file.
+2026-12-21 10:56:02.498   Successfully installed the file.
+2026-12-21 10:56:02.498   -- File entry --
+2026-12-21 10:56:02.498   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qtbase_es.qm
+2026-12-21 10:56:02.498   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.498   Installing the file.
+2026-12-21 10:56:02.502   Successfully installed the file.
+2026-12-21 10:56:02.502   -- File entry --
+2026-12-21 10:56:02.502   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qtbase_fa.qm
+2026-12-21 10:56:02.502   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.502   Installing the file.
+2026-12-21 10:56:02.505   Successfully installed the file.
+2026-12-21 10:56:02.505   -- File entry --
+2026-12-21 10:56:02.505   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qtbase_fi.qm
+2026-12-21 10:56:02.505   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.505   Installing the file.
+2026-12-21 10:56:02.509   Successfully installed the file.
+2026-12-21 10:56:02.509   -- File entry --
+2026-12-21 10:56:02.509   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qtbase_fr.qm
+2026-12-21 10:56:02.509   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.509   Installing the file.
+2026-12-21 10:56:02.512   Successfully installed the file.
+2026-12-21 10:56:02.512   -- File entry --
+2026-12-21 10:56:02.512   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qtbase_gd.qm
+2026-12-21 10:56:02.512   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.512   Installing the file.
+2026-12-21 10:56:02.515   Successfully installed the file.
+2026-12-21 10:56:02.516   -- File entry --
+2026-12-21 10:56:02.516   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qtbase_he.qm
+2026-12-21 10:56:02.516   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.516   Installing the file.
+2026-12-21 10:56:02.519   Successfully installed the file.
+2026-12-21 10:56:02.519   -- File entry --
+2026-12-21 10:56:02.519   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qtbase_hr.qm
+2026-12-21 10:56:02.519   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.519   Installing the file.
+2026-12-21 10:56:02.522   Successfully installed the file.
+2026-12-21 10:56:02.522   -- File entry --
+2026-12-21 10:56:02.522   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qtbase_hu.qm
+2026-12-21 10:56:02.522   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.522   Installing the file.
+2026-12-21 10:56:02.526   Successfully installed the file.
+2026-12-21 10:56:02.526   -- File entry --
+2026-12-21 10:56:02.526   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qtbase_it.qm
+2026-12-21 10:56:02.526   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.526   Installing the file.
+2026-12-21 10:56:02.529   Successfully installed the file.
+2026-12-21 10:56:02.529   -- File entry --
+2026-12-21 10:56:02.529   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qtbase_ja.qm
+2026-12-21 10:56:02.529   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.529   Installing the file.
+2026-12-21 10:56:02.532   Successfully installed the file.
+2026-12-21 10:56:02.532   -- File entry --
+2026-12-21 10:56:02.532   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qtbase_ka.qm
+2026-12-21 10:56:02.532   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.532   Installing the file.
+2026-12-21 10:56:02.536   Successfully installed the file.
+2026-12-21 10:56:02.536   -- File entry --
+2026-12-21 10:56:02.536   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qtbase_kk.qm
+2026-12-21 10:56:02.536   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.537   Installing the file.
+2026-12-21 10:56:02.541   Successfully installed the file.
+2026-12-21 10:56:02.541   -- File entry --
+2026-12-21 10:56:02.541   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qtbase_ko.qm
+2026-12-21 10:56:02.541   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.541   Installing the file.
+2026-12-21 10:56:02.544   Successfully installed the file.
+2026-12-21 10:56:02.544   -- File entry --
+2026-12-21 10:56:02.544   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qtbase_lg.qm
+2026-12-21 10:56:02.544   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.544   Installing the file.
+2026-12-21 10:56:02.549   Successfully installed the file.
+2026-12-21 10:56:02.549   -- File entry --
+2026-12-21 10:56:02.549   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qtbase_lv.qm
+2026-12-21 10:56:02.549   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.549   Installing the file.
+2026-12-21 10:56:02.552   Successfully installed the file.
+2026-12-21 10:56:02.552   -- File entry --
+2026-12-21 10:56:02.552   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qtbase_nl.qm
+2026-12-21 10:56:02.553   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.553   Installing the file.
+2026-12-21 10:56:02.556   Successfully installed the file.
+2026-12-21 10:56:02.556   -- File entry --
+2026-12-21 10:56:02.556   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qtbase_nn.qm
+2026-12-21 10:56:02.556   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.556   Installing the file.
+2026-12-21 10:56:02.560   Successfully installed the file.
+2026-12-21 10:56:02.560   -- File entry --
+2026-12-21 10:56:02.560   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qtbase_pl.qm
+2026-12-21 10:56:02.560   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.560   Installing the file.
+2026-12-21 10:56:02.563   Successfully installed the file.
+2026-12-21 10:56:02.563   -- File entry --
+2026-12-21 10:56:02.563   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qtbase_pt_BR.qm
+2026-12-21 10:56:02.564   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.564   Installing the file.
+2026-12-21 10:56:02.569   Successfully installed the file.
+2026-12-21 10:56:02.569   -- File entry --
+2026-12-21 10:56:02.569   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qtbase_ru.qm
+2026-12-21 10:56:02.569   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.569   Installing the file.
+2026-12-21 10:56:02.573   Successfully installed the file.
+2026-12-21 10:56:02.573   -- File entry --
+2026-12-21 10:56:02.573   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qtbase_sk.qm
+2026-12-21 10:56:02.574   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.574   Installing the file.
+2026-12-21 10:56:02.576   Successfully installed the file.
+2026-12-21 10:56:02.576   -- File entry --
+2026-12-21 10:56:02.576   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qtbase_sv.qm
+2026-12-21 10:56:02.576   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.576   Installing the file.
+2026-12-21 10:56:02.580   Successfully installed the file.
+2026-12-21 10:56:02.580   -- File entry --
+2026-12-21 10:56:02.581   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qtbase_tr.qm
+2026-12-21 10:56:02.581   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.581   Installing the file.
+2026-12-21 10:56:02.585   Successfully installed the file.
+2026-12-21 10:56:02.585   -- File entry --
+2026-12-21 10:56:02.586   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qtbase_uk.qm
+2026-12-21 10:56:02.586   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.586   Installing the file.
+2026-12-21 10:56:02.589   Successfully installed the file.
+2026-12-21 10:56:02.589   -- File entry --
+2026-12-21 10:56:02.589   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qtbase_zh_CN.qm
+2026-12-21 10:56:02.589   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.589   Installing the file.
+2026-12-21 10:56:02.592   Successfully installed the file.
+2026-12-21 10:56:02.592   -- File entry --
+2026-12-21 10:56:02.592   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qtbase_zh_TW.qm
+2026-12-21 10:56:02.592   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.592   Installing the file.
+2026-12-21 10:56:02.595   Successfully installed the file.
+2026-12-21 10:56:02.595   -- File entry --
+2026-12-21 10:56:02.595   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_ar.qm
+2026-12-21 10:56:02.595   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.595   Installing the file.
+2026-12-21 10:56:02.596   Successfully installed the file.
+2026-12-21 10:56:02.596   -- File entry --
+2026-12-21 10:56:02.597   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_bg.qm
+2026-12-21 10:56:02.597   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.597   Installing the file.
+2026-12-21 10:56:02.598   Successfully installed the file.
+2026-12-21 10:56:02.598   -- File entry --
+2026-12-21 10:56:02.598   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_ca.qm
+2026-12-21 10:56:02.598   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.598   Installing the file.
+2026-12-21 10:56:02.599   Successfully installed the file.
+2026-12-21 10:56:02.599   -- File entry --
+2026-12-21 10:56:02.599   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_cs.qm
+2026-12-21 10:56:02.599   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.599   Installing the file.
+2026-12-21 10:56:02.600   Successfully installed the file.
+2026-12-21 10:56:02.600   -- File entry --
+2026-12-21 10:56:02.600   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_da.qm
+2026-12-21 10:56:02.601   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.601   Installing the file.
+2026-12-21 10:56:02.601   Successfully installed the file.
+2026-12-21 10:56:02.601   -- File entry --
+2026-12-21 10:56:02.602   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_de.qm
+2026-12-21 10:56:02.602   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.602   Installing the file.
+2026-12-21 10:56:02.602   Successfully installed the file.
+2026-12-21 10:56:02.603   -- File entry --
+2026-12-21 10:56:02.603   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_en.qm
+2026-12-21 10:56:02.603   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.603   Installing the file.
+2026-12-21 10:56:02.604   Successfully installed the file.
+2026-12-21 10:56:02.604   -- File entry --
+2026-12-21 10:56:02.604   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_es.qm
+2026-12-21 10:56:02.604   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.604   Installing the file.
+2026-12-21 10:56:02.605   Successfully installed the file.
+2026-12-21 10:56:02.605   -- File entry --
+2026-12-21 10:56:02.605   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_fa.qm
+2026-12-21 10:56:02.605   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.606   Installing the file.
+2026-12-21 10:56:02.606   Successfully installed the file.
+2026-12-21 10:56:02.606   -- File entry --
+2026-12-21 10:56:02.606   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_fi.qm
+2026-12-21 10:56:02.607   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.607   Installing the file.
+2026-12-21 10:56:02.607   Successfully installed the file.
+2026-12-21 10:56:02.607   -- File entry --
+2026-12-21 10:56:02.607   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_fr.qm
+2026-12-21 10:56:02.608   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.608   Installing the file.
+2026-12-21 10:56:02.608   Successfully installed the file.
+2026-12-21 10:56:02.608   -- File entry --
+2026-12-21 10:56:02.609   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_gd.qm
+2026-12-21 10:56:02.609   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.609   Installing the file.
+2026-12-21 10:56:02.609   Successfully installed the file.
+2026-12-21 10:56:02.609   -- File entry --
+2026-12-21 10:56:02.610   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_gl.qm
+2026-12-21 10:56:02.610   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.610   Installing the file.
+2026-12-21 10:56:02.616   Successfully installed the file.
+2026-12-21 10:56:02.616   -- File entry --
+2026-12-21 10:56:02.616   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_he.qm
+2026-12-21 10:56:02.616   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.616   Installing the file.
+2026-12-21 10:56:02.617   Successfully installed the file.
+2026-12-21 10:56:02.617   -- File entry --
+2026-12-21 10:56:02.617   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_help_ar.qm
+2026-12-21 10:56:02.618   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.618   Installing the file.
+2026-12-21 10:56:02.619   Successfully installed the file.
+2026-12-21 10:56:02.619   -- File entry --
+2026-12-21 10:56:02.619   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_help_bg.qm
+2026-12-21 10:56:02.619   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.619   Installing the file.
+2026-12-21 10:56:02.621   Successfully installed the file.
+2026-12-21 10:56:02.621   -- File entry --
+2026-12-21 10:56:02.621   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_help_ca.qm
+2026-12-21 10:56:02.621   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.621   Installing the file.
+2026-12-21 10:56:02.622   Successfully installed the file.
+2026-12-21 10:56:02.622   -- File entry --
+2026-12-21 10:56:02.622   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_help_cs.qm
+2026-12-21 10:56:02.622   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.622   Installing the file.
+2026-12-21 10:56:02.623   Successfully installed the file.
+2026-12-21 10:56:02.623   -- File entry --
+2026-12-21 10:56:02.623   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_help_da.qm
+2026-12-21 10:56:02.624   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.624   Installing the file.
+2026-12-21 10:56:02.624   Successfully installed the file.
+2026-12-21 10:56:02.625   -- File entry --
+2026-12-21 10:56:02.625   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_help_de.qm
+2026-12-21 10:56:02.625   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.625   Installing the file.
+2026-12-21 10:56:02.626   Successfully installed the file.
+2026-12-21 10:56:02.626   -- File entry --
+2026-12-21 10:56:02.626   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_help_en.qm
+2026-12-21 10:56:02.626   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.626   Installing the file.
+2026-12-21 10:56:02.627   Successfully installed the file.
+2026-12-21 10:56:02.627   -- File entry --
+2026-12-21 10:56:02.627   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_help_es.qm
+2026-12-21 10:56:02.627   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.627   Installing the file.
+2026-12-21 10:56:02.628   Successfully installed the file.
+2026-12-21 10:56:02.628   -- File entry --
+2026-12-21 10:56:02.628   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_help_fr.qm
+2026-12-21 10:56:02.629   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.629   Installing the file.
+2026-12-21 10:56:02.630   Successfully installed the file.
+2026-12-21 10:56:02.630   -- File entry --
+2026-12-21 10:56:02.630   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_help_gl.qm
+2026-12-21 10:56:02.630   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.630   Installing the file.
+2026-12-21 10:56:02.631   Successfully installed the file.
+2026-12-21 10:56:02.631   -- File entry --
+2026-12-21 10:56:02.631   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_help_hr.qm
+2026-12-21 10:56:02.632   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.632   Installing the file.
+2026-12-21 10:56:02.633   Successfully installed the file.
+2026-12-21 10:56:02.633   -- File entry --
+2026-12-21 10:56:02.633   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_help_hu.qm
+2026-12-21 10:56:02.633   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.633   Installing the file.
+2026-12-21 10:56:02.634   Successfully installed the file.
+2026-12-21 10:56:02.635   -- File entry --
+2026-12-21 10:56:02.635   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_help_it.qm
+2026-12-21 10:56:02.635   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.635   Installing the file.
+2026-12-21 10:56:02.636   Successfully installed the file.
+2026-12-21 10:56:02.636   -- File entry --
+2026-12-21 10:56:02.636   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_help_ja.qm
+2026-12-21 10:56:02.636   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.636   Installing the file.
+2026-12-21 10:56:02.638   Successfully installed the file.
+2026-12-21 10:56:02.638   -- File entry --
+2026-12-21 10:56:02.638   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_help_ka.qm
+2026-12-21 10:56:02.638   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.638   Installing the file.
+2026-12-21 10:56:02.639   Successfully installed the file.
+2026-12-21 10:56:02.639   -- File entry --
+2026-12-21 10:56:02.639   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_help_kk.qm
+2026-12-21 10:56:02.639   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.639   Installing the file.
+2026-12-21 10:56:02.640   Successfully installed the file.
+2026-12-21 10:56:02.640   -- File entry --
+2026-12-21 10:56:02.640   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_help_ko.qm
+2026-12-21 10:56:02.641   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.641   Installing the file.
+2026-12-21 10:56:02.642   Successfully installed the file.
+2026-12-21 10:56:02.642   -- File entry --
+2026-12-21 10:56:02.642   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_help_nl.qm
+2026-12-21 10:56:02.642   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.642   Installing the file.
+2026-12-21 10:56:02.643   Successfully installed the file.
+2026-12-21 10:56:02.643   -- File entry --
+2026-12-21 10:56:02.643   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_help_nn.qm
+2026-12-21 10:56:02.643   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.643   Installing the file.
+2026-12-21 10:56:02.644   Successfully installed the file.
+2026-12-21 10:56:02.644   -- File entry --
+2026-12-21 10:56:02.644   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_help_pl.qm
+2026-12-21 10:56:02.645   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.645   Installing the file.
+2026-12-21 10:56:02.646   Successfully installed the file.
+2026-12-21 10:56:02.646   -- File entry --
+2026-12-21 10:56:02.646   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_help_pt_BR.qm
+2026-12-21 10:56:02.646   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.646   Installing the file.
+2026-12-21 10:56:02.647   Successfully installed the file.
+2026-12-21 10:56:02.647   -- File entry --
+2026-12-21 10:56:02.648   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_help_ru.qm
+2026-12-21 10:56:02.648   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.648   Installing the file.
+2026-12-21 10:56:02.649   Successfully installed the file.
+2026-12-21 10:56:02.649   -- File entry --
+2026-12-21 10:56:02.649   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_help_sk.qm
+2026-12-21 10:56:02.649   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.650   Installing the file.
+2026-12-21 10:56:02.651   Successfully installed the file.
+2026-12-21 10:56:02.651   -- File entry --
+2026-12-21 10:56:02.651   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_help_sl.qm
+2026-12-21 10:56:02.651   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.651   Installing the file.
+2026-12-21 10:56:02.652   Successfully installed the file.
+2026-12-21 10:56:02.652   -- File entry --
+2026-12-21 10:56:02.653   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_help_sv.qm
+2026-12-21 10:56:02.653   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.653   Installing the file.
+2026-12-21 10:56:02.654   Successfully installed the file.
+2026-12-21 10:56:02.654   -- File entry --
+2026-12-21 10:56:02.654   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_help_tr.qm
+2026-12-21 10:56:02.654   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.654   Installing the file.
+2026-12-21 10:56:02.655   Successfully installed the file.
+2026-12-21 10:56:02.655   -- File entry --
+2026-12-21 10:56:02.655   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_help_uk.qm
+2026-12-21 10:56:02.655   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.655   Installing the file.
+2026-12-21 10:56:02.656   Successfully installed the file.
+2026-12-21 10:56:02.656   -- File entry --
+2026-12-21 10:56:02.657   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_help_zh_CN.qm
+2026-12-21 10:56:02.657   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.657   Installing the file.
+2026-12-21 10:56:02.658   Successfully installed the file.
+2026-12-21 10:56:02.658   -- File entry --
+2026-12-21 10:56:02.658   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_help_zh_TW.qm
+2026-12-21 10:56:02.658   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.658   Installing the file.
+2026-12-21 10:56:02.659   Successfully installed the file.
+2026-12-21 10:56:02.659   -- File entry --
+2026-12-21 10:56:02.659   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_hr.qm
+2026-12-21 10:56:02.659   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.659   Installing the file.
+2026-12-21 10:56:02.660   Successfully installed the file.
+2026-12-21 10:56:02.660   -- File entry --
+2026-12-21 10:56:02.660   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_hu.qm
+2026-12-21 10:56:02.660   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.660   Installing the file.
+2026-12-21 10:56:02.661   Successfully installed the file.
+2026-12-21 10:56:02.661   -- File entry --
+2026-12-21 10:56:02.661   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_it.qm
+2026-12-21 10:56:02.661   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.661   Installing the file.
+2026-12-21 10:56:02.662   Successfully installed the file.
+2026-12-21 10:56:02.662   -- File entry --
+2026-12-21 10:56:02.662   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_ja.qm
+2026-12-21 10:56:02.663   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.663   Installing the file.
+2026-12-21 10:56:02.664   Successfully installed the file.
+2026-12-21 10:56:02.664   -- File entry --
+2026-12-21 10:56:02.664   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_ka.qm
+2026-12-21 10:56:02.664   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.664   Installing the file.
+2026-12-21 10:56:02.665   Successfully installed the file.
+2026-12-21 10:56:02.665   -- File entry --
+2026-12-21 10:56:02.665   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_kk.qm
+2026-12-21 10:56:02.666   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.666   Installing the file.
+2026-12-21 10:56:02.667   Successfully installed the file.
+2026-12-21 10:56:02.667   -- File entry --
+2026-12-21 10:56:02.667   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_ko.qm
+2026-12-21 10:56:02.667   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.667   Installing the file.
+2026-12-21 10:56:02.668   Successfully installed the file.
+2026-12-21 10:56:02.668   -- File entry --
+2026-12-21 10:56:02.668   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_lg.qm
+2026-12-21 10:56:02.669   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.669   Installing the file.
+2026-12-21 10:56:02.669   Successfully installed the file.
+2026-12-21 10:56:02.670   -- File entry --
+2026-12-21 10:56:02.670   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_lt.qm
+2026-12-21 10:56:02.670   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.670   Installing the file.
+2026-12-21 10:56:02.673   Successfully installed the file.
+2026-12-21 10:56:02.673   -- File entry --
+2026-12-21 10:56:02.673   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_lv.qm
+2026-12-21 10:56:02.673   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.673   Installing the file.
+2026-12-21 10:56:02.674   Successfully installed the file.
+2026-12-21 10:56:02.674   -- File entry --
+2026-12-21 10:56:02.674   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_nl.qm
+2026-12-21 10:56:02.674   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.674   Installing the file.
+2026-12-21 10:56:02.675   Successfully installed the file.
+2026-12-21 10:56:02.675   -- File entry --
+2026-12-21 10:56:02.675   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_nn.qm
+2026-12-21 10:56:02.675   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.675   Installing the file.
+2026-12-21 10:56:02.676   Successfully installed the file.
+2026-12-21 10:56:02.676   -- File entry --
+2026-12-21 10:56:02.676   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_pl.qm
+2026-12-21 10:56:02.677   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.677   Installing the file.
+2026-12-21 10:56:02.677   Successfully installed the file.
+2026-12-21 10:56:02.678   -- File entry --
+2026-12-21 10:56:02.678   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_pt_BR.qm
+2026-12-21 10:56:02.678   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.678   Installing the file.
+2026-12-21 10:56:02.679   Successfully installed the file.
+2026-12-21 10:56:02.679   -- File entry --
+2026-12-21 10:56:02.679   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_pt_PT.qm
+2026-12-21 10:56:02.679   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.679   Installing the file.
+2026-12-21 10:56:02.681   Successfully installed the file.
+2026-12-21 10:56:02.681   -- File entry --
+2026-12-21 10:56:02.682   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_ru.qm
+2026-12-21 10:56:02.682   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.682   Installing the file.
+2026-12-21 10:56:02.684   Successfully installed the file.
+2026-12-21 10:56:02.684   -- File entry --
+2026-12-21 10:56:02.684   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_sk.qm
+2026-12-21 10:56:02.684   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.684   Installing the file.
+2026-12-21 10:56:02.685   Successfully installed the file.
+2026-12-21 10:56:02.686   -- File entry --
+2026-12-21 10:56:02.686   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_sl.qm
+2026-12-21 10:56:02.686   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.686   Installing the file.
+2026-12-21 10:56:02.690   Successfully installed the file.
+2026-12-21 10:56:02.690   -- File entry --
+2026-12-21 10:56:02.691   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_sv.qm
+2026-12-21 10:56:02.691   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.691   Installing the file.
+2026-12-21 10:56:02.692   Successfully installed the file.
+2026-12-21 10:56:02.692   -- File entry --
+2026-12-21 10:56:02.692   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_tr.qm
+2026-12-21 10:56:02.692   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.692   Installing the file.
+2026-12-21 10:56:02.693   Successfully installed the file.
+2026-12-21 10:56:02.693   -- File entry --
+2026-12-21 10:56:02.693   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_uk.qm
+2026-12-21 10:56:02.693   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.693   Installing the file.
+2026-12-21 10:56:02.694   Successfully installed the file.
+2026-12-21 10:56:02.694   -- File entry --
+2026-12-21 10:56:02.694   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_zh_CN.qm
+2026-12-21 10:56:02.695   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.695   Installing the file.
+2026-12-21 10:56:02.696   Successfully installed the file.
+2026-12-21 10:56:02.696   -- File entry --
+2026-12-21 10:56:02.696   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\PySide6\translations\qt_zh_TW.qm
+2026-12-21 10:56:02.696   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.696   Installing the file.
+2026-12-21 10:56:02.697   Successfully installed the file.
+2026-12-21 10:56:02.697   -- File entry --
+2026-12-21 10:56:02.697   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\pywin32_system32\pywintypes314.dll
+2026-12-21 10:56:02.697   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.697   Installing the file.
+2026-12-21 10:56:02.698   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\pywin32_system32
+2026-12-21 10:56:02.702   Successfully installed the file.
+2026-12-21 10:56:02.703   -- File entry --
+2026-12-21 10:56:02.703   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\shiboken6\MSVCP140.dll
+2026-12-21 10:56:02.703   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.703   Installing the file.
+2026-12-21 10:56:02.703   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\shiboken6
+2026-12-21 10:56:02.715   Successfully installed the file.
+2026-12-21 10:56:02.715   -- File entry --
+2026-12-21 10:56:02.715   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\shiboken6\Shiboken.pyd
+2026-12-21 10:56:02.716   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.716   Installing the file.
+2026-12-21 10:56:02.717   Successfully installed the file.
+2026-12-21 10:56:02.717   -- File entry --
+2026-12-21 10:56:02.717   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\shiboken6\shiboken6.abi3.dll
+2026-12-21 10:56:02.718   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.718   Installing the file.
+2026-12-21 10:56:02.729   Successfully installed the file.
+2026-12-21 10:56:02.730   -- File entry --
+2026-12-21 10:56:02.730   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\shiboken6\VCRUNTIME140.dll
+2026-12-21 10:56:02.730   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.730   Installing the file.
+2026-12-21 10:56:02.734   Successfully installed the file.
+2026-12-21 10:56:02.735   -- File entry --
+2026-12-21 10:56:02.735   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\shiboken6\VCRUNTIME140_1.dll
+2026-12-21 10:56:02.735   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.735   Installing the file.
+2026-12-21 10:56:02.736   Successfully installed the file.
+2026-12-21 10:56:02.736   -- File entry --
+2026-12-21 10:56:02.736   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\win32\win32api.pyd
+2026-12-21 10:56:02.737   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.737   Installing the file.
+2026-12-21 10:56:02.737   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\win32
+2026-12-21 10:56:02.741   Successfully installed the file.
+2026-12-21 10:56:02.741   -- File entry --
+2026-12-21 10:56:02.741   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\win32\win32evtlog.pyd
+2026-12-21 10:56:02.741   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.741   Installing the file.
+2026-12-21 10:56:02.743   Successfully installed the file.
+2026-12-21 10:56:02.743   -- File entry --
+2026-12-21 10:56:02.743   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\win32\win32pdh.pyd
+2026-12-21 10:56:02.743   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.743   Installing the file.
+2026-12-21 10:56:02.745   Successfully installed the file.
+2026-12-21 10:56:02.745   -- File entry --
+2026-12-21 10:56:02.745   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\yaml\_yaml.cp314-win_amd64.pyd
+2026-12-21 10:56:02.745   Time stamp of our file: 2026-12-19 19:15:40.000
+2026-12-21 10:56:02.745   Installing the file.
+2026-12-21 10:56:02.745   Creating directory: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\yaml
+2026-12-21 10:56:02.753   Successfully installed the file.
+2026-12-21 10:56:02.753   -- Registry entry --
+2026-12-21 10:56:02.753   Key: HKEY_CURRENT_USER\Software\ClassesSmokeW134\.png\OpenWithProgids
+2026-12-21 10:56:02.753   Value name: NkartImageEditor.png
+2026-12-21 10:56:02.753   Creating or opening the key.
+2026-12-21 10:56:02.753   Successfully created the key.
+2026-12-21 10:56:02.753   -- Registry entry --
+2026-12-21 10:56:02.753   Key: HKEY_CURRENT_USER\Software\ClassesSmokeW134\NkartImageEditor.png
+2026-12-21 10:56:02.753   Creating or opening the key.
+2026-12-21 10:56:02.754   Successfully created the key.
+2026-12-21 10:56:02.754   -- Registry entry --
+2026-12-21 10:56:02.754   Key: HKEY_CURRENT_USER\Software\ClassesSmokeW134\NkartImageEditor.png\DefaultIcon
+2026-12-21 10:56:02.754   Creating or opening the key.
+2026-12-21 10:56:02.754   Successfully created the key.
+2026-12-21 10:56:02.754   -- Registry entry --
+2026-12-21 10:56:02.754   Key: HKEY_CURRENT_USER\Software\ClassesSmokeW134\NkartImageEditor.png\shell\open\command
+2026-12-21 10:56:02.754   Creating or opening the key.
+2026-12-21 10:56:02.754   Successfully created the key.
+2026-12-21 10:56:02.754   -- Registry entry --
+2026-12-21 10:56:02.754   Key: HKEY_CURRENT_USER\Software\ClassesSmokeW134\.jpg\OpenWithProgids
+2026-12-21 10:56:02.754   Value name: NkartImageEditor.jpg
+2026-12-21 10:56:02.754   Creating or opening the key.
+2026-12-21 10:56:02.754   Successfully created the key.
+2026-12-21 10:56:02.754   -- Registry entry --
+2026-12-21 10:56:02.754   Key: HKEY_CURRENT_USER\Software\ClassesSmokeW134\NkartImageEditor.jpg
+2026-12-21 10:56:02.754   Creating or opening the key.
+2026-12-21 10:56:02.754   Successfully created the key.
+2026-12-21 10:56:02.754   -- Registry entry --
+2026-12-21 10:56:02.754   Key: HKEY_CURRENT_USER\Software\ClassesSmokeW134\NkartImageEditor.jpg\DefaultIcon
+2026-12-21 10:56:02.754   Creating or opening the key.
+2026-12-21 10:56:02.754   Successfully created the key.
+2026-12-21 10:56:02.754   -- Registry entry --
+2026-12-21 10:56:02.754   Key: HKEY_CURRENT_USER\Software\ClassesSmokeW134\NkartImageEditor.jpg\shell\open\command
+2026-12-21 10:56:02.754   Creating or opening the key.
+2026-12-21 10:56:02.754   Successfully created the key.
+2026-12-21 10:56:02.755   -- Registry entry --
+2026-12-21 10:56:02.755   Key: HKEY_CURRENT_USER\Software\ClassesSmokeW134\Applications\NkartImageEditor.exe
+2026-12-21 10:56:02.755   Value name: FriendlyAppName
+2026-12-21 10:56:02.755   Creating or opening the key.
+2026-12-21 10:56:02.755   Successfully created the key.
+2026-12-21 10:56:02.755   -- Registry entry --
+2026-12-21 10:56:02.755   Key: HKEY_CURRENT_USER\Software\ClassesSmokeW134\Applications\NkartImageEditor.exe\shell\open\command
+2026-12-21 10:56:02.755   Creating or opening the key.
+2026-12-21 10:56:02.755   Successfully created the key.
+2026-12-21 10:56:02.755   -- Registry entry --
+2026-12-21 10:56:02.755   Key: HKEY_CURRENT_USER\Software\ClassesSmokeW134\Applications\NkartImageEditor.exe\SupportedTypes
+2026-12-21 10:56:02.755   Value name: .png
+2026-12-21 10:56:02.755   Creating or opening the key.
+2026-12-21 10:56:02.755   Successfully created the key.
+2026-12-21 10:56:02.755   -- Registry entry --
+2026-12-21 10:56:02.755   Key: HKEY_CURRENT_USER\Software\ClassesSmokeW134\Applications\NkartImageEditor.exe\SupportedTypes
+2026-12-21 10:56:02.755   Value name: .jpg
+2026-12-21 10:56:02.755   Creating or opening the key.
+2026-12-21 10:56:02.755   Successfully created the key.
+2026-12-21 10:56:02.755   Saving uninstall information.
+2026-12-21 10:56:02.755   Creating new uninstall key: HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Uninstall\{5A0B1C2D-3E4F-4A5B-8C9D-0E1F2A3B4C5D}_is1
+2026-12-21 10:56:02.755   Writing uninstall key values.
+2026-12-21 10:56:02.756   Detected previous administrative 64-bit install? No
+2026-12-21 10:56:02.756   Detected previous administrative 32-bit install? No
+2026-12-21 10:56:02.763   Installation process succeeded.
+2026-12-21 10:56:02.764   Need to restart Windows? No
+2026-12-21 10:56:02.768   Deinitializing Setup.
+2026-12-21 10:56:02.773   Log closed.

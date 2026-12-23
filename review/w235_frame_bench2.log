@@ -1,0 +1,6 @@
+render  ms/frame 35.9
+save    ms/frame 51.8
+grab    ms/frame 177.2
+proc    ms/call  0.03
+widget size 1440 810 dpr 2.0
+loop render+toImage+bytes ms/frame 39.0 -> 25.6 fps (buf 4665600)

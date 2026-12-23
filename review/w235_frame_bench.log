@@ -1,0 +1,5 @@
+render  ms/frame 30.1
+save    ms/frame 35.3
+grab    ms/frame 179.9
+proc    ms/call  0.03
+widget size 1440 810 dpr 2.0

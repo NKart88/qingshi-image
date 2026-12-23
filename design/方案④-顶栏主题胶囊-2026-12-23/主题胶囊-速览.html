@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh"><head><meta charset="utf-8"><title>方案④ 顶栏主题胶囊 · 速览</title>
+<style>
+:root{--bg:#eef0f6;--bar:#ffffff;--tx:#1c1e26;--tx2:#8a8fa3;--line:#e4e6ef;--brand:#4f46e5;--chipbg:#f6f7fb;--hover:#f2f3f9;--shadow:0 2px 10px rgba(30,35,80,.08)}
+.dark{--bg:#17181d;--bar:#232530;--tx:#e8eaf2;--tx2:#9096aa;--line:#343746;--brand:#6d6aff;--chipbg:#2b2e3b;--hover:#2f3240;--shadow:0 2px 12px rgba(0,0,0,.4)}
+*{box-sizing:border-box;margin:0;padding:0;font-family:"Segoe UI","Microsoft YaHei",sans-serif}
+body{background:var(--bg);padding:28px 32px;color:var(--tx);transition:.25s}
+h2{font-size:15px;font-weight:600;margin:26px 0 10px;color:var(--tx)}
+.note{font-size:12px;color:var(--tx2);margin-bottom:14px}
+.bar{display:flex;align-items:center;gap:10px;background:var(--bar);border:1px solid var(--line);border-radius:10px;padding:8px 10px;box-shadow:var(--shadow);max-width:1000px}
+.fname{font-size:13px;color:var(--tx);padding:6px 12px;background:var(--chipbg);border-radius:8px;min-width:180px}
+.spacer{flex:1}
+/* 主题胶囊：分段滑块式，一眼可辨可点 */
+.theme{position:relative;display:flex;background:var(--chipbg);border:1px solid var(--line);border-radius:999px;padding:3px;cursor:pointer;user-select:none}
+.theme .knob{position:absolute;top:3px;left:3px;width:34px;height:26px;border-radius:999px;background:var(--brand);box-shadow:0 1px 4px rgba(60,55,200,.35);transition:left .22s cubic-bezier(.4,0,.2,1)}
+.theme.on-moon .knob{left:37px}
+.theme span{position:relative;z-index:1;width:34px;height:26px;display:flex;align-items:center;justify-content:center;font-size:14px;color:var(--tx2);transition:color .2s}
+.theme.on-sun span.s, .theme.on-moon span.m{color:#fff}
+.ghost{font-size:13px;color:var(--tx2);padding:6px 12px;border-radius:8px;cursor:default}
+.ghost:hover{background:var(--hover);color:var(--tx)}
+.win{font-size:13px;color:var(--tx2);padding:6px 10px}
+.close{color:#c4c8d6}
+.chip{font-size:12px;padding:4px 10px;border-radius:8px;background:#fff3e6;color:#b45309;border:1px solid #f5d9b8}
+.dark .chip{background:#3a2c17;color:#fbbf24;border-color:#57401f}
+.tip{font-size:12px;color:var(--tx2);margin-top:10px;max-width:1000px;line-height:1.7}
+</style></head><body>
+<h2>① 看图态 · 浅色（点胶囊右侧 🌙 切到深色）</h2>
+<div class="bar">
+  <div class="fname">demo1.png</div><div class="spacer"></div>
+  <div class="theme on-sun" onclick="toggle(this)"><div class="knob"></div><span class="s">☀</span><span class="m">🌙</span></div>
+  <div class="ghost">关于</div><div class="win">—</div><div class="win">▢</div><div class="win close">✕</div>
+</div>
+<h2>② 编辑态 · 浅色（chip 提示未保存）</h2>
+<div class="bar">
+  <div class="fname">demo1.png</div><div class="chip">● 未保存</div><div class="spacer"></div>
+  <div class="theme on-sun" onclick="toggle(this)"><div class="knob"></div><span class="s">☀</span><span class="m">🌙</span></div>
+  <div class="ghost">关于</div><div class="win">—</div><div class="win">▢</div><div class="win close">✕</div>
+</div>
+<h2>③ 编辑态 · 深色（整栏即深色效果）</h2>
+<div class="bar dark">
+  <div class="fname">demo1.png</div><div class="chip">● 未保存</div><div class="spacer"></div>
+  <div class="theme on-moon" onclick="toggle(this)"><div class="knob"></div><span class="s">☀</span><span class="m">🌙</span></div>
+  <div class="ghost">关于</div><div class="win">—</div><div class="win">▢</div><div class="win close">✕</div>
+</div>
+<div class="tip">
+口径：分段槽「看图|编辑」撤掉 → 顶栏只留主题胶囊这一个功能钮；进入编辑走悬浮条「✎ 编辑」，退出走底栏「取消 / 完成」或 Esc。<br>
+胶囊规格：高 32、全圆角、滑块=品牌色实心、☀/🌙 图标 14px；点击即切，滑块 0.22s 滑动动画（Qt 侧用 QPropertyAnimation 平移同款）。<br>
+<b>以上样式为速览稿，最终以界面设计 #W240 正式 mock 为准；你确认的是「顶栏放主题胶囊、撤分段槽」这个布局决定。</b>
+</div>
+<script>
+function toggle(el){el.classList.toggle('on-sun');el.classList.toggle('on-moon');
+  var bar=el.closest('.bar');bar.classList.toggle('dark');}
+</script></body></html>

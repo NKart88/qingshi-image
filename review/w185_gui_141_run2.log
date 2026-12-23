@@ -1,0 +1,170 @@
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+WARNING:root:W100 查看结果跳过（C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\_test_gui\w100 b.png）：PDF 不能在看图窗口打开
+WARNING:root:W100 查看结果跳过（C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\_test_gui\w100 b.png）：输出文件不存在：C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\_test_gui\w100 不存在.png
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+状态: 完成
+输出: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\_test_gui\a_converted.jpg
+大小: 782 → 979
+提示: 已改名 a_converted(181).jpg，避免覆盖同名文件
+总结: 1 / -25.2%
+GUI 端到端测试通过 ✔
+[目标体积] 状态: 完成
+[目标体积] 输出: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\_test_gui\noise_converted.jpg
+[目标体积] 大小: 1892948 → 97794 (目标 100000)
+[目标体积] 提示: 已压到目标内（97794 ≤ 100000）：557×433，质量 75；⚠ 已缩小像素：900×700 → 557×433；已改名 noise_converted(179).jpg，避免覆盖同名文件
+目标体积 GUI 测试通过 ✔
+[格式说明] 下拉框选项：
+   PNG（无损·透明）                 key=png
+   JPEG（有损·兼容最好）              key=jpeg
+   WebP（有损·网页优化）              key=webp
+   AVIF（有损·压缩率最高）             key=avif
+   BMP（无损·未压缩）                key=bmp
+   TIFF（无损·印刷归档）              key=tiff
+   GIF（无损·动画）                 key=gif
+   JPEG XL（有损/无损·新一代）         key=jxl
+   JPEG 2000（有损·专业归档）         key=jp2
+   PDF（文档·多图合并）               key=pdf
+[格式说明] 表头: ['源文件', '源格式', '目标格式', '状态', '原始大小', '输出大小', '节省']
+[格式说明] 源格式列: PNG（无损·透明）
+[格式说明] 目标格式列: JPEG（有损·兼容最好）
+格式说明 GUI 测试通过 ✔
+[指定尺寸] 策略说明: 守住指定尺寸：装不下时只把画质压到下限（不缩小指定尺寸），仍装不下就按指定尺寸产出并标 ✗ 超标。 输出 640×480，保持原图长宽比。
+[指定尺寸] 状态: 完成
+[指定尺寸] 输出尺寸: 640x480
+[指定尺寸] 大小: 195905 (目标 200000)
+[指定尺寸] 提示: 已压到目标内（195905 ≤ 200000）：640×480，质量 91；已改名 dim_converted(178).jpg，避免覆盖同名文件
+指定尺寸 GUI 测试通过 ✔
+指定尺寸 GUI 测试通过 ✔
+[PDF] 说明: 自适应：页面尺寸 = 图片像素 ÷ 72 DPI（1 像素 = 1/72 英寸）　|　适应：保持原比例居中，四周留白　|　队列中多张图片会按顺序合并成一个多页 PDF。
+[PDF] 下拉项: ['PNG（无损·透明）', 'JPEG（有损·兼容最好）', 'WebP（有损·网页优化）', 'AVIF（有损·压缩率最高）', 'BMP（无损·未压缩）', 'TIFF（无损·印刷归档）', 'GIF（无损·动画）', 'JPEG XL（有损/无损·新一代）', 'JPEG 2000（有损·专业归档）', 'PDF（文档·多图合并）']
+[PDF] 状态: 完成
+[PDF] 输出: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\_test_gui\p1(259).pdf
+[PDF] 大小: 4098 → 11697
+[PDF] 提示: 已生成 3 页 PDF
+[PDF] 总结: 3 / -64.1%
+[PDF] 各行状态: ['完成', '已并入 PDF', '已并入 PDF']
+PDF 合并 GUI 测试通过 ✔
+PDF 合并 GUI 测试通过 ✔
+[变换] 状态: 完成
+[变换] 输出: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\_test_gui\tf_converted.png
+[变换] 尺寸: 800 × 600
+[变换] 实际像素: (800, 600)
+变换 GUI 测试通过 ✔
+变换 GUI 测试通过 ✔
+[查看器] 打开/信息/缩放/胶片条/旋转 OK
+[查看器] 文件: v2.png
+[入口] 双击主入口/第二入口/撤销栈跨模式/任务详情 OK
+[W14] 预设填参 OK
+[W14] 多选预设 OK
+[W14] 放大弹窗 OK
+[W14] 暂停/继续 OK
+[W14] 多平台文件名 OK
+[W14] GUI 端到端四项全部通过 ✔
+[W2] 默认格式 / 透明通道逐张判定通过 ✔
+
+--- W66：_fix_suggestion 访问拒绝不误导 ---
+[W66] _fix_suggestion 分支通过 ✔
+[W77] 批1 布局骨架 + 批2 转格式菜单/冒烟 OK
+超时
+[W89] 压缩弹窗 成功态/导出/禁用/提示 OK
+超时
+超时
+[W122] 走线程路径 OK（压缩线程 != 主线程，空窗期 tick 51，全程 tick 0→324，进度 40 条）
+[W122] 取消立即生效 OK（0.04s 收工）
+[W77] 批4 画布右键菜单 + 打印 OK
+超时
+超时
+超时
+[W98/W105] 命令行解析与打开看图通过 ✔
+[W100] 原图尺寸/锁比例联动/结果表快速查看通过 ✔
+[W105] 第一界面/批量懒加载/带参看图通过 ✔
+[W105] 长图首屏/窗口夹屏/最大化还原通过 ✔
+[W110] 主题即时生效 + 看图页底栏入布局/纯画布适配通过 ✔
+[W110] MediaWindow 主题化背景（qss 规则 + 双主题像素采样）通过 ✔
+[W133-③] 完成摘要条（结论/失败定位/导出清单/重试失败项）通过 ✔
+[W134-③] 看图窗顶栏合一（40px 单行/拖拽命中/模式·文件名）通过 ✔
+[W131] 空态可点 + 高 DPI 标题栏命中 + 悬浮条/箭头几何通过 ✔
+[W132-rev3] 正圆翻页钮/小分段框/浅灰底板 通过 ✔
+[W133-rev4] 胶片条底板/预览无黑边/缩略图清晰度/箭头统一 通过 ✔
+[W134-rev5] 旋转/翻转不截字 + 滑杆实心圆点 + 安装按格式勾选（静态）通过 ✔
+[W159] 提取文字入口/结果面板/复制/存txt/复用 通过 ✔
+[W159] OCR 失败路径 通过 ✔

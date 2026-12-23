@@ -1,0 +1,540 @@
+==================== 02 stage02 ====================
+[02] win 1440x810 dpr 2.00
+[02] recording...
+[02] iter n=0 t=0.00
+[02] frame 1 written t=0.10
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 861 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 861 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 860 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 861 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 861 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 861 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 861 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 861 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 861 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 861 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 861 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 860 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 861 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 861 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 861 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 861 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 861 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 861 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 861 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 861 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 861 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 861 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 861 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 861 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 861 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 861 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 861 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 861 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 861 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 861 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 862 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>
+Timeout (0:00:15)!
+Thread 0x000084b4 (most recent call first):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 861 in stage02
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 910 in main
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_site_shots.py", line 925 in <module>

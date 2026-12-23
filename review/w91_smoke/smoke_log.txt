@@ -1,0 +1,79 @@
+=== W61 exe smoke 2026-12-16 11:52:12 ===
+copied 红土会安 (1).png (72.9 MB)
+copied 图片节点 17 - 副本 (1).png (72.1 MB)
+copied 六分琦楠 (2).png (62.6 MB)
+--- static asserts ---
+PASS exe 存在 6244223 bytes mtime=2026-12-16 11:42:36
+PASS numpy 在 exe 侧 _internal\numpy（pyd×13）
+PASS README.txt 在 dist 根
+pre-log C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_staging\NkartImageEditor\logs\nkart.log: None(不存在)
+pre-log C:\Users\82389\AppData\Local\Nkart\logs\nkart.log: 900335 chars
+launched pid=5176
+PASS 主窗口 pid=5176
+shot stage1_main.png
+NOTE: 未见「尚未添加」，texts=['系统', '系统', '最小化', '最大化', '关闭', 'Nkart 图像编辑器', '本地图片格式转换 · 高质量压缩', '查看 / 编辑', 'Pillow 12.3.0 ｜ ffmpeg 已就绪', '①添加']
+--- xiu4 log ---
+PASS 修④ 新启动记录 @C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_staging\NkartImageEditor\logs\nkart.log: 2026-12-16 11:52:15 INFO 启动 Nkart 图像编辑器 v1.2.0 frozen=True py=3.14.6
+--- add 3 files ---
+NOTE: 主窗口抢不到前台（attempt 0）
+add retry (0) after: 文件对话框未出现
+add retry (1) after: 文件对话框未出现
+FAIL 添加失败 红土会安 (1).png: 文件对话框未出现
+  win[addfail] cls=MainWindow title=Nkart 图像编辑器
+    btn: 帮助(&H)
+    btn: 视图滑块
+    btn: 组织​​
+    btn: 新建​​文件夹​​
+    btn: 上一行
+    btn: 向下翻页
+    btn: 下一行
+    btn: 筛选器下拉列表
+    btn: 筛选器下拉列表
+    btn: 筛选器下拉列表
+    btn: 筛选器下拉列表
+    btn: 选择文件夹
+    btn: 取消
+    btn: 后退 (Alt + 向左键)
+    btn: 前进 (Alt + 向右键)
+    btn: 最近浏览的位置
+    btn: 上移到“image-tool”(Alt + 向上键)
+    btn: 上一个位置
+    btn: 刷新“review”(F5)
+    btn: 搜索
+    btn: 关闭
+    btn: 最小化
+    btn: 最大化
+    btn: 关闭
+    btn: 查看 / 编辑
+    btn: 添加文件
+    btn: 添加文件夹
+    btn: …
+    btn: 下一步：设置输出 →
+shot stage2_queue3.png
+PASS 队列已加载
+FAIL 队列缺 红土会安 (1)
+FAIL 队列缺 图片节点 17 - 副本 (1)
+FAIL 队列缺 六分琦楠 (2)
+--- stage3 settings ---
+NOTE: stage3 前台抢不到
+FAIL 找不到格式选择
+FAIL 找不到「压到指定大小」
+FAIL 找不到目标体积输入
+FAIL 找不到「最高画质（不降画质）」
+shot stage3_settings.png
+--- stage4 batch (3 big PNG -> JXL 5MB max_quality) ---
+FAIL 找不到「开始处理」
+--- close ---
+FAIL 未能干净退出，强杀
+
+RESULT: FAILS(10)
+  - 添加失败 红土会安 (1).png: 文件对话框未出现
+  - 队列缺 红土会安 (1)
+  - 队列缺 图片节点 17 - 副本 (1)
+  - 队列缺 六分琦楠 (2)
+  - 找不到格式选择
+  - 找不到「压到指定大小」
+  - 找不到目标体积输入
+  - 找不到「最高画质（不降画质）」
+  - 找不到「开始处理」
+  - 未能干净退出，强杀

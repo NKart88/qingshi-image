@@ -1,0 +1,15 @@
+PASS  theme=light scale=1 app_px=16 qss_px=- dpr=1.0 logical_dpi=96.0 btn_font_px=13 rot_cols=2 rot_min_w=102 rot_w=[102, 102, 102, 102, 208] shot=rev5_dpi_light_s1_a16_q13.png
+PASS  theme=light scale=1.5 app_px=16 qss_px=- dpr=1.5 logical_dpi=96.0 btn_font_px=13 rot_cols=2 rot_min_w=102 rot_w=[102, 102, 102, 102, 208] shot=rev5_dpi_light_s1.5_a16_q13.png
+PASS  theme=light scale=2 app_px=16 qss_px=- dpr=2.0 logical_dpi=96.0 btn_font_px=13 rot_cols=2 rot_min_w=102 rot_w=[102, 102, 102, 102, 208] shot=rev5_dpi_light_s2_a16_q13.png
+PASS  theme=dark scale=1 app_px=16 qss_px=- dpr=1.0 logical_dpi=96.0 btn_font_px=13 rot_cols=2 rot_min_w=102 rot_w=[102, 102, 102, 102, 208] shot=rev5_dpi_dark_s1_a16_q13.png
+PASS  theme=dark scale=1.5 app_px=16 qss_px=- dpr=1.5 logical_dpi=96.0 btn_font_px=13 rot_cols=2 rot_min_w=102 rot_w=[102, 102, 102, 102, 208] shot=rev5_dpi_dark_s1.5_a16_q13.png
+PASS  theme=dark scale=2 app_px=16 qss_px=- dpr=2.0 logical_dpi=96.0 btn_font_px=13 rot_cols=2 rot_min_w=102 rot_w=[102, 102, 102, 102, 208] shot=rev5_dpi_dark_s2_a16_q13.png
+PASS  theme=light scale=1 app_px=16 qss_px=18 dpr=1.0 logical_dpi=96.0 btn_font_px=18 rot_cols=1 rot_min_w=129 rot_w=[208, 208, 208, 208, 208] shot=rev5_dpi_light_s1_a16_q18.png
+PASS  theme=light scale=1 app_px=16 qss_px=24 dpr=1.0 logical_dpi=96.0 btn_font_px=24 rot_cols=1 rot_min_w=161 rot_w=[208, 208, 208, 208, 208] shot=rev5_dpi_light_s1_a16_q24.png
+PASS  theme=dark scale=1 app_px=16 qss_px=18 dpr=1.0 logical_dpi=96.0 btn_font_px=18 rot_cols=1 rot_min_w=129 rot_w=[208, 208, 208, 208, 208] shot=rev5_dpi_dark_s1_a16_q18.png
+PASS  theme=dark scale=1 app_px=16 qss_px=24 dpr=1.0 logical_dpi=96.0 btn_font_px=24 rot_cols=1 rot_min_w=161 rot_w=[208, 208, 208, 208, 208] shot=rev5_dpi_dark_s1_a16_q24.png
+PASS  theme=light scale=1 app_px=24 qss_px=- dpr=1.0 logical_dpi=96.0 btn_font_px=13 rot_cols=2 rot_min_w=102 rot_w=[102, 102, 102, 102, 208] shot=rev5_dpi_light_s1_a24_q13.png
+PASS  theme=dark scale=1 app_px=24 qss_px=- dpr=1.0 logical_dpi=96.0 btn_font_px=13 rot_cols=2 rot_min_w=102 rot_w=[102, 102, 102, 102, 208] shot=rev5_dpi_dark_s1_a24_q13.png
+PASS  theme=light scale=2 app_px=16 qss_px=24 dpr=2.0 logical_dpi=96.0 btn_font_px=24 rot_cols=1 rot_min_w=161 rot_w=[208, 208, 208, 208, 208] shot=rev5_dpi_light_s2_a16_q24.png
+PASS  theme=dark scale=2 app_px=16 qss_px=24 dpr=2.0 logical_dpi=96.0 btn_font_px=24 rot_cols=1 rot_min_w=161 rot_w=[208, 208, 208, 208, 208] shot=rev5_dpi_dark_s2_a16_q24.png
+FAILS=0 COMBOS=14

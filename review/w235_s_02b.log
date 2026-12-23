@@ -1,0 +1,12 @@
+==================== 02 stage02 ====================
+[02] recording...
+[02] dropped -> rows=8
+[02] chip clicked
+[02] start clicked
+[02] batch settled at 5.88s
+[02] receipt dialog at 8.27s
+[02] frames=55 span=9.48s real_fps=5.70
+[02] ffmpeg rc=0 mp4=C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_shots\02-演示视频-16x9-无声.mp4 exists=True size=315235
+[02] DONE 13.5s
+
+W235 SHOTS PASS (1/1)

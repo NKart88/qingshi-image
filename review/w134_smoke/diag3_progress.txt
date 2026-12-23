@@ -1,0 +1,52 @@
+10:47:27.098 A start
+10:47:27.182 KEY HKLM:\SYSTEM\CurrentControlSet\Control\CI\Policy :: EmodePolicyRequired=0; SkuPolicyRequired=0; VerifiedAndReputablePolicyState=0; SAC_PreviousState=2; SAC_EnforcementReason=6
+10:47:27.207 KEY HKLM:\SOFTWARE\Microsoft\Windows Defender\SmartScreen :: absent
+10:47:27.214 KEY HKLM:\SOFTWARE\Policies\Microsoft\Windows Defender\SmartScreen :: absent
+10:47:27.243 KEY HKLM:\SOFTWARE\Microsoft\Windows Defender\Windows Defender Exploit Guard\NetworkProtection :: absent
+10:47:27.250 KEY HKLM:\SOFTWARE\Microsoft\Windows Defender\Real-Time Protection :: DpaDisabled=0
+10:47:27.255 KEY CI\Config :: VulnerableDriverBlocklistEnable=1; RevocationListLcuKirValue=0
+10:47:27.301 SIG NkartSetup_smoke.exe len=48510218 tail=2097152 setupData='Inno Setup Setup Data (6.7.0)' messages=''
+10:47:27.320 SIG tasks_expr_test_V.exe len=2096577 tail=2096577 setupData='Inno Setup Setup Data (6.7.0)' messages='Inno Setup Messages (6.5.0)'
+10:47:27.471 B2 WinEnum3 loaded
+10:47:27.479 C_PROBE_SILENT launching: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w134_smoke\tasks_expr_test_V.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /NOICONS /DIR="C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w134_smoke\diag3_probe_dir" /LOG="C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w134_smoke\diag3_probe.log"
+10:47:27.864 C_PROBE_SILENT done=True exit=1 stdout='' stderr=''
+10:47:27.875 C after: log=False dir=False reg=False
+10:47:27.930 C temp is-*.tmp: is-1G62FEXW12-uninstall.tmp@22:51:19
+10:47:27.931 D launching probe GUI mode
+10:47:27.954 D started pid=10360
+10:47:33.974 D alive=True exit=n/a log=False dir=False
+10:47:34.347 D TREE pid=10360 ppid=25252 name=tasks_expr_test_V.exe path=C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w134_smoke\tasks_expr_test_V.exe
+10:47:34.357 D visible windows total=24
+10:47:34.358 D WIN PID=21612 CLASS=wetype.statusbar.window TITLE='StatusBarWnd' CHILD=[]
+10:47:34.359 D WIN PID=11404 CLASS=ThumbnailDeviceHelperWnd TITLE='' CHILD=[]
+10:47:34.360 D WIN PID=11404 CLASS=Shell_TrayWnd TITLE='' CHILD=[DesktopWindowXamlSource || DesktopWindowXamlSource || 开始 || 运行中的应用程序 || 运行中的应用程序]
+10:47:34.360 D WIN PID=11404 CLASS=XamlExplorerHostIslandWindow_WASDK TITLE='' CHILD=[Non Client Input Sink Window]
+10:47:34.361 D WIN PID=18660 CLASS=Qt5152QWindowToolSaveBits TITLE='悬浮条' CHILD=[]
+10:47:34.361 D WIN PID=2496 CLASS=Chrome_WidgetWin_1 TITLE='DS Bot' CHILD=[Chrome Legacy Window]
+10:47:34.362 D WIN PID=10360 CLASS=#32770 TITLE='Error' CHILD=[确定 || Setup was unable to create the directory "C:\Users\82389\AppData\Local\Temp\is-SVVBM2BWYT.tmp".
+
+Error 5: 拒绝访问。.]
+10:47:34.362 D WIN PID=11404 CLASS=CabinetWClass TITLE='软件 (D:) - 文件资源管理器' CHILD=[Non Client Input Sink Window || 软件 (D:) || Shell Preview Extension Host || 命名空间树状控制项 || 命名空间树状控制项 || 导航窗格 || ShellView || Non Client Input Sink Window]
+10:47:34.363 D WIN PID=11008 CLASS=Qt51514QWindowIcon TITLE='微信' CHILD=[Weixin || MMUIRenderSubWindowHW]
+10:47:34.363 D WIN PID=17396 CLASS=Windows.UI.Core.CoreWindow TITLE='Windows 输入体验' CHILD=[]
+10:47:34.364 D WIN PID=11404 CLASS=DummyDWMListenerWindow TITLE='' CHILD=[]
+10:47:34.364 D WIN PID=11404 CLASS=EdgeUiInputTopWndClass TITLE='' CHILD=[]
+10:47:34.365 D WIN PID=11404 CLASS=DummyDWMListenerWindow TITLE='' CHILD=[]
+10:47:34.365 D WIN PID=11404 CLASS=DummyDWMListenerWindow TITLE='' CHILD=[]
+10:47:34.366 D WIN PID=11404 CLASS=DummyDWMListenerWindow TITLE='' CHILD=[]
+10:47:34.366 D WIN PID=11404 CLASS=DummyDWMListenerWindow TITLE='' CHILD=[]
+10:47:34.367 D WIN PID=10880 CLASS=CASCADIA_HOSTING_WINDOW_CLASS TITLE='Windows PowerShell 5.1' CHILD=[DesktopWindowXamlSource]
+10:47:34.368 D WIN PID=18660 CLASS=Qt5152QWindowIcon TITLE='富山香堂旗舰店:祺虹-消息通知' CHILD=[千牛工作台]
+10:47:34.368 D WIN PID=5224 CLASS=Windows.UI.Core.CoreWindow TITLE='设置' CHILD=[]
+10:47:34.370 D WIN PID=17496 CLASS=ApplicationFrameWindow TITLE='设置' CHILD=[]
+10:47:34.371 D WIN PID=20036 CLASS=Qt5152QWindowIcon TITLE='千牛登录' CHILD=[千牛工作台 || 千牛工作台 || 千牛工作台 || 千牛工作台 || LoginUI]
+10:47:34.372 D WIN PID=18572 CLASS=Chrome_WidgetWin_1 TITLE='MiniMax Code' CHILD=[]
+10:47:34.373 D WIN PID=18660 CLASS=Qt5152QWindowIcon TITLE='富山香堂旗舰店:祺虹-千牛工作台' CHILD=[千牛工作台 || Chrome Legacy Window || 千牛工作台 || 千牛工作台 || 千牛工作台 || 千牛工作台 || 千牛工作台]
+10:47:34.373 D WIN PID=11404 CLASS=Progman TITLE='Program Manager' CHILD=[FolderView]
+10:47:34.548 D killed tree
+10:47:54.687 E_APP wevtutil TIMEOUT (killed)
+10:48:14.722 E_DEF wevtutil TIMEOUT (killed)
+10:48:34.765 E_APPLOCKER wevtutil TIMEOUT (killed)
+10:48:34.802 F REAL_EXE len=6371914 mtime=12/19/2026 19:15:40
+10:48:35.011 F real ProgID keys=17
+10:48:35.012 DIAG3_DONE

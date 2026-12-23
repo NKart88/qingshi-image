@@ -1,0 +1,151 @@
+﻿python.exe : 389 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.11
+所在位置 行:6 字符: 1
++ & python -m PyInstaller --noconfirm --clean --distpath dist_w124 --wo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (389 INFO: PyIns... hooks: 2026.11:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+390 INFO: Python: 3.14.6
+453 INFO: Platform: Windows-11-10.0.26300-SP0
+453 INFO: Python environment: C:\Python314
+457 INFO: Removing temporary files and cleaning cache in C:\Users\82389\AppData\Local\pyinstaller
+469 INFO: Module search paths (PYTHONPATH):
+['C:\\Users\\82389\\Documents\\deepseek-harness\\default-workspace\\image-tool',
+ 'C:\\Python314\\python314.zip',
+ 'C:\\Python314\\DLLs',
+ 'C:\\Python314\\Lib',
+ 'C:\\Python314',
+ 'C:\\Users\\82389\\AppData\\Roaming\\Python\\Python314\\site-packages',
+ 'C:\\Users\\82389\\AppData\\Roaming\\Python\\Python314\\site-packages\\win32',
+ 'C:\\Users\\82389\\AppData\\Roaming\\Python\\Python314\\site-packages\\win32\\lib',
+ 'C:\\Users\\82389\\AppData\\Roaming\\Python\\Python314\\site-packages\\pythonwin',
+ 'C:\\Python314\\Lib\\site-packages',
+ 'C:\\Users\\82389\\Documents\\deepseek-harness\\default-workspace\\image-tool']
+1331 INFO: Appending 'datas' from .spec
+1332 INFO: checking Analysis
+1333 INFO: Building Analysis because Analysis-00.toc is non existent
+1333 INFO: Looking for Python shared library...
+1333 INFO: Using Python shared library: C:\Python314\python314.dll
+1333 INFO: Running Analysis Analysis-00.toc
+1333 INFO: Target bytecode optimization level: 0
+1333 INFO: Initializing module dependency graph...
+1334 INFO: Initializing module graph hook caches...
+1476 INFO: Analyzing modules for base_library.zip ...
+3425 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\Users\\82389\\AppData\\Roaming\\Python\\Python
+314\\site-packages\\PyInstaller\\hooks'
+4210 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\Users\\82389\\AppData\\Roaming\\Python\\Python314
+\\site-packages\\PyInstaller\\hooks'
+4525 INFO: Processing standard module hook 'hook-math.py' from 'C:\\Users\\82389\\AppData\\Roaming\\Python\\Python314\\
+site-packages\\PyInstaller\\hooks'
+4686 INFO: Processing standard module hook 'hook-difflib.py' from 'C:\\Users\\82389\\AppData\\Roaming\\Python\\Python31
+4\\site-packages\\PyInstaller\\hooks'
+4701 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\Users\\82389\\AppData\\Roaming\\Python\\Python314\
+\site-packages\\PyInstaller\\hooks'
+9977 INFO: Caching module dependency graph...
+10079 INFO: Analyzing C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\app.py
+11474 INFO: Processing standard module hook 'hook-PySide6.py' from 'C:\\Users\\82389\\AppData\\Roaming\\Python\\Python3
+14\\site-packages\\PyInstaller\\hooks'
+11910 INFO: Processing standard module hook 'hook-shiboken6.py' from 'C:\\Users\\82389\\AppData\\Roaming\\Python\\Pytho
+n314\\site-packages\\PyInstaller\\hooks'
+12589 INFO: Processing standard module hook 'hook-PySide6.QtNetwork.py' from 'C:\\Users\\82389\\AppData\\Roaming\\Pytho
+n\\Python314\\site-packages\\PyInstaller\\hooks'
+16786 INFO: Processing standard module hook 'hook-PySide6.QtCore.py' from 'C:\\Users\\82389\\AppData\\Roaming\\Python\\
+Python314\\site-packages\\PyInstaller\\hooks'
+20853 INFO: Processing standard module hook 'hook-PySide6.QtGui.py' from 'C:\\Users\\82389\\AppData\\Roaming\\Python\\P
+ython314\\site-packages\\PyInstaller\\hooks'
+40925 INFO: Processing standard module hook 'hook-PySide6.QtWidgets.py' from 'C:\\Users\\82389\\AppData\\Roaming\\Pytho
+n\\Python314\\site-packages\\PyInstaller\\hooks'
+44354 INFO: Processing standard module hook 'hook-PIL.py' from 'C:\\Users\\82389\\AppData\\Roaming\\Python\\Python314\\
+site-packages\\PyInstaller\\hooks'
+44492 INFO: Processing standard module hook 'hook-PIL.Image.py' from 'C:\\Users\\82389\\AppData\\Roaming\\Python\\Pytho
+n314\\site-packages\\PyInstaller\\hooks'
+44878 INFO: Processing standard module hook 'hook-numpy.py' from 'C:\\Users\\82389\\AppData\\Roaming\\Python\\Python314
+\\site-packages\\PyInstaller\\hooks'
+45225 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 'C:\\Users\\82389\\AppData\\Roaming
+\\Python\\Python314\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+45229 INFO: SetuptoolsInfo: initializing cached setuptools info...
+46249 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'C:\\Users\\82389\\AppData\\Roaming\\Py
+thon\\Python314\\site-packages\\PyInstaller\\hooks'
+46413 INFO: Processing standard module hook 'hook-xml.py' from 'C:\\Users\\82389\\AppData\\Roaming\\Python\\Python314\\
+site-packages\\PyInstaller\\hooks'
+46832 INFO: Processing standard module hook 'hook-sysconfig.py' from 'C:\\Users\\82389\\AppData\\Roaming\\Python\\Pytho
+n314\\site-packages\\PyInstaller\\hooks'
+46847 INFO: Processing standard module hook 'hook-_ctypes.py' from 'C:\\Users\\82389\\AppData\\Roaming\\Python\\Python3
+14\\site-packages\\PyInstaller\\hooks'
+47936 INFO: Processing standard module hook 'hook-platform.py' from 'C:\\Users\\82389\\AppData\\Roaming\\Python\\Python
+314\\site-packages\\PyInstaller\\hooks'
+48256 INFO: Processing standard module hook 'hook-webbrowser.py' from 'C:\\Users\\82389\\AppData\\Roaming\\Python\\Pyth
+on314\\site-packages\\PyInstaller\\hooks'
+50292 INFO: Processing standard module hook 'hook-psutil.py' from 'C:\\Users\\82389\\AppData\\Roaming\\Python\\Python31
+4\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+50808 INFO: Processing standard module hook 'hook-charset_normalizer.py' from 'C:\\Users\\82389\\AppData\\Roaming\\Pyth
+on\\Python314\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+51383 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from 'C:\\Users\\82389\\AppData\\Roaming\\
+Python\\Python314\\site-packages\\PyInstaller\\hooks'
+51512 INFO: Processing standard module hook 'hook-xml.dom.domreg.py' from 'C:\\Users\\82389\\AppData\\Roaming\\Python\\
+Python314\\site-packages\\PyInstaller\\hooks'
+52098 INFO: Processing standard module hook 'hook-PIL.ImageFilter.py' from 'C:\\Users\\82389\\AppData\\Roaming\\Python\
+\Python314\\site-packages\\PyInstaller\\hooks'
+53177 INFO: Processing standard module hook 'hook-PySide6.QtPrintSupport.py' from 'C:\\Users\\82389\\AppData\\Roaming\\
+Python\\Python314\\site-packages\\PyInstaller\\hooks'
+54616 INFO: Analyzing hidden import 'PIL._webp'
+54618 INFO: Analyzing hidden import 'PIL._avif'
+54619 INFO: Processing module hooks (post-graph stage)...
+55202 INFO: Processing standard module hook 'hook-PIL.SpiderImagePlugin.py' from 'C:\\Users\\82389\\AppData\\Roaming\\P
+ython\\Python314\\site-packages\\PyInstaller\\hooks'
+55394 INFO: Performing binary vs. data reclassification (139 entries)
+55934 INFO: Looking for ctypes DLLs
+56018 INFO: Analyzing run-time hooks ...
+56020 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'C:\\Users\\82389\\AppData\\Roaming\\Python\\Python314\\s
+ite-packages\\PyInstaller\\hooks\\rthooks'
+56030 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'C:\\Users\\82389\\AppData\\Roaming\\Python\\Python314\\s
+ite-packages\\PyInstaller\\hooks\\rthooks'
+56040 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'C:\\Users\\82389\\AppData\\Roaming\\Python\\Pyth
+on314\\site-packages\\PyInstaller\\hooks\\rthooks'
+56052 INFO: Including run-time hook 'pyi_rth_pyside6.py' from 'C:\\Users\\82389\\AppData\\Roaming\\Python\\Python314\\s
+ite-packages\\PyInstaller\\hooks\\rthooks'
+56060 INFO: Processing pre-find-module-path hook 'hook-_pyi_rth_utils.py' from 'C:\\Users\\82389\\AppData\\Roaming\\Pyt
+hon\\Python314\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+56071 INFO: Processing standard module hook 'hook-_pyi_rth_utils.py' from 'C:\\Users\\82389\\AppData\\Roaming\\Python\\
+Python314\\site-packages\\PyInstaller\\hooks'
+56097 INFO: Creating base_library.zip...
+56111 INFO: Looking for dynamic libraries
+56916 INFO: Extra DLL search directories (AddDllDirectory): ['C:\\Users\\82389\\AppData\\Roaming\\Python\\Python314\\si
+te-packages\\shiboken6', 'C:\\Users\\82389\\AppData\\Roaming\\Python\\Python314\\site-packages\\numpy.libs']
+56916 INFO: Extra DLL search directories (PATH): ['C:\\Users\\82389\\AppData\\Roaming\\Python\\Python314\\site-packages
+\\PySide6']
+58228 INFO: Warnings written to C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\build_w124\image
+_tool\warn-image_tool.txt
+58261 INFO: Graph cross-reference written to C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\bui
+ld_w124\image_tool\xref-image_tool.html
+58316 INFO: checking PYZ
+58316 INFO: Building PYZ because PYZ-00.toc is non existent
+58316 INFO: Building PYZ (ZlibArchive) C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\build_w12
+4\image_tool\PYZ-00.pyz
+58620 INFO: Building PYZ (ZlibArchive) C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\build_w12
+4\image_tool\PYZ-00.pyz completed successfully.
+58632 INFO: checking PKG
+58632 INFO: Building PKG because PKG-00.toc is non existent
+58632 INFO: Building PKG (CArchive) NkartImageEditor.pkg
+58763 INFO: Building PKG (CArchive) NkartImageEditor.pkg completed successfully.
+58764 INFO: Bootloader C:\Users\82389\AppData\Roaming\Python\Python314\site-packages\PyInstaller\bootloader\Windows-64b
+it-intel\runw.exe
+58764 INFO: checking EXE
+58764 INFO: Building EXE because EXE-00.toc is non existent
+58764 INFO: Building EXE from EXE-00.toc
+58764 INFO: Copying bootloader EXE to C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\build_w124
+\image_tool\NkartImageEditor.exe
+58864 INFO: Copying icon to EXE
+58927 INFO: Copying 0 resources to EXE
+58927 INFO: Embedding manifest in EXE
+58973 INFO: Appending PKG archive to EXE
+59042 INFO: Fixing EXE headers
+59302 INFO: Building EXE from EXE-00.toc completed successfully.
+59305 INFO: checking COLLECT
+59305 INFO: Building COLLECT because COLLECT-00.toc is non existent
+59305 INFO: Removing dir C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_w124\NkartImageEdi
+tor
+59371 INFO: Building COLLECT COLLECT-00.toc
+60062 INFO: Building COLLECT COLLECT-00.toc completed successfully.
+60068 INFO: Build complete! The results are available in: C:\Users\82389\Documents\deepseek-harness\default-workspace\i
+mage-tool\dist_w124

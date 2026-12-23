@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh"><head><meta charset="utf-8">
+<title>设计分叉对比 · 分段选中态 & 卡片立体感</title>
+<style>
+:root{
+  /* 取自 design/tokens.py，真实值 */
+  --bg-base:#0e1016; --bg-card:#14171e; --bg-raise:#161a22; --bg-input:#1a1f28;
+  --bg-sel:#22375e; --line:#232936; --line-hi:#3a4658; --line-lo:#0a0c11;
+  --line-input:#5a6478; --fg:#dfe5ef; --fg-2:#aab3c5; --fg-muted:#8b93a7;
+  --brand:#2d6be0; --brand-soft:#6ea8ff; --ink:#ffffff; --r2:6px; --r4:10px;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg-base);color:var(--fg);
+  font-family:"Microsoft YaHei UI","Segoe UI",sans-serif;padding:28px;line-height:1.5}
+h1{font-size:18px;font-weight:700;margin:0 0 4px}
+.sub{color:var(--fg-muted);font-size:12px;margin-bottom:22px}
+.block{margin-bottom:30px}
+.block>h2{font-size:13px;font-weight:600;color:var(--fg-2);
+  letter-spacing:.4px;margin:0 0 12px}
+.row{display:flex;gap:20px;flex-wrap:wrap}
+.opt{flex:1;min-width:300px;background:var(--bg-card);border:1px solid var(--line);
+  border-radius:var(--r4);padding:16px}
+.tag{font-size:11px;font-weight:600;letter-spacing:.4px;color:var(--brand-soft);margin-bottom:2px}
+.tag.rec{color:#3fb950}
+.desc{font-size:11px;color:var(--fg-muted);margin-top:12px}
+/* ---- 分段控件 ---- */
+.seg{display:inline-flex;background:var(--bg-input);border:1px solid var(--line-input);
+  border-radius:var(--r2);padding:3px;gap:3px;margin:6px 0}
+.seg b{font-size:12px;font-weight:500;padding:5px 12px;border-radius:4px;color:var(--fg-2);
+  cursor:default;user-select:none}
+.seg.solid .on{background:var(--brand);color:var(--ink)}
+.seg.flat .on{background:var(--bg-raise);color:var(--brand-soft);border:1px solid var(--line-input)}
+/* ---- 卡片立体感 ---- */
+.demo{display:flex;gap:16px;margin-top:6px}
+.c{flex:1;border-radius:var(--r4);padding:14px;font-size:12px;color:var(--fg-2)}
+.c .n{font-size:15px;font-weight:700;color:var(--fg)}
+.c.bevel{border-top:1px solid var(--line-hi);border-bottom:1px solid var(--line-lo);
+  border-left:1px solid var(--line);border-right:1px solid var(--line);
+  background:linear-gradient(180deg,#1e2531,#14171e)}
+.c.mid{border-top:1px solid var(--line);border-bottom:1px solid var(--line-lo);
+  border-left:1px solid var(--line);border-right:1px solid var(--line);
+  background:linear-gradient(180deg,#1e2531,#14171e)}
+.c.flat{border:1px solid var(--line);background:var(--bg-card)}
+.cta{display:inline-block;margin-top:10px;background:var(--brand);color:var(--ink);
+  font-size:13px;font-weight:600;padding:8px 16px;border-radius:var(--r2)}
+</style></head>
+<body>
+<h1>设计分叉对比 · 需你拍板</h1>
+<div class="sub">数值全部来自 design/tokens.py 真实令牌。左边现状，右边标杆建议。绿色=我推荐的。</div>
+
+<div class="block">
+  <h2>决策一 · 分段控件「选中态」要不要实心蓝</h2>
+  <div class="desc" style="margin:0 0 10px">场景：比例 <b style="color:var(--fg)">1:1</b> / 4:3 / 16:9、旋转 0°/90°/180°/270°、单位 KB/MB 这类切换</div>
+  <div class="row">
+    <div class="opt">
+      <div class="tag">现状 · 选中铺实心蓝</div>
+      <div class="seg solid"><b class="on">1:1</b><b>4:3</b><b>16:9</b></div>
+      <div class="desc">选中项 = @brand 实心。醒目，但和右侧「开始处理」大蓝按钮抢焦点——和我们自己「一屏只一个实心蓝 CTA」的铁律打架。</div>
+    </div>
+    <div class="opt">
+      <div class="tag rec">方案① · Linear 式：抬升底 + 主色文字</div>
+      <div class="seg flat"><b class="on">1:1</b><b>4:3</b><b>16:9</b></div>
+      <div class="desc">选中项 = @bg-raise 抬升 + @brand-soft 文字 + 细边。<b>主色只出现在文字</b>，实心蓝从此=真·主流程，CTA 焦点不再被稀释。<span style="color:var(--fg-muted)">风险：远程桌面下选中辨识度略降，可补 1px focus 边。</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="block">
+  <h2>决策二 · 卡片立体感：保留双向描边 还是 走 Linear 纯色阶</h2>
+  <div class="desc" style="margin:0 0 10px">场景：右侧「压缩目标 / 尺寸与输出」这些卡片，配底部主按钮</div>
+  <div class="row">
+    <div class="opt">
+      <div class="tag">现状 · 双向描边 bevel</div>
+      <div class="demo"><div class="c bevel"><div class="n">压缩目标</div>顶边受光 line-hi + 底边投影 line-lo</div></div>
+      <div class="desc">卡片上缘提亮、下缘压暗。立体感强、Windows 原生感，但顶光高光最像「旧立体控件」，离现代 SaaS 暗色远，有 AI-slop 风险（Impeccable 红线：硬边色晕=装饰）。</div>
+    </div>
+    <div class="opt">
+      <div class="tag rec">方案 · 折中（去顶光高光）</div>
+      <div class="demo"><div class="c mid"><div class="n">压缩目标</div>仅留底边投影，去掉顶光高光</div></div>
+      <div class="desc">保留 <b>底边一条硬阴影</b> 给浮起感，<b>去掉顶边 @line-hi 受光高光</b>——后者正是最像旧控件的部分。<b>我推荐这个</b>：不清空既有层次，又显著去 slop。</div>
+    </div>
+    <div class="opt">
+      <div class="tag">方案 · Linear 纯 flat</div>
+      <div class="demo"><div class="c flat"><div class="n">压缩目标</div>零阴影，只靠底色抬升 + hairline 描边</div></div>
+      <div class="desc">暗色完全不用阴影，层级只靠 bg 逐层抬亮 + 细边框（Linear/Vercel/Raycast 路线）。最干净高级，但失去卡片浮起观感。我们相邻层已 ≥4 灰阶，撑得住。</div>
+    </div>
+  </div>
+</div>
+
+<div class="block">
+  <div class="opt" style="flex-basis:100%">
+    <div class="tag rec">已落地（不需你定，仅告知）</div>
+    <div class="desc">① 灰阶冷调审计：实测每个灰都带冷蓝调（B−R +8～+31），Impeccable「禁纯灰」<b>本就达标，未改动</b>。② 新增 <b>eyebrow 分组小标题</b>规范（借 Linear 标签工艺：fs-11/600 + 正字距 105%），已写进 DESIGN.md §9.3，待 Coder 用 setLetterSpacing 接线。两处都跑过 test_tokens.py = PASS。</div>
+  </div>
+</div>
+<div class="cta">开始处理（真·唯一实心蓝主按钮）</div>
+</body></html>

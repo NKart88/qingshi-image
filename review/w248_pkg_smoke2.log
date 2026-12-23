@@ -1,0 +1,23 @@
+PKG_LOAD design.tokens            origin=PYZ:design.tokens code=design\tokens.py
+PKG_LOAD design.tokens_light      origin=PYZ:design.tokens_light code=design\tokens_light.py
+PKG_LOAD design.theme_manager     origin=PYZ:design.theme_manager code=design\theme_manager.py
+PKG_LOAD design.theme_switch      origin=PYZ:design.theme_switch code=design\theme_switch.py
+PKG_LOAD brand                    origin=PYZ:brand code=brand.py
+PKG_LOAD undo                     origin=PYZ:undo code=undo.py
+PKG_LOAD core                     origin=PYZ:core code=core.py
+PKG_LOAD fit                      origin=PYZ:fit code=fit.py
+PKG_LOAD presets                  origin=PYZ:presets code=presets.py
+PKG_LOAD batch_queue              origin=PYZ:batch_queue code=batch_queue.py
+PKG_LOAD checker                  origin=PYZ:checker code=checker.py
+PKG_LOAD editor                   origin=PYZ:editor code=editor.py
+PKG_LOAD title_frame              origin=PYZ:title_frame code=title_frame.py
+PKG_LOAD viewer                   origin=PYZ:viewer code=viewer.py
+PKG_LOAD editor_ui                origin=PYZ:editor_ui code=editor_ui.py
+Traceback (most recent call last):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w248_pkg_smoke.py", line 81, in <module>
+    load_module(name)
+    ~~~~~~~~~~~^^^^^^
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w248_pkg_smoke.py", line 62, in load_module
+    exec(code, mod.__dict__)
+    ~~~~^^^^^^^^^^^^^^^^^^^^
+SyntaxError: source code string cannot contain null bytes

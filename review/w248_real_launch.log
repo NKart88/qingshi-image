@@ -1,0 +1,8 @@
+A windows: [(6031046, '看图 / 编辑 - 轻识图片批量处理器')] in 9.4s
+A viewer=True no_main=True
+closing A -> closed
+B windows: [(11931738, '看图 / 编辑 - 轻识图片批量处理器')] in 9.2s
+B viewer=True no_main=True
+closing B -> closed
+REAL_SMOKE_FAILS=0 []
+W248_REAL_SMOKE PASS

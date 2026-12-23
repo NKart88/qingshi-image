@@ -1,0 +1,440 @@
+{
+  "a_text_layer": {
+    "原": {
+      "trailer": {
+        "ID": "<5952434A77462BC39AC3A8C39FC29CC2> <95A47CEEC11CD2876CA08845E2571F75>",
+        "Info": 39,
+        "Root": 1,
+        "Size": 40
+      },
+      "Info原始对象": "<< /Title <FEFF62A54EF753550020002F002053D17968FF086D4B8BD56837672C00200041FF09> /Author <FEFF793A4F8B79D1628067099650516C53F800208D2252A190E8> /Subject <FEFF005700310033003800205C0F6837> /Keywords <FEFF62A54EF75355002C53D17968002C6D4B8BD5> /Creator (W138 spike generator) /Producer (Sample Producer 1.0) /CreationDate (D:20260115093000+08'00') /ModDate (D:20260115101500+08'00') /Trapped null >>",
+      "指纹": {
+        "MuPDF": 2,
+        "PyMuPDF": 0,
+        "fitz": 0,
+        "Artifex": 0,
+        "pymupdf": 0,
+        "Python": 0
+      },
+      "XMP长度": 0,
+      "metadata": {
+        "format": "PDF 1.7",
+        "title": "报价单 / 发票（测试样本 A）",
+        "author": "示例科技有限公司 财务部",
+        "subject": "W138 小样",
+        "keywords": "报价单,发票,测试",
+        "creator": "W138 spike generator",
+        "producer": "Sample Producer 1.0",
+        "creationDate": "D:20260115093000+08'00'",
+        "modDate": "D:20260115101500+08'00'",
+        "trapped": "",
+        "encryption": null
+      }
+    },
+    "改后": {
+      "mode1_default": {
+        "trailer": {
+          "ID": "<5952434A77462BC39AC3A8C39FC29CC2> <EADAD401720983DEF5CE11CC3AA3C5F5>",
+          "Info": 11,
+          "Root": 1,
+          "Size": 24
+        },
+        "Info原始对象": "<< /Title <FEFF62A54EF753550020002F002053D17968FF086D4B8BD56837672C00200041FF09> /Author <FEFF793A4F8B79D1628067099650516C53F800208D2252A190E8> /Subject <FEFF005700310033003800205C0F6837> /Keywords <FEFF62A54EF75355002C53D17968002C6D4B8BD5> /Creator (W138 spike generator) /Producer (Sample Producer 1.0) /CreationDate (D:20260115093000+08'00') /ModDate (D:20260115101500+08'00') /Trapped null >>",
+        "指纹": {
+          "MuPDF": 2,
+          "PyMuPDF": 0,
+          "fitz": 0,
+          "Artifex": 0,
+          "pymupdf": 0,
+          "Python": 0
+        },
+        "新增指纹": {},
+        "XMP长度": 0,
+        "差异": [
+          "trailer /ID 不同"
+        ],
+        "bytes": 24796983
+      },
+      "mode2_setmeta": {
+        "trailer": {
+          "ID": "<5952434A77462BC39AC3A8C39FC29CC2> <9485D1F3E9789E11A64D0C466A923CA6>",
+          "Info": 11,
+          "Root": 1,
+          "Size": 24
+        },
+        "Info原始对象": "<< /Title <FEFF62A54EF753550020002F002053D17968FF086D4B8BD56837672C00200041FF09> /Author <FEFF793A4F8B79D1628067099650516C53F800208D2252A190E8> /Subject <FEFF005700310033003800205C0F6837> /Keywords <FEFF62A54EF75355002C53D17968002C6D4B8BD5> /Creator (W138 spike generator) /Producer (Sample Producer 1.0) /CreationDate (D:20260115093000+08'00') /ModDate (D:20260115101500+08'00') /Trapped null >>",
+        "指纹": {
+          "MuPDF": 2,
+          "PyMuPDF": 0,
+          "fitz": 0,
+          "Artifex": 0,
+          "pymupdf": 0,
+          "Python": 0
+        },
+        "新增指纹": {},
+        "XMP长度": 0,
+        "差异": [
+          "trailer /ID 不同"
+        ],
+        "bytes": 24796983
+      },
+      "mode3_incremental": {
+        "trailer": {
+          "ID": "<5952434A77462BC39AC3A8C39FC29CC2> <1C8E254F66613D0E94031DFB7991DC8C>",
+          "Info": 39,
+          "Root": 1,
+          "Size": 65
+        },
+        "Info原始对象": "<< /Title <FEFF62A54EF753550020002F002053D17968FF086D4B8BD56837672C00200041FF09> /Author <FEFF793A4F8B79D1628067099650516C53F800208D2252A190E8> /Subject <FEFF005700310033003800205C0F6837> /Keywords <FEFF62A54EF75355002C53D17968002C6D4B8BD5> /Creator (W138 spike generator) /Producer (Sample Producer 1.0) /CreationDate (D:20260115093000+08'00') /ModDate (D:20260115101500+08'00') /Trapped null >>",
+        "指纹": {
+          "MuPDF": 3,
+          "PyMuPDF": 0,
+          "fitz": 6,
+          "Artifex": 0,
+          "pymupdf": 0,
+          "Python": 0
+        },
+        "新增指纹": {
+          "MuPDF": 3,
+          "fitz": 6
+        },
+        "XMP长度": 0,
+        "差异": [
+          "trailer /ID 不同"
+        ],
+        "bytes": 32066430
+      }
+    }
+  },
+  "b_subset_design": {
+    "原": {
+      "trailer": {
+        "ID": "<1B0AC2BBC3BE55C393C395C3BF2CC283> <791C3D4579B154BC9C070E817F947215>",
+        "Info": 27,
+        "Root": 1,
+        "Size": 28
+      },
+      "Info原始对象": "<< /Title <FEFF003200300032003600205E745EA6670D52A165B96848> /Author <FEFF004E006B00610072007400208BBE8BA190E8> /Subject <FEFF005700310033003800205C0F683700200042> /Keywords <FEFF65B96848002C8BBE8BA1002C5B5096C65B574F53> /Creator (W138 spike generator) /Producer (Sample Producer 2.0) /CreationDate (D:20260116090000+08'00') /ModDate (D:20260116120000+08'00') /Trapped null >>",
+      "指纹": {
+        "MuPDF": 2,
+        "PyMuPDF": 0,
+        "fitz": 0,
+        "Artifex": 0,
+        "pymupdf": 0,
+        "Python": 0
+      },
+      "XMP长度": 0,
+      "metadata": {
+        "format": "PDF 1.7",
+        "title": "2026 年度服务方案",
+        "author": "Nkart 设计部",
+        "subject": "W138 小样 B",
+        "keywords": "方案,设计,子集字体",
+        "creator": "W138 spike generator",
+        "producer": "Sample Producer 2.0",
+        "creationDate": "D:20260116090000+08'00'",
+        "modDate": "D:20260116120000+08'00'",
+        "trapped": "",
+        "encryption": null
+      }
+    },
+    "改后": {
+      "mode1_default": {
+        "trailer": {
+          "ID": "<1B0AC2BBC3BE55C393C395C3BF2CC283> <6859B27F958EE654D22D2ABE32F83FB9>",
+          "Info": 10,
+          "Root": 1,
+          "Size": 22
+        },
+        "Info原始对象": "<< /Title <FEFF003200300032003600205E745EA6670D52A165B96848> /Author <FEFF004E006B00610072007400208BBE8BA190E8> /Subject <FEFF005700310033003800205C0F683700200042> /Keywords <FEFF65B96848002C8BBE8BA1002C5B5096C65B574F53> /Creator (W138 spike generator) /Producer (Sample Producer 2.0) /CreationDate (D:20260116090000+08'00') /ModDate (D:20260116120000+08'00') /Trapped null >>",
+        "指纹": {
+          "MuPDF": 2,
+          "PyMuPDF": 0,
+          "fitz": 0,
+          "Artifex": 0,
+          "pymupdf": 0,
+          "Python": 0
+        },
+        "新增指纹": {},
+        "XMP长度": 0,
+        "差异": [
+          "trailer /ID 不同"
+        ],
+        "bytes": 12461287
+      },
+      "mode2_setmeta": {
+        "trailer": {
+          "ID": "<1B0AC2BBC3BE55C393C395C3BF2CC283> <B62A5EE214E52B578110860CA36514DC>",
+          "Info": 10,
+          "Root": 1,
+          "Size": 22
+        },
+        "Info原始对象": "<< /Title <FEFF003200300032003600205E745EA6670D52A165B96848> /Author <FEFF004E006B00610072007400208BBE8BA190E8> /Subject <FEFF005700310033003800205C0F683700200042> /Keywords <FEFF65B96848002C8BBE8BA1002C5B5096C65B574F53> /Creator (W138 spike generator) /Producer (Sample Producer 2.0) /CreationDate (D:20260116090000+08'00') /ModDate (D:20260116120000+08'00') /Trapped null >>",
+        "指纹": {
+          "MuPDF": 2,
+          "PyMuPDF": 0,
+          "fitz": 0,
+          "Artifex": 0,
+          "pymupdf": 0,
+          "Python": 0
+        },
+        "新增指纹": {},
+        "XMP长度": 0,
+        "差异": [
+          "trailer /ID 不同"
+        ],
+        "bytes": 12461287
+      },
+      "mode3_incremental": {
+        "trailer": {
+          "ID": "<1B0AC2BBC3BE55C393C395C3BF2CC283> <F9B48ED39E6AB9DAF067C1C7F8388759>",
+          "Info": 27,
+          "Root": 1,
+          "Size": 56
+        },
+        "Info原始对象": "<< /Title <FEFF003200300032003600205E745EA6670D52A165B96848> /Author <FEFF004E006B00610072007400208BBE8BA190E8> /Subject <FEFF005700310033003800205C0F683700200042> /Keywords <FEFF65B96848002C8BBE8BA1002C5B5096C65B574F53> /Creator (W138 spike generator) /Producer (Sample Producer 2.0) /CreationDate (D:20260116090000+08'00') /ModDate (D:20260116120000+08'00') /Trapped null >>",
+        "指纹": {
+          "MuPDF": 3,
+          "PyMuPDF": 0,
+          "fitz": 5,
+          "Artifex": 0,
+          "pymupdf": 0,
+          "Python": 0
+        },
+        "新增指纹": {
+          "MuPDF": 3,
+          "fitz": 5
+        },
+        "XMP长度": 0,
+        "差异": [
+          "trailer /ID 不同"
+        ],
+        "bytes": 39384611
+      }
+    }
+  },
+  "d_real_w3c_dummy": {
+    "原": {
+      "trailer": {
+        "ID": "<F7D77B3D22B9F92829D49FF5D78B8F28> <F7D77B3D22B9F92829D49FF5D78B8F28>",
+        "Info": 15,
+        "Root": 14,
+        "Size": 16
+      },
+      "Info原始对象": "<< /Author <FEFF004500760061006E00670065006C006F007300200056006C006100630068006F006700690061006E006E00690073> /Creator <FEFF005700720069007400650072> /Producer <FEFF004F00700065006E004F00660066006900630065002E006F0072006700200032002E0031> /CreationDate (D:20070223175637+02'00') >>",
+      "指纹": {
+        "MuPDF": 0,
+        "PyMuPDF": 0,
+        "fitz": 0,
+        "Artifex": 0,
+        "pymupdf": 0,
+        "Python": 0
+      },
+      "XMP长度": 0,
+      "metadata": {
+        "format": "PDF 1.4",
+        "title": "",
+        "author": "Evangelos Vlachogiannis",
+        "subject": "",
+        "keywords": "",
+        "creator": "Writer",
+        "producer": "OpenOffice.org 2.1",
+        "creationDate": "D:20070223175637+02'00'",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      }
+    },
+    "改后": {
+      "mode1_default": {
+        "trailer": {
+          "ID": "<F7D77B3D22B9F92829D49FF5D78B8F28> <A17690AAC0F0B4E015A062BC1090EBE5>",
+          "Info": 12,
+          "Root": 11,
+          "Size": 21
+        },
+        "Info原始对象": "<< /Author <FEFF004500760061006E00670065006C006F007300200056006C006100630068006F006700690061006E006E00690073> /Creator <FEFF005700720069007400650072> /Producer <FEFF004F00700065006E004F00660066006900630065002E006F0072006700200032002E0031> /CreationDate (D:20070223175637+02'00') >>",
+        "指纹": {
+          "MuPDF": 1,
+          "PyMuPDF": 0,
+          "fitz": 0,
+          "Artifex": 0,
+          "pymupdf": 0,
+          "Python": 0
+        },
+        "新增指纹": {
+          "MuPDF": 1
+        },
+        "XMP长度": 0,
+        "差异": [
+          "trailer /ID 不同"
+        ],
+        "bytes": 12412217
+      },
+      "mode2_setmeta": {
+        "trailer": {
+          "ID": "<F7D77B3D22B9F92829D49FF5D78B8F28> <6B3DC9892B14E45F2F73D2F50BEC7647>",
+          "Info": 12,
+          "Root": 11,
+          "Size": 21
+        },
+        "Info原始对象": "<< /Author (Evangelos Vlachogiannis) /Creator (Writer) /Producer (OpenOffice.org 2.1) /CreationDate (D:20070223175637+02'00') /Title null /Subject null /Keywords null /ModDate null /Trapped null >>",
+        "指纹": {
+          "MuPDF": 1,
+          "PyMuPDF": 0,
+          "fitz": 0,
+          "Artifex": 0,
+          "pymupdf": 0,
+          "Python": 0
+        },
+        "新增指纹": {
+          "MuPDF": 1
+        },
+        "XMP长度": 0,
+        "差异": [
+          "Info原始对象不同",
+          "trailer /ID 不同"
+        ],
+        "bytes": 12412128
+      },
+      "mode3_incremental": {
+        "trailer": {
+          "ID": "<F7D77B3D22B9F92829D49FF5D78B8F28> <55E76E1BFE20FB7EB3152CD7DFF95A17>",
+          "Info": 15,
+          "Root": 14,
+          "Size": 26
+        },
+        "Info原始对象": "<< /Author <FEFF004500760061006E00670065006C006F007300200056006C006100630068006F006700690061006E006E00690073> /Creator <FEFF005700720069007400650072> /Producer <FEFF004F00700065006E004F00660066006900630065002E006F0072006700200032002E0031> /CreationDate (D:20070223175637+02'00') >>",
+        "指纹": {
+          "MuPDF": 1,
+          "PyMuPDF": 0,
+          "fitz": 1,
+          "Artifex": 0,
+          "pymupdf": 0,
+          "Python": 0
+        },
+        "新增指纹": {
+          "MuPDF": 1,
+          "fitz": 1
+        },
+        "XMP长度": 0,
+        "差异": [
+          "trailer /ID 不同"
+        ],
+        "bytes": 19670675
+      }
+    }
+  },
+  "d_real_arxiv_1706.03762": {
+    "原": {
+      "trailer": {
+        "ID": "<FF3E15DFC6C8C63548B1C64BC2982FDB> <DF4E004B950FDCE2316C92C337019BE1>",
+        "Info": 5954,
+        "Root": 5953,
+        "Size": 5958
+      },
+      "Info原始对象": "<< /Author () /CreationDate (D:20240410211143Z) /Creator (LaTeX with hyperref) /Keywords () /ModDate (D:20240410211143Z) /PTEX.Fullbanner (This is pdfTeX, Version 3.141592653-2.6-1.40.25 \\(TeX Live 2023\\) kpathsea version 6.3.5) /Producer (pdfTeX-1.40.25) /Subject () /Title () /Trapped /False >>",
+      "指纹": {
+        "MuPDF": 0,
+        "PyMuPDF": 0,
+        "fitz": 0,
+        "Artifex": 0,
+        "pymupdf": 0,
+        "Python": 0
+      },
+      "XMP长度": 0,
+      "metadata": {
+        "format": "PDF 1.5",
+        "title": "",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "LaTeX with hyperref",
+        "producer": "pdfTeX-1.40.25",
+        "creationDate": "D:20240410211143Z",
+        "modDate": "D:20240410211143Z",
+        "trapped": "",
+        "encryption": null
+      }
+    },
+    "改后": {
+      "mode1_default": {
+        "trailer": {
+          "ID": "<FF3E15DFC6C8C63548B1C64BC2982FDB> <75E15AC55CC40236A6D6B9CC46B014D3>",
+          "Info": 3211,
+          "Root": 3210,
+          "Size": 3233
+        },
+        "Info原始对象": "<< /Author () /CreationDate (D:20240410211143Z) /Creator (LaTeX with hyperref) /Keywords () /ModDate (D:20240410211143Z) /PTEX.Fullbanner (This is pdfTeX, Version 3.141592653-2.6-1.40.25 \\(TeX Live 2023\\) kpathsea version 6.3.5) /Producer (pdfTeX-1.40.25) /Subject () /Title () /Trapped /False >>",
+        "指纹": {
+          "MuPDF": 1,
+          "PyMuPDF": 0,
+          "fitz": 0,
+          "Artifex": 0,
+          "pymupdf": 0,
+          "Python": 0
+        },
+        "新增指纹": {
+          "MuPDF": 1
+        },
+        "XMP长度": 0,
+        "差异": [
+          "trailer /ID 不同"
+        ],
+        "bytes": 1910074
+      },
+      "mode2_setmeta": {
+        "trailer": {
+          "ID": "<FF3E15DFC6C8C63548B1C64BC2982FDB> <8F8F6C39FB54FD3A4CA6AE8902758457>",
+          "Info": 3211,
+          "Root": 3210,
+          "Size": 3233
+        },
+        "Info原始对象": "<< /Author null /CreationDate (D:20240410211143Z) /Creator (LaTeX with hyperref) /Keywords null /ModDate (D:20240410211143Z) /PTEX.Fullbanner (This is pdfTeX, Version 3.141592653-2.6-1.40.25 \\(TeX Live 2023\\) kpathsea version 6.3.5) /Producer (pdfTeX-1.40.25) /Subject null /Title null /Trapped null >>",
+        "指纹": {
+          "MuPDF": 1,
+          "PyMuPDF": 0,
+          "fitz": 0,
+          "Artifex": 0,
+          "pymupdf": 0,
+          "Python": 0
+        },
+        "新增指纹": {
+          "MuPDF": 1
+        },
+        "XMP长度": 0,
+        "差异": [
+          "Info原始对象不同",
+          "trailer /ID 不同"
+        ],
+        "bytes": 1910085
+      },
+      "mode3_incremental": {
+        "trailer": {
+          "ID": "<FF3E15DFC6C8C63548B1C64BC2982FDB> <C155B53210B6DF3272471507295ABCF2>",
+          "Info": 5954,
+          "Root": 5953,
+          "Size": 5992
+        },
+        "Info原始对象": "<< /Author () /CreationDate (D:20240410211143Z) /Creator (LaTeX with hyperref) /Keywords () /ModDate (D:20240410211143Z) /PTEX.Fullbanner (This is pdfTeX, Version 3.141592653-2.6-1.40.25 \\(TeX Live 2023\\) kpathsea version 6.3.5) /Producer (pdfTeX-1.40.25) /Subject () /Title () /Trapped /False >>",
+        "指纹": {
+          "MuPDF": 1,
+          "PyMuPDF": 0,
+          "fitz": 7,
+          "Artifex": 0,
+          "pymupdf": 0,
+          "Python": 0
+        },
+        "新增指纹": {
+          "MuPDF": 1,
+          "fitz": 7
+        },
+        "XMP长度": 0,
+        "差异": [
+          "trailer /ID 不同"
+        ],
+        "bytes": 2270362
+      }
+    }
+  }
+}

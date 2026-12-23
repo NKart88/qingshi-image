@@ -1,0 +1,137 @@
+W123-⑤ 尺寸维度阶梯二分 回归测试（旧实现判红 / 新实现绿）
+core(新)=C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\core.py
+core(旧)=C:\Users\82389\.dsh\bot\workspace\review\_w123_core_old.py  （git HEAD 1.3.2 实现）
+组合数=120  尺寸维度探测量预算=8
+
+【C1 硬指标】尺寸维度探测量 ≤ 8
+  新实现最大探测量 = 8  → 绿
+  旧实现最大探测量 = 19  → 红（旧实现 14/120 组超出预算 → 旧实现判红）
+【C2 不超标】新实现超标(>预算)组合数 = 30（b1 极端预算 + 最高画质锁 100 时格式下限装不下，R7 允许如实标超标；与旧实现同口径，未新增超标）
+【C3 不退化】像素容差 3%（短边口径）
+  新实现像素小于旧实现的组合数 = 18（最大缩水 2.14% @ noise_balanced_f0_mq0_b5000）
+  目标体积命中率偏差：新实现 中位 1.93% / 均值 4.86%｜旧实现 中位 3.22% / 均值 11.76%
+
+判定：PASS  失败项 0
+
+明细：
+组合                                                    新尺寸       新字节   新q   尺寸探   画质探 |        旧尺寸       旧字节   旧q   尺寸探
+noise_quality_f0_mq0_b209715                     1200x900    205664   22     1     7 |   1200x900    205664   22     0
+noise_quality_f0_mq0_b104857                     1200x900    104410   11     1     7 |   1200x900    104410   11     0
+noise_quality_f0_mq0_b5000                        917x687      4742    2     8     6 |    572x429      4151    7     2
+noise_quality_f0_mq0_b1024                        313x235      1009    6     8     6 |    259x194      1013   11     2
+noise_quality_f0_mq0_b1                             21x16       519    1     7     0 |      21x16       519    1     3
+noise_quality_f0_mq1_b209715                      349x262    206745  100     8     0 |    308x231    156722  100     2
+noise_quality_f0_mq1_b104857                      254x191    101795  100     8     0 |    218x163     74383  100     2
+noise_quality_f0_mq1_b5000                          64x48      4721  100     8     0 |      48x36      2863  100     2
+noise_quality_f0_mq1_b1024                          23x17       975  100     7     0 |      23x17       975  100     4
+noise_quality_f0_mq1_b1                             21x16       882  100     7     0 |      21x16       882  100     3
+noise_quality_f75_mq0_b209715                     811x608    208069   75     8     4 |    713x534    209613   86     2
+noise_quality_f75_mq0_b104857                     624x468    103863   75     8     4 |    504x378     99786   89     2
+noise_quality_f75_mq0_b5000                       200x150      4810   76     8     4 |     110x83      3480   94     2
+noise_quality_f75_mq0_b1024                         96x72       992   76     8     4 |      50x37       923   94     2
+noise_quality_f75_mq0_b1                            21x16       524   75     7     0 |      21x16       524   75     3
+noise_quality_f75_mq1_b209715                     349x262    206745  100     8     0 |    308x231    156722  100     2
+noise_quality_f75_mq1_b104857                     254x191    101795  100     8     0 |    218x163     74383  100     2
+noise_quality_f75_mq1_b5000                         64x48      4721  100     8     0 |      48x36      2863  100     2
+noise_quality_f75_mq1_b1024                         23x17       975  100     7     0 |      23x17       975  100     4
+noise_quality_f75_mq1_b1                            21x16       882  100     7     0 |      21x16       882  100     3
+noise_balanced_f0_mq0_b209715                    1200x900    205664   22     1     7 |   1200x900    205664   22     0
+noise_balanced_f0_mq0_b104857                    1200x900    104410   11     1     7 |   1200x900    104410   11     0
+noise_balanced_f0_mq0_b5000                       917x687      4742    2     8     6 |    935x702      4855    2    13
+noise_balanced_f0_mq0_b1024                       313x235      1009    6     8     6 |    321x240      1021    5    10
+noise_balanced_f0_mq0_b1                            21x16       519    1     7     0 |      21x16       519    1     3
+noise_balanced_f0_mq1_b209715                     349x262    206745  100     8     0 |    308x231    156722  100     2
+noise_balanced_f0_mq1_b104857                     254x191    101795  100     8     0 |    218x163     74383  100     2
+noise_balanced_f0_mq1_b5000                         64x48      4721  100     8     0 |      48x36      2863  100     2
+noise_balanced_f0_mq1_b1024                         23x17       975  100     7     0 |      23x17       975  100     4
+noise_balanced_f0_mq1_b1                            21x16       882  100     7     0 |      21x16       882  100     3
+noise_balanced_f75_mq0_b209715                    811x608    208069   75     8     4 |    812x608    208316   75    10
+noise_balanced_f75_mq0_b104857                    624x468    103863   75     8     4 |    624x468    103863   75    10
+noise_balanced_f75_mq0_b5000                      200x150      4810   76     8     4 |    203x153      4999   75    12
+noise_balanced_f75_mq0_b1024                        96x72       992   76     8     4 |      96x71       991   76    12
+noise_balanced_f75_mq0_b1                           21x16       524   75     7     0 |      21x16       524   75     3
+noise_balanced_f75_mq1_b209715                    349x262    206745  100     8     0 |    308x231    156722  100     2
+noise_balanced_f75_mq1_b104857                    254x191    101795  100     8     0 |    218x163     74383  100     2
+noise_balanced_f75_mq1_b5000                        64x48      4721  100     8     0 |      48x36      2863  100     2
+noise_balanced_f75_mq1_b1024                        23x17       975  100     7     0 |      23x17       975  100     4
+noise_balanced_f75_mq1_b1                           21x16       882  100     7     0 |      21x16       882  100     3
+noise_size_f0_mq0_b209715                        1200x900    205664   22     1     7 |   1200x900    205664   22     1
+noise_size_f0_mq0_b104857                        1200x900    104410   11     1     7 |   1200x900    104410   11     1
+noise_size_f0_mq0_b5000                           917x687      4742    2     8     6 |    572x429      4151    7     2
+noise_size_f0_mq0_b1024                           313x235      1009    6     8     6 |    259x194      1013   11     2
+noise_size_f0_mq0_b1                                21x16       519    1     7     0 |      21x16       519    1     3
+noise_size_f0_mq1_b209715                         349x262    206745  100     8     0 |    308x231    156722  100     2
+noise_size_f0_mq1_b104857                         254x191    101795  100     8     0 |    218x163     74383  100     2
+noise_size_f0_mq1_b5000                             64x48      4721  100     8     0 |      48x36      2863  100     2
+noise_size_f0_mq1_b1024                             23x17       975  100     7     0 |      23x17       975  100     4
+noise_size_f0_mq1_b1                                21x16       882  100     7     0 |      21x16       882  100     3
+noise_size_f75_mq0_b209715                        811x608    208069   75     8     4 |    713x534    209613   86     2
+noise_size_f75_mq0_b104857                        624x468    103863   75     8     4 |    504x378     99786   89     2
+noise_size_f75_mq0_b5000                          200x150      4810   76     8     4 |     110x83      3480   94     2
+noise_size_f75_mq0_b1024                            96x72       992   76     8     4 |      50x37       923   94     2
+noise_size_f75_mq0_b1                               21x16       524   75     7     0 |      21x16       524   75     3
+noise_size_f75_mq1_b209715                        349x262    206745  100     8     0 |    308x231    156722  100     2
+noise_size_f75_mq1_b104857                        254x191    101795  100     8     0 |    218x163     74383  100     2
+noise_size_f75_mq1_b5000                            64x48      4721  100     8     0 |      48x36      2863  100     2
+noise_size_f75_mq1_b1024                            23x17       975  100     7     0 |      23x17       975  100     4
+noise_size_f75_mq1_b1                               21x16       882  100     7     0 |      21x16       882  100     3
+smooth_quality_f0_mq0_b209715                    1200x900    184377   98     1     7 |   1200x900    184377   98     0
+smooth_quality_f0_mq0_b104857                    1200x900     68820   94     1     6 |   1200x900     68820   94     0
+smooth_quality_f0_mq0_b5000                       937x703      4996    3     8     6 |    938x704      4935    2     5
+smooth_quality_f0_mq0_b1024                       276x207      1022    3     8     6 |    277x208      1003    2    14
+smooth_quality_f0_mq0_b1                            21x16       535    1     7     0 |      21x16       535    1     3
+smooth_quality_f0_mq1_b209715                     954x716    209497  100     8     0 |    957x718    208929  100     5
+smooth_quality_f0_mq1_b104857                     607x455    103741  100     8     0 |    605x454    103660  100     6
+smooth_quality_f0_mq1_b5000                         93x70      4986  100     7     0 |      93x70      4986  100     5
+smooth_quality_f0_mq1_b1024                         21x16      1127  100     7     0 |      21x16      1127  100     7
+smooth_quality_f0_mq1_b1                            21x16      1127  100     7     0 |      21x16      1127  100     3
+smooth_quality_f75_mq0_b209715                   1200x900    184377   98     1     5 |   1200x900    184377   98     1
+smooth_quality_f75_mq0_b104857                   1200x900     68820   94     1     4 |   1200x900     68820   94     1
+smooth_quality_f75_mq0_b5000                      356x267      4877   76     8     4 |    363x272      4874   76     7
+smooth_quality_f75_mq0_b1024                        72x54      1023   75     7     4 |      72x54      1023   75     9
+smooth_quality_f75_mq0_b1                           21x16       642   75     7     0 |      21x16       642   75     3
+smooth_quality_f75_mq1_b209715                    954x716    209497  100     8     0 |    957x718    208929  100     5
+smooth_quality_f75_mq1_b104857                    607x455    103741  100     8     0 |    605x454    103660  100     6
+smooth_quality_f75_mq1_b5000                        93x70      4986  100     7     0 |      93x70      4986  100     5
+smooth_quality_f75_mq1_b1024                        21x16      1127  100     7     0 |      21x16      1127  100     7
+smooth_quality_f75_mq1_b1                           21x16      1127  100     7     0 |      21x16      1127  100     3
+smooth_balanced_f0_mq0_b209715                   1200x900    184377   98     1     7 |   1200x900    184377   98     0
+smooth_balanced_f0_mq0_b104857                   1200x900     68820   94     1     6 |   1200x900     68820   94     0
+smooth_balanced_f0_mq0_b5000                      937x703      4996    3     8     6 |    938x704      4935    2    12
+smooth_balanced_f0_mq0_b1024                      276x207      1022    3     8     6 |    278x208      1022    3    19
+smooth_balanced_f0_mq0_b1                           21x16       535    1     7     0 |      21x16       535    1     3
+smooth_balanced_f0_mq1_b209715                    954x716    209497  100     8     0 |    957x718    208929  100     5
+smooth_balanced_f0_mq1_b104857                    607x455    103741  100     8     0 |    605x454    103660  100     6
+smooth_balanced_f0_mq1_b5000                        93x70      4986  100     7     0 |      93x70      4986  100     5
+smooth_balanced_f0_mq1_b1024                        21x16      1127  100     7     0 |      21x16      1127  100     7
+smooth_balanced_f0_mq1_b1                           21x16      1127  100     7     0 |      21x16      1127  100     3
+smooth_balanced_f75_mq0_b209715                  1200x900    184377   98     1     5 |   1200x900    184377   98     1
+smooth_balanced_f75_mq0_b104857                  1200x900     68820   94     1     4 |   1200x900     68820   94     1
+smooth_balanced_f75_mq0_b5000                     356x267      4877   76     8     4 |    363x272      4874   76    13
+smooth_balanced_f75_mq0_b1024                       72x54      1023   75     7     4 |      72x54      1023   75    13
+smooth_balanced_f75_mq0_b1                          21x16       642   75     7     0 |      21x16       642   75     3
+smooth_balanced_f75_mq1_b209715                   954x716    209497  100     8     0 |    957x718    208929  100     5
+smooth_balanced_f75_mq1_b104857                   607x455    103741  100     8     0 |    605x454    103660  100     6
+smooth_balanced_f75_mq1_b5000                       93x70      4986  100     7     0 |      93x70      4986  100     5
+smooth_balanced_f75_mq1_b1024                       21x16      1127  100     7     0 |      21x16      1127  100     7
+smooth_balanced_f75_mq1_b1                          21x16      1127  100     7     0 |      21x16      1127  100     3
+smooth_size_f0_mq0_b209715                       1200x900    184377   98     1     7 |   1200x900    184377   98     1
+smooth_size_f0_mq0_b104857                       1200x900     68820   94     1     6 |   1200x900     68820   94     1
+smooth_size_f0_mq0_b5000                          937x703      4996    3     8     6 |    938x704      4935    2     5
+smooth_size_f0_mq0_b1024                          276x207      1022    3     8     6 |    277x208      1003    2    14
+smooth_size_f0_mq0_b1                               21x16       535    1     7     0 |      21x16       535    1     3
+smooth_size_f0_mq1_b209715                        954x716    209497  100     8     0 |    957x718    208929  100     5
+smooth_size_f0_mq1_b104857                        607x455    103741  100     8     0 |    605x454    103660  100     6
+smooth_size_f0_mq1_b5000                            93x70      4986  100     7     0 |      93x70      4986  100     5
+smooth_size_f0_mq1_b1024                            21x16      1127  100     7     0 |      21x16      1127  100     7
+smooth_size_f0_mq1_b1                               21x16      1127  100     7     0 |      21x16      1127  100     3
+smooth_size_f75_mq0_b209715                      1200x900    184377   98     1     5 |   1200x900    184377   98     1
+smooth_size_f75_mq0_b104857                      1200x900     68820   94     1     4 |   1200x900     68820   94     1
+smooth_size_f75_mq0_b5000                         356x267      4877   76     8     4 |    363x272      4874   76     7
+smooth_size_f75_mq0_b1024                           72x54      1023   75     7     4 |      72x54      1023   75     9
+smooth_size_f75_mq0_b1                              21x16       642   75     7     0 |      21x16       642   75     3
+smooth_size_f75_mq1_b209715                       954x716    209497  100     8     0 |    957x718    208929  100     5
+smooth_size_f75_mq1_b104857                       607x455    103741  100     8     0 |    605x454    103660  100     6
+smooth_size_f75_mq1_b5000                           93x70      4986  100     7     0 |      93x70      4986  100     5
+smooth_size_f75_mq1_b1024                           21x16      1127  100     7     0 |      21x16      1127  100     7
+smooth_size_f75_mq1_b1                              21x16      1127  100     7     0 |      21x16      1127  100     3

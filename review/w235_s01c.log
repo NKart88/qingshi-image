@@ -1,0 +1,9 @@
+==================== 01c stage01c ====================
+[01c] queue=12 page=1 target_on=True target=1.0 fmt=png
+[01c] right after start: {'处理中': 12} bar=0
+[01c] grabbed: done=0 running=12 wait=0 bar=1 stage=10-海报-10.jpg：测算最佳画质（1/12） set=['测算最佳画质']
+[01c] final: {'完成': 12}
+[01c-批量-处理中-进度条-深色.png] 3640x2048 220392 bytes OK
+[01c] DONE 36.1s
+
+W235 SHOTS PASS (1/1)

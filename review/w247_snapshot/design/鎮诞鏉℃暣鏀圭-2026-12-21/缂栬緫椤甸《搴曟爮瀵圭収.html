@@ -1,0 +1,90 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><style>
+:root{
+ --canvas:#f4f5f8;--bg-card:#fff;--bg-raise:#f4f6f9;--bg-sel:#e7ecfd;--brand:#4553d6;--brand-ink:#3a48c2;--brand-soft:#eef0fd;
+ --fg:#242a35;--fg-strong:#14161c;--fg-muted:#6b7488;--fg-disabled:#aab1be;--line:#e3e6ec;--line-input:#c9cfd9;
+}
+*{box-sizing:border-box}body{margin:0;padding:22px;background:#1b1f27;font-family:"Microsoft YaHei UI","Segoe UI",sans-serif;color:#e8ecf3}
+h1{font-size:18px;margin:0 0 2px}.sub{font-size:12px;color:#9aa6c0;margin-bottom:16px;max-width:1080px;line-height:1.55}
+.blk{margin-bottom:15px}.cap-lbl{font-size:12px;margin:0 0 6px;color:#c9d2e6;font-weight:600}
+.cap-lbl .b{color:#ff9a94}.cap-lbl .a{color:#7ee89a}
+.win{background:var(--canvas);border-radius:10px;overflow:hidden;border:1px solid #2c3340}
+/* 顶栏 */
+.topbar{display:flex;align-items:center;height:42px;padding:0 12px;background:var(--bg-card);border-bottom:1px solid var(--line)}
+.topbar .title{font-size:13px;color:var(--fg-muted)}
+.topbar .spacer{flex:1}
+.topbar .grp{display:flex;align-items:center}
+.seg{display:inline-flex;background:var(--bg-raise);border-radius:8px;padding:3px}
+.seg .tab{height:26px;padding:0 12px;border-radius:6px;font-size:13px;display:inline-flex;align-items:center;color:var(--fg-muted)}
+.seg .tab.on{background:var(--bg-card);color:var(--brand);font-weight:600;box-shadow:0 1px 2px #1a224622}
+.wctl{display:inline-flex;align-items:center;gap:2px}
+.wctl .w{width:30px;height:26px;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;color:var(--fg-muted);font-size:14px}
+/* 底栏 */
+.botbar{display:flex;align-items:center;height:52px;padding:0 14px;background:var(--bg-card);border-top:1px solid var(--line)}
+.botbar .spacer{flex:1}
+.btn{height:32px;border-radius:8px;padding:0 12px;font-size:13px;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;background:transparent;border:1px solid transparent;color:var(--fg)}
+.btn.icon{width:32px;padding:0;font-size:15px}
+.btn.dis{color:var(--fg-disabled)}
+.btn.outline{border-color:var(--line-input);background:var(--bg-card);color:var(--fg)}
+.btn.primary{background:var(--brand);color:#fff;font-weight:600}
+.vdiv{width:1px;height:20px;background:var(--line);margin:0 4px}
+.stat{font-size:12px;color:var(--fg-muted);line-height:1.3}
+.stat b{color:var(--fg);font-weight:600}
+.chk{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--fg)}
+.chk .box{width:15px;height:15px;border-radius:4px;border:1px solid var(--line-input);background:var(--bg-card)}
+/* 改前复刻：贴连 */
+.before .grp,.before .botbar{gap:0}
+.before .btn{border-radius:8px}
+.before .seg{background:transparent;padding:0}
+.before .seg .tab{border-radius:8px}
+.before .seg .tab.on{background:var(--brand);color:#fff;box-shadow:none}
+.before .wctl{margin-left:2px}
+.before .chippair{display:inline-flex}
+.before .chippair .btn{border-radius:0;border:1px solid var(--line-input);margin-left:-1px}
+.before .chippair .btn:first-child{border-radius:8px 0 0 8px}
+.before .chippair .btn:last-child{border-radius:0 8px 8px 0}
+.after .grp{gap:8px}
+.after .botbar .g1{display:inline-flex;align-items:center;gap:4px}
+.after .botbar .g2{display:inline-flex;align-items:center;gap:8px}
+.note{font-size:12px;color:#cdd6ea;margin:2px 0 0;padding:8px 10px;background:#232a36;border-radius:8px;max-width:1080px;line-height:1.5}
+.note b{color:#fff}.note .k{color:#7ee89a}.note .x{color:#ff9a94}
+</style></head><body>
+<h1>编辑页 顶栏 + 底栏 整改 · 改前 / 改后（浅色）</h1>
+<div class="sub">用户两次点名"按钮粘在一起"。根因＝按钮连续 addWidget、容器无 setSpacing、无分组无分隔（#W145）。改后按 #W145：组内 @sp-4(8)、组间 @sp-8(16) + 1px 发丝竖线；所有钮等高 32px；主按钮层级＝保存实心 brand、另存为次级描边。</div>
+
+<div class="blk"><div class="cap-lbl"><span class="b">改前 · 顶栏</span>（看图/编辑 与窗口钮贴连，无组间距）</div>
+<div class="win"><div class="topbar before"><span class="title">会安芽庄13.jpg</span><span class="spacer"></span><span class="seg"><span class="tab">看图</span><span class="tab on">编辑</span></span><span class="wctl"><span class="w">—</span><span class="w">▢</span><span class="w">✕</span></span></div></div></div>
+
+<div class="blk"><div class="cap-lbl"><span class="a">改后 · 顶栏</span>（模式切换成组、与窗口钮拉开 @sp-8 + 发丝竖线）</div>
+<div class="win"><div class="topbar after"><span class="title">会安芽庄13.jpg</span><span class="spacer"></span><span class="grp"><span class="seg"><span class="tab">看图</span><span class="tab on">编辑</span></span></span><span class="vdiv"></span><span class="grp"><span class="wctl"><span class="w">—</span><span class="w">▢</span><span class="w">✕</span></span></span></div></div></div>
+
+<div class="blk"><div class="cap-lbl"><span class="b">改前 · 底栏</span>（撤销/重做 粘连、保存/另存为 粘连、无主次）</div>
+<div class="win"><div class="botbar before">
+<span class="chippair"><span class="btn dis">撤销</span><span class="btn dis">重做</span></span>
+<span class="stat" style="margin-left:2px"><b>已做 0 步</b>：无<br>当前工具：裁剪</span>
+<span class="spacer"></span>
+<span class="chk"><span class="box"></span>对比原图</span>
+<span class="chippair" style="margin-left:2px"><span class="btn outline">保存</span><span class="btn outline">另存为…</span></span>
+</div></div></div>
+
+<div class="blk"><div class="cap-lbl"><span class="a">改后 · 底栏</span>（撤销/重做成组 @sp-4、与状态区分隔；右侧 对比原图 / 保存(实心主) / 另存为(次级) 各自 @sp-8）</div>
+<div class="win"><div class="botbar after">
+<span class="g1"><span class="btn dis">撤销</span><span class="btn dis">重做</span></span>
+<span class="vdiv"></span>
+<span class="stat"><b>已做 0 步</b>：无 · 当前工具：裁剪</span>
+<span class="spacer"></span>
+<span class="g2">
+<span class="chk"><span class="box"></span>对比原图</span>
+<span class="vdiv"></span>
+<span class="btn outline">另存为…</span>
+<span class="btn primary">保存</span>
+</span>
+</div></div></div>
+
+<div class="note">
+<b>给 Coder 的数值（浅色；深色用对应 @令牌，见全览稿）：</b><br>
+· 底栏/顶栏容器：撤销/重做 <span class="k">setSpacing(@sp-4=8)</span>；与状态区、与右侧动作组之间 <span class="k">组间 @sp-8=16</span> 并插 1px <span class="k">@line</span> 发丝竖线（高 20px）。<br>
+· 所有钮等高 <span class="k">32px</span>、radius 8、padding 0 12；禁用态 <span class="k">@fg-disabled #aab1be</span>（撤销/重做 0 步时置灰，别用纯白底方块）。<br>
+· 主按钮层级：<span class="k">保存 = 实心 @brand 白字</span>（唯一主操作）；<span class="k">另存为… = 描边次级 @line-input + @fg</span>；对比原图 = 复选框非按钮。<br>
+· <span class="x">改前问题</span>：chip 用 margin-left:-1px 拼接、无 setSpacing → 视觉粘连；保存/另存为同色同权无主次。
+</div>
+</body></html>

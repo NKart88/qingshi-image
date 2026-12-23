@@ -1,0 +1,184 @@
+EXE : C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_143\QingshiImage\QingshiImage.exe
+SIZE  : 6798153
+MTIME : 1798002423.2623081
+SHA256: 1c1958e72489a8a40e889e80366ff0ae660666bd95c5b45d66690e73eb10de38
+SETUP : C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_143\QingshiSetup-1.4.3.exe
+SIZE  : 102588406
+MTIME : 1798002535.8836975
+SHA256: d8bc4bf512c67caf90b8f72fd8dd737f340a88ccf617fb3249ac0a5aad8e065e
+exe FileVersion == 1.4.3.0                     OK   (1, 4, 3, 0)
+exe ProductVersion == 1.4.3.0                  OK   (1, 4, 3, 0)
+安装器 ProductVersion == 1.4.3.0                  OK   (1, 4, 3, 0)
+_internal\logo.png 资源在包内                       OK   12213 bytes
+源 assets\brand/nkart-logo-512.png              OK   31f96f6b8ba4b1605cd20904f8f51cb74cb72c31a4a9b22c7f568974a6e4ef86
+包内 brand sha == 源: nkart-logo-512.png          OK   31f96f6b8ba4b1605cd20904f8f51cb74cb72c31a4a9b22c7f568974a6e4ef86
+源 assets\brand/nkart-logo-256.png              OK   613547ea322186835c59b4bf7ddedc535de17d93a37247e72b50048270a9bc29
+包内 brand sha == 源: nkart-logo-256.png          OK   613547ea322186835c59b4bf7ddedc535de17d93a37247e72b50048270a9bc29
+源 assets\brand/nkart-logo-128.png              OK   49d0879a68203c4111ccd5ca70652e3439fea5c7eda80ecc768098dae6f0fff3
+包内 brand sha == 源: nkart-logo-128.png          OK   49d0879a68203c4111ccd5ca70652e3439fea5c7eda80ecc768098dae6f0fff3
+源 assets\brand/nkart.ico                       OK   2b46b9b5dc16e02d4ebe8fe7a7b92bb76b8dfbc3b9153beef6e35c715eb1705a
+包内 brand sha == 源: nkart.ico                   OK   2b46b9b5dc16e02d4ebe8fe7a7b92bb76b8dfbc3b9153beef6e35c715eb1705a
+源 assets\brand/nkart-logo.svg                  OK   58033c11e5ec06f5e9ff68e53e76e6d01b0450b71630b1ce35f4d115ec897b9a
+包内 brand sha == 源: nkart-logo.svg              OK   58033c11e5ec06f5e9ff68e53e76e6d01b0450b71630b1ce35f4d115ec897b9a
+源 assets\brand/lockup-v-light.png              OK   24d2b912720b30a5ffc1530c6730b16c78267d7f3f5deaf171f6a9f3b54a62f7
+包内 brand sha == 源: lockup-v-light.png          OK   24d2b912720b30a5ffc1530c6730b16c78267d7f3f5deaf171f6a9f3b54a62f7
+源 assets\brand/lockup-v-dark.png               OK   12e9edd3d935bb77b6e920eee7c9c22f3783955518b89e79e6e4831c162195b4
+包内 brand sha == 源: lockup-v-dark.png           OK   12e9edd3d935bb77b6e920eee7c9c22f3783955518b89e79e6e4831c162195b4
+brand 目录无旧 icon.png（旧 mint N 不入库）              OK   
+icon.ico 官方同款(源根)                              OK   2b46b9b5dc16e02d4ebe8fe7a7b92bb76b8dfbc3b9153beef6e35c715eb1705a
+icon.ico 官方同款(包内)                              OK   2b46b9b5dc16e02d4ebe8fe7a7b92bb76b8dfbc3b9153beef6e35c715eb1705a
+qss QMenu::item:selected: theme.generated.qss  OK   
+qss QMenu::item:disabled: theme.generated.qss  OK   
+qss 无旧全局裸菜单缺规则注释                               OK   
+qss QWidget#mediaWindow 窗口底: theme.generated.qss OK   
+qss 滑杆手柄实心圆点(16px/r8/无白描边): theme.generated.qss OK   width: 16px; height: 16px; margin: -6px 0;     border-radius: 8px;     background: #4f5fd6; border: none;
+qss QMenu::item:selected: theme_light.generated.qss OK   
+qss QMenu::item:disabled: theme_light.generated.qss OK   
+qss 无旧全局裸菜单缺规则注释                               OK   
+qss QWidget#mediaWindow 窗口底: theme_light.generated.qss OK   
+qss 滑杆手柄实心圆点(16px/r8/无白描边): theme_light.generated.qss OK   width: 16px; height: 16px; margin: -6px 0;     border-radius: 8px;     background: #4553d6; border: none;
+README.txt 新名                                  OK   
+README.txt 无旧名                                 OK   
+PYZ entries: ['PYZ.pyz']
+module app                                     OK   MATCH(CArchive)
+module core                                    OK   MATCH
+module fit                                     OK   MATCH
+module presets                                 OK   MATCH
+module batch_queue                             OK   MATCH
+module editor                                  OK   MATCH
+module editor_ui                               OK   MATCH
+module undo                                    OK   MATCH
+module viewer                                  OK   MATCH
+module design.theme_manager                    OK   MATCH
+brand 符号含「1.4.3」                               OK   
+brand 符号不含「1.4.2」                              OK   
+brand 符号不含「1.3.4」                              OK   
+brand 符号不含「NKart Image」（W164 清零）               OK   
+brand 符号含「轻识图片批量处理器」                           OK   
+app 符号含「切换深色主题」                                OK   
+app 符号含「切换浅色主题」                                OK   
+app 符号含「_failure_detail」                       OK   
+app 符号含「_is_write_denied」                      OK   
+app 符号含「_denied_stage」                         OK   
+app 符号含「_write_denied_hint」                    OK   
+app 符号含「批量处理」                                  OK   
+app 符号含「打开输出目录」                                OK   
+app 符号含「锁定比例」                                  OK   
+app 符号含「brand-grad」                            OK   
+app 符号含「nkart-logo-512.png」                    OK   
+app 符号含「setFeature」                            OK   
+app 符号不含「Nkart 图像编辑器」                          OK   
+app 符号不含「点击切到 深色」                              OK   
+app 符号不含「点击切到 浅色」                              OK   
+app 符号不含「#4c8dff」                              OK   
+app 符号不含「#5f6a80」                              OK   
+app 符号不含「#f2994a」                              OK   
+app 符号不含「#f2c94c」                              OK   
+viewer 符号含「_CompressThread」                    OK   
+viewer 符号含「_run_async」                         OK   
+viewer 符号含「_LIVE_THREADS」                      OK   
+viewer 符号含「_shutdown_threads」                  OK   
+viewer 符号含「request_cancel」                     OK   
+viewer 符号含「_cancel_event」                      OK   
+viewer 符号含「_on_thread_finished」                OK   
+viewer 符号含「aboutToQuit」                        OK   
+core 符号含「_ProbeSession」                        OK   
+core 符号含「encode_size」                          OK   
+core 符号含「_remap_progress」                      OK   
+core 符号含「_buf_size」                            OK   
+app 1.3.3 符号含「remember_last」                   OK   
+app 1.3.3 符号含「my_presets」                      OK   
+app 1.3.3 符号含「保存当前为预设」                         OK   
+app 1.3.3 符号含「恢复默认设置」                          OK   
+app 1.3.3 符号含「记住上次设置」                          OK   
+app 1.3.3 符号含「PresetTile」                      OK   
+app 1.3.3 符号含「presetDropped」                   OK   
+app 1.3.3 符号含「presetClicked」                   OK   
+app 1.3.3 符号含「queueStack」                      OK   
+app 1.3.3 符号含「presetTiles」                     OK   
+app 1.3.3 符号含「_paste_from_clipboard」           OK   
+app 1.3.3 符号含「clipboard_」                      OK   
+app 1.3.3 符号含「_save_clipboard_image」           OK   
+app 1.3.3 符号含「summaryBar」                      OK   
+app 1.3.3 符号含「_stat_totals」                    OK   
+app 1.3.3 符号含「_update_summary_bar」             OK   
+app 1.3.3 符号含「_failure_reason_advice」          OK   
+app 1.3.3 符号含「_export_manifest」                OK   
+app 1.3.3 符号含「导出清单」                            OK   
+app 1.3.3 符号含「_retry_failed」                   OK   
+app 1.3.3 符号含「_failed_only」                    OK   
+viewer 1.3.3 符号含「_OpenThread」                  OK   
+viewer 1.3.3 符号含「wait_loaded」                  OK   
+viewer 1.3.3 符号含「_load_gen」                    OK   
+viewer 1.3.3 符号含「_on_open_loaded」              OK   
+viewer 1.3.3 符号含「_paint_cache」                 OK   
+viewer 1.3.3 符号含「_ensure_paint_cache」          OK   
+viewer 1.3.3 符号含「thumbProgress」                OK   
+viewer 1.3.3 符号含「_cache_put」                   OK   
+viewer 1.3.3 符号含「paste_image」                  OK   
+viewer 1.3.3 符号含「%Y%m%d_%H%M%S」                OK   
+core 1.3.3 符号含 size_ladder                     OK   
+app 1.3.3 符号含「_mem_available_bytes」            OK   
+app 1.3.3 符号含「_mem_task_estimate」              OK   
+app 1.3.3 符号含「_mem_need」                       OK   
+app 1.3.3 符号含「_mem_budget」                     OK   
+app 1.3.3 符号含「_mem_reserved」                   OK   
+app 1.3.3 符号含「_pump_queue」                     OK   
+viewer 1.3.4 符号含「_ViewerFloatDock」             OK   
+viewer 1.3.4 符号含「floatDock」                    OK   
+viewer 1.3.4 符号含「_NavButton」                   OK   
+viewer 1.3.4 符号含「_toggle_dock」                 OK   
+viewer 1.3.4 符号含「_dock_hide_ms」                OK   
+viewer 1.3.4 符号含「_pause_thumbs」                OK   
+viewer 1.3.4 符号含「_gen_box」                     OK   
+viewer 1.3.4 符号含「_visible_pending」             OK   
+viewer 1.3.4 符号含「_tick_shimmer」                OK   
+viewer 1.3.4 符号含「add_dock_widget」              OK   
+editor_ui 1.3.4 符号含「titleBar」                  OK   
+editor_ui 1.3.4 符号含「_TitleLabel」               OK   
+viewer 1.4.2 悬浮条符号含「floatBatch」                OK   
+viewer 1.4.2 悬浮条符号含「floatEdit」                 OK   
+viewer 1.4.2 悬浮条符号含「btn_float_batch」           OK   
+viewer 1.4.2 悬浮条符号含「btn_float_edit」            OK   
+editor_ui rev5 符号含 _fit_btn_text               OK   
+title_frame 模块在包内                              OK   14209 bytes
+editor_ui 符号含 mediaWindow                      OK   
+viewer 符号含 _on_theme_changed                   OK   
+viewer 符号含 _make_compress_tmp                  OK   
+editor_ui 1.4.2 符号含「btn_cancel」                OK   
+editor_ui 1.4.2 符号含「cancelClicked」             OK   
+editor_ui 1.4.2 符号含「_cancel_edit」              OK   
+editor_ui 1.4.2 符号含「_InlineTextEdit」           OK   
+editor_ui 1.4.2 符号含「CROP_PAIR_RATIOS」          OK   
+editor_ui 1.4.2 符号含「_sync_crop_ratio_controls」 OK   
+editor_ui 1.4.2 符号含「lbl_dirty」                 OK   
+editor_ui 1.4.2 符号含「btn_saveas」                OK   
+editor_ui 1.4.2 符号含「btn_done」                  OK   
+editor_ui 1.4.2 符号含「theme_switch」              OK   
+editor_ui 1.4.2 符号含「_ask_save_guard」           OK   
+viewer 1.4.2 符号含「_InfoRows」                    OK   
+viewer 1.4.2 符号含「setColumnMinimumWidth」        OK   
+viewer 1.4.2 符号含「_is_pannable」                 OK   
+viewer 1.4.2 符号含「_update_pan_cursor」           OK   
+viewer 1.4.2 符号含「InfoPanel」                    OK   
+viewer 1.4.2 符号含「_exif_summary」                OK   
+viewer 1.4.2 符号含「_png_details」                 OK   
+viewer 1.4.2 符号含「_estimate_jpeg_quality」       OK   
+viewer 1.4.2 符号含「_icc_name」                    OK   
+viewer 1.4.2 符号含「_palette_from_pil」            OK   
+viewer 1.4.2 符号含「_build_more_menu」             OK   
+app 1.4.2 符号含「_back_to_viewer」                 OK   
+app 1.4.2 符号含「batchTopBar」                     OK   
+app 1.4.2 符号含「_toggle_theme」                   OK   
+app 1.4.2 符号含「theme_switch」                    OK   
+design.theme_switch 模块在包内                      OK   11752 bytes
+ThemeSwitch 符号在包内                              OK   
+design.titlebar 模块在包内                          OK   3489 bytes
+titlebar 符号含 apply_titlebar_button             OK   
+editor_ui 1.4.3 符号含「apply_titlebar_button」     OK   
+editor_ui 1.4.3 符号含「_style_title_bar」          OK   
+viewer/brand 1.4.3 符号含「_InfoRows」              OK   
+viewer/brand 1.4.3 符号含「setColumnMinimumWidth」  OK   
+viewer/brand 1.4.3 符号含「aboutLockup」            OK   
+------------------------------------------------------------
+FAILS=0

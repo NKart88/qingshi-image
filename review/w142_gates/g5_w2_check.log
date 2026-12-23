@@ -1,0 +1,63 @@
+﻿python.exe : QFontDatabase: Cannot find font directory C:/Users/82389/AppData/Roaming/Python/Python314/site-packages/Py
+Side6/lib/fonts.
+At C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w142_gates6.ps1:16 char:5
++     & python @ArgList *>&1 | Out-File -FilePath $out -Encoding utf8
++     ~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (QFontDatabase: ...ide6/lib/fonts.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontcon
+fig.
+== 1) 简单模式（默认）==
+  ok   默认就是简单模式
+  ok   常驻可见：压到指定大小
+  ok   常驻可见：最高画质（不降画质）
+  ok   常驻可见：无损模式
+  ok   「不变形」勾选框已随 W80 删除
+  ok   简单模式可见：格式/质量行
+  ok   「输出与文件」卡已随 W103⑦ 删除
+  ok   底部栏可见：输出位置控件（简单模式）
+  ok   W103⑦ 简单模式输出目录可编辑（D9 只读改口径）
+  ok   旧步骤②「输出位置」只读条已删
+  ok   步骤②导航 3 类 → 2 类
+  ok   简单模式隐藏：尺寸输入
+  ok   简单模式隐藏：策略区
+  ok   简单模式隐藏 PDF 卡
+  ok   「裁剪与变换」卡已随 W80 删除
+  ok   计划层 keep_ratio 恒 True（core 默认）
+== 2) 高级模式 ==
+  ok   切到高级
+  ok   高级模式显示：格式/质量行
+  ok   高级模式显示：尺寸输入
+  ok   高级模式显示：策略区
+  ok   高级模式输出位置控件仍在底部栏
+  ok   PDF 卡仍按格式显示（非 PDF 隐藏）
+== 3) 预设一键填充 ==
+  ok   微信上传 → JPEG
+  ok   微信上传 → 打开目标体积 1MB
+  ok   微信上传 → 高级项收起
+  ok   打印归档 → PNG + 关目标体积
+  ok   最高画质 → PNG 无损 + 关目标体积 + 开 EXIF
+  ok   最高画质预设 → 无「限制最长边」可设（恒不缩放）
+== 4) 格式门禁（模拟没有 ffmpeg）==
+  ok   JXL 被禁用后目标体积自动取消勾选
+  ok   目标体积输入框被禁用
+  ok   给出人话原因  [⚠ 本机没找到 ffmpeg，JPEG XL 导不出也压不了；改用 WebP / AVIF 效果最接近]
+  ok   提供一键换格式按钮
+  ok   _switch_to_supported_format() 生效
+  ok   换格式后门禁恢复（勾选框可用）
+  ok   勾上目标体积后输入框可用
+  ok   预检抓到「目标体积 + 无损」互斥  [「压到指定大小」与「无损模式」不能同时用：无损没有画质参数，体积超标时无从取舍。请二选一。]
+== 5) 预检与失败行修复建议 ==
+  ok   配置正常时预检为空
+  ok   ffmpeg 类失败 → 支持换 WebP
+  ok   不达标 → 支持调大目标体积  [('一键修复：目标体积调大 1 MB', <function MainWindow._fix_suggestion.<locals>._bigger at 0x000001FF04972400>)]
+  ok   访问拒绝 → 不再误给「允许覆盖」（W66）  [None]
+  ok   同名冲突 → 无「允许覆盖」建议（W80 覆盖已删，core 自动改名）  [None]
+  ok   裁剪过度 → 没有可用修复（不编造）
+== 6) 失败行详情弹窗可构造 ==
+  ok   失败行状态列有 tooltip 指引  [模拟失败原因
+
+双击这一行打开「看图 / 编辑」；点上方「任务详情」可展开完整原因]
+
+W2 行为自检全部通过 ✔

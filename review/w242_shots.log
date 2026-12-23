@@ -1,0 +1,17 @@
+﻿cmd : This plugin does not support propagateSizeHints()
+所在位置 行:1 字符: 160
++ ... NG='utf-8'; cmd /c "C:\Python314\python.exe -X utf8 review\w242_shots ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (This plugin doe...gateSizeHints():String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+[w242-信息面板-浅.png] 1280x860 170298 bytes OK
+[w242-裁剪-成对比例-浅.png] 1280x860 126698 bytes OK
+[w242-信息面板-深.png] 1280x860 172960 bytes OK
+[w242-裁剪-成对比例-深.png] 1280x860 127726 bytes OK
+W242SHOTS PASS 4/4

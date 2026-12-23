@@ -1,0 +1,4 @@
+HEAD=fc600bc CWD=C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool-w205run
+TEST EXIT=0
+RUN=1 EXIT=1 PASSMARKS=0 FAILWORDS=0 SECS=0.1
+W250_GUI_DONE TOTAL_SECS=159.2

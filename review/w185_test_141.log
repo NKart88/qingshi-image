@@ -1,0 +1,305 @@
+﻿C:\Python314\python.exe : 任务失败 src=C:/in/a.png dst=C:/out/a.jpg 阶段=目标
+所在位置 行:1 字符: 237
++ ... NG='utf-8'; C:\Python314\python.exe -X utf8 test.py *> review\w185_te ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (任务失败 src=C:/in/...out/a.jpg 阶段=目标:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Traceback (most recent call last):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\test.py", line 1227, in test_w121_failur
+e_helpers
+    raise PermissionError(5, "Access is denied")
+PermissionError: [Errno 5] Access is denied
+
+==================================================================
+NKart Image · 核心测试
+==================================================================
+Pillow=12.3.0  ffmpeg=C:\Users\82389\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-8.1.2-full_build\bin\ffmpeg.EXE
+可用格式: png, jpeg, webp, avif, bmp, tiff, gif, jxl, jp2, pdf
+
+[0] 格式说明
+  png   OK  PNG（无损·透明）  ext=.png
+  jpeg  OK  JPEG（有损·兼容最好）  ext=.jpg
+  webp  OK  WebP（有损·网页优化）  ext=.webp
+  avif  OK  AVIF（有损·压缩率最高）  ext=.avif
+  bmp   OK  BMP（无损·未压缩）  ext=.bmp
+  tiff  OK  TIFF（无损·印刷归档）  ext=.tif
+  gif   OK  GIF（无损·动画）  ext=.gif
+  jxl   OK  JPEG XL（有损/无损·新一代）  ext=.jxl
+  jp2   OK  JPEG 2000（有损·专业归档）  ext=.jp2
+  pdf   OK  PDF（文档·多图合并）  ext=.pdf
+  全部格式均带类型说明
+
+[1] 全格式转换
+  png   OK      8.4 KB →     2.7 KB  backend=Pillow    0.05s  已改名 src(136).png，避免覆盖同名文件
+        输出尺寸 800x600 实际格式 PNG
+  jpeg  OK      8.4 KB →    76.7 KB  backend=Pillow    0.03s  已改名 src(136).jpg，避免覆盖同名文件
+        输出尺寸 800x600 实际格式 JPEG
+  webp  OK      8.4 KB →    28.1 KB  backend=Pillow    0.12s  已改名 src(136).webp，避免覆盖同名文件
+        输出尺寸 800x600 实际格式 WEBP
+  avif  OK      8.4 KB →    47.2 KB  backend=Pillow    0.17s  已改名 src(136).avif，避免覆盖同名文件
+        输出尺寸 800x600 实际格式 AVIF
+  bmp   OK      8.4 KB →     1.4 MB  backend=Pillow    0.03s  已改名 src(136).bmp，避免覆盖同名文件
+        输出尺寸 800x600 实际格式 BMP
+  tiff  OK      8.4 KB →     1.4 MB  backend=Pillow    0.06s  已改名 src(136).tif，避免覆盖同名文件
+        输出尺寸 800x600 实际格式 TIFF
+  gif   OK      8.4 KB →   151.7 KB  backend=Pillow    0.64s  已改名 src(136).gif，避免覆盖同名文件
+        输出尺寸 800x600 实际格式 GIF
+  jxl   OK      8.4 KB →    83.8 KB  backend=ffmpeg    0.26s  已改名 src(136).jxl，避免覆盖同名文件
+        输出尺寸 800x600（Pillow 无法校验该格式）
+  jp2   OK      8.4 KB →    29.4 KB  backend=ffmpeg    0.21s  已改名 src(136).jp2，避免覆盖同名文件
+        输出尺寸 800x600 实际格式 JPEG2000
+
+[2] 质量参数对 JPEG 体积的影响
+  quality= 95 →   145.4 KB  OK
+  quality= 90 →    71.8 KB  OK
+  quality= 80 →    55.0 KB  OK
+  quality= 60 →    44.9 KB  OK
+  quality= 40 →    36.0 KB  OK
+
+[3] PNG 透明区 → JPEG 填充
+  OK 右半应为白色: corner=(255, 255, 255) left=(254, 0, 0)
+
+[4] 超大像素图（20000x20000 = 4 亿像素）
+  源文件 11.1 MB
+  jpeg  OK      4.1 MB     8.5s  已改名 huge_out(136).jpeg，避免覆盖同名文件
+  webp  OK    519.1 KB    73.6s  已改名 huge_out(136).webp，避免覆盖同名文件
+  png   OK      1.5 MB    18.1s  已改名 huge_out(135).png，避免覆盖同名文件
+
+[5] 超大图 + 限制最长边 4096
+  OK 输出 4096x4096 208.6 KB 8.8s
+
+[6] 取消任务
+  OK Cancelled 正常抛出，.part 已清理: True
+
+[7] 图片转 PDF / 多页合并
+  单图→PDF  OK     68.7 KB  页数=1  已生成 1 页 PDF；已改名 single(135).pdf，避免覆盖同名文件
+  3图合并  OK     11.4 KB  页数=3  已生成 3 页 PDF
+  A4 铺满   OK     27.3 KB  页数=3  已生成 3 页 PDF；⚠ 放大输出：原图 400×300 → 595×842（插值放大，画质会下降）；⚠ 放大输出：原图 300×400 → 595×842（插值放大，画质会下降）；⚠ 放大输出：原图 500×500 → 595×842（插值放大，画质会下降）
+  A4+fit小图 OK  MediaBox=[(595.0, 842.0)] 期望≈(595, 842)  已生成 1 页 PDF；⚠ 放大输出：原图 400×400 → 595×595（插值放大，画质会下降）
+  透明图→PDF OK      2.0 KB  已生成 1 页 PDF
+
+[7b] 图片转 Word/Excel（真 OOXML）
+  多图→DOCX OK      2.3 KB  已生成 Word 文档（内嵌 2 张图）
+  DOCX 结构   OK  document.xml 良构 / 2 图 / relationship 对齐 / 源 sha 不变
+  多图→XLSX  OK      3.9 KB  已生成 Excel 工作簿（内嵌 2 张图）
+  XLSX 结构   OK  workbook/sheet/drawing 良构 / 2 图锚定 / 源 sha 不变
+  命名红线    OK  原名→_converted→_converted_2 / 同扩展名不覆盖源
+  失败清理    OK  无 .part 半成品
+
+--- 第 2 阶段：撤销栈 / 编辑引擎 ---
+  OK   初始不可撤销
+  OK   压入 35 步（要求 ≥30）
+  OK   撤销中文提示 — 已撤销：裁剪
+  OK   撤销返回的 Op 正确
+  OK   重做中文提示 — 已重做：裁剪
+  OK   新操作清空重做分支
+  OK   clear 后为空
+  OK   超限丢最老
+  OK   空栈撤销返回 None
+  OK   裁剪 120×90 → (10,10)-(60,50) = 50×40 — (50, 40)
+  OK   顺时针旋转 90° 尺寸互换 — (90, 120)
+  OK   转两次 180°（与两次翻转等价）
+  OK   任意角度 30° → expand 后变大 — (150, 138)
+  OK   水平翻转 = 左右镜像
+  OK   垂直翻转 = 上下镜像
+  OK   等比缩放到宽 60 — (60, 45)
+  OK   画布扩到 200×160 — (200, 160)
+  OK   画布补边是红色 — (np.uint8(255), np.uint8(0), np.uint8(0))
+  OK   全 0 → 逐字节不变
+  OK   亮度 +40 变亮 / -40 变暗 — 164.4 / 128.4 / 76.7
+  OK   对比度 +60 → 标准差变大 — 97.6 vs 74.0
+  OK   色温 +60 → 红>蓝（相对原图）
+  OK   色温 -60 → 蓝>红（相对原图）
+  OK   色调 +60 → 绿通道相对上升
+  OK   高光 +60 → 亮区变亮、暗区基本不动 — 216.6 vs 198.9
+  OK   阴影 +60 → 暗区变亮 — 122.3 vs 60.0
+  OK   锐度 -80 → 变模糊（相邻像素差变小）
+  OK   锐度 +80 → 变锐（相邻像素差变大）
+  OK   RGBA 调色保留透明通道
+  OK   auto_wb 不抛异常（PIL Image → np.asarray）
+  OK   灰度世界：三通道均值趋于相等 — R/G/B=126.0/126.0/126.0
+  OK   auto_wb 输出尺寸/模式不变
+  OK   RGBA auto_wb 保留透明通道
+  OK   auto_contrast 回归仍可用
+  OK   画笔轨迹中点变白 — (np.uint8(255), np.uint8(255), np.uint8(255))
+  OK   画笔不污染远处像素 — (np.uint8(0), np.uint8(0), np.uint8(0))
+  OK   不透明度 0.5 → 约一半亮度 — 127
+  OK   橡皮擦把 alpha 擦掉 — alpha=0
+  OK   马赛克后局部块内只剩 1 种颜色 — unique=1
+  OK   马赛克后该窗颜色已不是原噪点
+  OK   马赛克不动远处
+  OK   模糊涂抹局部变平滑
+  OK   文字画出了红色像素
+  OK   矩形描边画出蓝色
+  OK   箭头画出绿色
+  OK   初始无操作
+  OK   3 步入栈 — ['裁剪', '调色', '水平翻转']
+  OK   预览是 ndarray HWC uint8 — (100, 140, 3)
+  OK   预览尺寸 = 裁剪后尺寸（140×100） — (100, 140, 3)
+  OK   全分辨率重放尺寸一致 — (140, 100)
+  OK   撤销提示是中文 — 已撤销：水平翻转
+  OK   撤到底回到原图 — (120, 160, 3)
+  OK   撤到底后与原图逐字节一致
+  OK   重做提示 — 已重做：裁剪
+  OK   保存 PNG 成功且尺寸正确 — {'path': 'C:\\Users\\82389\\Documents\\deepseek-harness\\default-workspace\\image-tool\\_test\\ed_out.png', 'size': 42173, 'width': 140, 'height': 100, 'format': 'PNG'}
+  OK   另存 JPG 成功 — {'path': 'C:\\Users\\82389\\Documents\\deepseek-harness\\default-workspace\\image-tool\\_test\\ed_out.jpg', 'size': 12884, 'width': 140, 'height': 100, 'format': 'JPEG'}
+  OK   64MP 触发代理图 — (3464, 3464)
+  OK   代理图 ≤ 12MP — 12.0MP
+  OK   代理上操作生效（尺寸互换）
+  OK   导出仍是全分辨率 8000×8000 — (8000, 8000)
+  OK   小图不建代理 — (400, 300)
+
+--- 第 2 阶段：看图模块（纯函数层）---
+  OK   GIF 读出 3 帧 — 3
+  OK   image_info 尺寸 800×600 — {'path': 'C:\\Users\\82389\\Documents\\deepseek-harness\\default-workspace\\image-tool\\_test\\src.png', 'name': 'src.png', 'size': 8564, 'format': 'PNG', 'mode': 'RGB', 'width': 800, 'height': 600, 'dpi': None, 'frames': 1, 'exif': {}}
+  OK   image_info 格式与字节数 — PNG 8564
+  OK   image_info 记录帧数 — 1
+  OK   直方图四通道各 256 桶 — {'r': 256, 'g': 256, 'b': 256, 'luma': 256}
+  OK   Luma 总和 = 像素数 — 480000
+  OK   to_qimage 尺寸一致 — 800x600
+  OK   灰度图也能转 QImage — 10x8
+
+--- 第 3 阶段：平台预设 / 智能比例适配 / 队列容错 ---
+  OK   presets.validate() 无错误
+  OK   amazon_main_2000 参数齐全 — ['fit_needed', 'format', 'height', 'key', 'max_bytes', 'min_edge', 'platform', 'scene', 'source', 'tip', 'updated', 'white_bg', 'width']
+  OK   amazon_main_2000 尺寸 2000×2000 / 10MB / 白底
+  OK   有尺寸的预设 fit_needed=True
+  OK   generic 预设零参数不误标
+  OK   未知 key 抛 PresetError
+  OK   分组含 通用/亚马逊/抖店/自定义 — ['通用', '亚马逊', '抖店', '自定义']
+  OK   亚马逊组含 2 条 — ['amazon_main_2000', 'amazon_main_1600']
+  OK   抖店组含 4 条 — ['doudian_sq_1500', 'doudian_34_750x1000', 'doudian_34_guide_600x800', 'doudian_detail_1290']
+  OK   generic 尺寸/字节合理 — 0×0 0
+  OK   amazon_main_2000 尺寸/字节合理 — 2000×2000 10000000
+  OK   amazon_main_2000 白底与格式不冲突 — jpeg
+  OK   amazon_main_1600 尺寸/字节合理 — 1600×1600 10000000
+  OK   amazon_main_1600 白底与格式不冲突 — jpeg
+  OK   doudian_sq_1500 尺寸/字节合理 — 1500×1500 5000000
+  OK   doudian_34_750x1000 尺寸/字节合理 — 750×1000 3000000
+  OK   doudian_34_guide_600x800 尺寸/字节合理 — 600×800 0
+  OK   doudian_detail_1290 尺寸/字节合理 — 1290×2000 5000000
+  OK   needs_fit 比例不同=True
+  OK   needs_fit 比例相同=False
+  OK   fit_size[edge] 输出为正 — 400×533
+  OK   fit_size[edge] 容纳≥目标且等比 — 400×533 vs 300×400
+  OK   fit_size[blur] 输出为正 — 400×533
+  OK   fit_size[blur] 容纳≥目标且等比 — 400×533 vs 300×400
+  OK   fit_size[crop] 输出为正 — 225×300
+  OK   fit_size[crop] 裁切≤源且等比 — 225×300 vs 400×300
+  OK   apply_fit[edge] 产出等比 — 400×533
+  OK   apply_fit[edge] 几何与 fit_size 一致 — (400, 533) vs (400, 533)
+  OK   apply_fit[blur] 产出等比 — 400×533
+  OK   apply_fit[blur] 几何与 fit_size 一致 — (400, 533) vs (400, 533)
+  OK   apply_fit[crop] 产出等比 — 225×300
+  OK   apply_fit[crop] 几何与 fit_size 一致 — (225, 300) vs (225, 300)
+  OK   同比例不超源原样返回
+  OK   同比例放大走补边（不放大主体）
+  OK   未知模式原样返回
+  OK   ① 两边都小 → 缩
+  OK   ② 两边都大 → 拦
+  OK   ③ 一边大 → 拦
+  OK   ④ 相等 → 原尺寸
+  OK   ⑤ 目标 0 → 不放大
+  OK   ⑤b 目标负 → 不放大
+  OK   ⑥ 小图大目标 → 拦
+  OK   claim_next 领到唯一等待任务 — attempts=1
+  OK   在跑的任务不被重复领取
+  OK   暂停时 claim_next 返回 None
+  OK   恢复后可继续领取 — Task(row=2, src='b.png', dst='', state='处理中', attempts=1, error='', preset_key='', started_at=1797908785.9391813, finished_at=0.0, elapsed=0.0, progress=0.0, stage='')
+  OK   mark_done 状态/进度/耗时/落盘
+  OK   首次失败且有额度 → retried — retried/等待中
+  OK   回等待中可再领 — attempts=2
+  OK   额度用尽 → failed — failed
+  OK   损坏源 → skipped — skipped
+  OK   关闭重试 → 首败即 failed
+  OK   输出与源同路径 → 自动改名 _converted — 输出路径与源文件相同，已自动改名 same_converted.jpg，不覆盖原图
+  OK   改名产物扩展名==target 且可解码 — C:\Users\82389\AppData\Local\Temp\tmpzz0wzxjm\same_converted.jpg
+  OK   原图原封未动
+  OK   overwrite=True 也拦（仍改名不覆盖） — 输出路径与源文件相同，已自动改名 same_converted_2.jpg，不覆盖原图
+  OK   overwrite 场景改名产物扩展名==target 且可解码 — C:\Users\82389\AppData\Local\Temp\tmpzz0wzxjm\same_converted_2.jpg
+
+--- 第 4 阶段：W2 默认目标格式（按透明通道逐张判断）---
+  ok   RGBA PNG → 有透明
+  ok   RGB PNG → 无透明
+  ok   JPEG → 无透明
+  ok   调色板 PNG（无 transparency）→ 无透明
+  ok   调色板 PNG（带 transparency）→ 有透明
+  ok   RGBA WebP → 有透明
+  ok   不存在的路径 → 无透明
+  ok   非图片文件 → 无透明
+
+--- 第 5 阶段：W66 探测临时目录回退链 ---
+
+--- W66：探测临时目录回退链 ---
+  首选被拒 → 回退 C:\Users\82389\AppData\Local\Qingshi\tmp\imagetool_size_42640_37976_qftjio9h OK
+  全链失败报错文案 OK
+  回退位 jxl 目标体积转换 + finally 回收 OK（116.6 KB）
+
+--- 第 6 阶段：W98 命令行打开文件（纯函数解析）---
+
+--- W98：命令行打开文件解析（纯函数） ---
+  OK   W98 保序去重只留图片文件 — ['C:\\Users\\82389\\AppData\\Local\\Temp\\w98_cli_chqn6rf0\\a b 中文.png', 'C:\\Users\\82389\\AppData\\Local\\Temp\\w98_cli_chqn6rf0\\c.jpg']
+  OK   W98 非图片扩展归入 skipped — [('C:\\Users\\82389\\AppData\\Local\\Temp\\w98_cli_chqn6rf0\\note.txt', '不是支持的图片格式'), ('C:\\Users\\82389\\AppData\\Local\\Temp\\w98_cli_chqn6rf0\\gone.png', '不存在')]
+  OK   W98 不存在路径归入 skipped — [('C:\\Users\\82389\\AppData\\Local\\Temp\\w98_cli_chqn6rf0\\note.txt', '不是支持的图片格式'), ('C:\\Users\\82389\\AppData\\Local\\Temp\\w98_cli_chqn6rf0\\gone.png', '不存在')]
+  OK   W98 Qt 开关及其取值静默忽略（不进提示） — [('C:\\Users\\82389\\AppData\\Local\\Temp\\w98_cli_chqn6rf0\\note.txt', '不是支持的图片格式'), ('C:\\Users\\82389\\AppData\\Local\\Temp\\w98_cli_chqn6rf0\\gone.png', '不存在')]
+  OK   W98 引号包路径可解析 — ['C:\\Users\\82389\\AppData\\Local\\Temp\\w98_cli_chqn6rf0\\a b 中文.png'] []
+  OK   W98 目录参数放行 — ['C:\\Users\\82389\\AppData\\Local\\Temp\\w98_cli_chqn6rf0'] []
+  OK   W98 空/None 参数不抛异常
+
+--- 第 7 阶段：W100 锁比例联动 / 尺寸文案（纯函数）---
+  OK   W100 宽→高 4:3
+  OK   W100 高→宽 3:4
+  OK   W100 舍入且 ≥1
+  OK   W100 四舍五入到 50
+  OK   W100 非法输入返回 0
+  OK   W100 无图文案
+  OK   W100 单图文案
+  OK   W100 多图差异文案
+  OK   W100 输出两值
+  OK   W100 输出宽指定
+  OK   W100 输出高指定
+  OK   W100 输出自动
+
+--- 第 8 阶段：W103⑤⑥ 版本 1.3.2（W122）/ 改名（纯模块级）---
+  OK   W103⑤ APP_VERSION = 1.4.1 — 1.4.1
+  OK   W164 APP_NAME = 轻识图片批量处理器（brand.PRODUCT_NAME 单一来源） — 轻识图片批量处理器
+  OK   W164 文件头注释已改名 — 
+轻识图片批量处理器 —— 桌面 GUI
+============================
+
+基于 PySide
+  OK   W148② brand 常量齐全 — 1.4.1
+
+--- 第 9 阶段：W121 失败日志 / 写入被拒提示（纯函数）---
+  OK   W121 PermissionError 判定
+  OK   W121 winerror5 判定
+  OK   W121 拒绝访问文案判定
+  OK   W121 非写拒不误判
+  OK   W121 阶段=重命名 — ('重命名', 'C:/out/x.jpg')
+  OK   W121 阶段=临时 — ('临时', 'C:/tmp/x.jpg.part')
+  OK   W121 阶段=目标 — ('目标', 'C:/out/x.jpg')
+  OK   W121 提示含安全软件建议 — 写入被拒绝（阶段：目标，路径：C:/out/x.jpg）：可能被安全软件（腾讯电脑管家/杀毒）拦截，请把 QingshiImage.exe 加入信任区，或暂时退出，或换个输出目录。原始错误：PermissionError: [Errno 13] denied
+  OK   W121 提示含阶段与路径 — 写入被拒绝（阶段：目标，路径：C:/out/x.jpg）：可能被安全软件（腾讯电脑管家/杀毒）拦截，请把 QingshiImage.exe 加入信任区，或暂时退出，或换个输出目录。原始错误：PermissionError: [Errno 13] denied
+  OK   W121 提示保留原始错误 — 写入被拒绝（阶段：目标，路径：C:/out/x.jpg）：可能被安全软件（腾讯电脑管家/杀毒）拦截，请把 QingshiImage.exe 加入信任区，或暂时退出，或换个输出目录。原始错误：PermissionError: [Errno 13] denied
+  OK   W121 非写拒提示为 None
+  OK   W121 _failure_detail 含提示 — 写入被拒绝（阶段：目标，路径：C:/out/a.jpg）：可能被安全软件（腾讯电脑管家/杀毒）拦截，请把 QingshiImage.exe 加入信任区，或暂时退出，或换个输出目录。原始错误：PermissionError: [Errno 5] Access is denied
+
+--- 第 10 阶段：W133③ 失败原因人话翻译 / 批次目录判定（纯函数）---
+  OK   W133③ 写入被拒→人话原因 — ('写不进去：文件被系统或安全软件挡住了', '把本程序加入杀毒/安全软件信任区，或换一个输出目录')
+  OK   W133③ Access is denied→权限 — ('写不进去：没有这个目录的写入权限', '换个输出目录，或给该目录写权限')
+  OK   W133③ 磁盘空间 — 磁盘空间不够
+  OK   W133③ FFmpeg 缺失→换 WebP — ('这个格式要用 FFmpeg，本机没找到它', '改用 WebP 格式（本机不用 FFmpeg）')
+  OK   W133③ 压不到目标→调大目标 — ('怎么压都压不到目标体积', '把目标体积调大 1 MB 再试')
+  OK   W133③ 源图损坏 — 原图打不开（文件损坏或不是图片）
+  OK   W133③ 未命中→回退原文 — ('某某奇怪错误 XYZ', '打开「任务详情」看完整原文')
+  OK   W133③ 空消息→原因不明 — 原因不明
+  OK   W133③ 批次目录名判定（带时间戳）
+  OK   W133③ 批次目录名判定（仅日期）
+  OK   W133③ 普通目录名不算批次目录
+  OK   W133③ 结尾非时间戳不算
+
+==================================================================
+测试完成
+==================================================================
+

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>关于页优化 · 前后对照（#W184）</title>
+<style>
+  :root{
+    --page:#eef0f4; --card:#ffffff; --ink:#14161c; --ink2:#4f5869; --muted:#6b7488;
+    --line:#e3e6ec; --sunken:#eceef3; --brand:#4553d6; --brand-h:#4d5ade;
+    --brand-ink:#3a48c2; --wash:#eef0fd;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{
+    font-family:"Segoe UI","Microsoft YaHei UI","Microsoft YaHei",sans-serif;
+    background:var(--page); color:var(--ink);
+    padding:28px 36px 32px;
+  }
+  h1{font-size:20px;font-weight:700;margin:0 0 6px;letter-spacing:.2px}
+  .sub{font-size:13px;color:var(--ink2);margin:0 0 22px;line-height:1.6}
+  .badge{display:inline-flex;align-items:center;height:22px;padding:0 9px;border-radius:999px;
+    font-size:11px;font-weight:600;vertical-align:1px;margin-left:6px}
+  .badge.before{background:#f3e4e4;color:#9a3b3b}
+  .badge.after{background:#e3f3e9;color:#25704a}
+  .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-bottom:20px;align-items:start}
+  .col{min-width:0;background:#fff;border-radius:14px;padding:14px 14px 12px;
+    box-shadow:0 2px 6px rgba(16,24,40,.06),0 12px 28px rgba(16,24,40,.12)}
+  .col.darkwrap{background:#12151c}
+  .colhead{font-size:13px;font-weight:600;color:var(--ink);margin:2px 2px 10px}
+  .col.darkwrap .colhead{color:#e8ecf4}
+  .shot{display:block;width:100%;border-radius:8px;border:1px solid var(--line)}
+  .note{font-size:12.5px;color:var(--ink2);line-height:1.65;margin:10px 2px 0;padding-left:16px}
+  .note li{margin:0 0 2px}
+  .col.darkwrap .note{color:#aab3c5}
+  .stage{padding:16px 0 18px;border-radius:12px;background:linear-gradient(180deg,#f7f8fb,#eef0f4);display:flex;justify-content:center}
+  .stage.dark{background:linear-gradient(180deg,#0e1118,#090b10)}
+
+  /* ---------- dialog ---------- */
+  .dlg{width:420px;border-radius:10px;overflow:hidden;background:#fff;
+    box-shadow:0 1px 2px rgba(16,24,40,.10),0 10px 24px rgba(16,24,40,.14),0 30px 60px rgba(16,24,40,.18)}
+  .dlg.dark{background:#14171e}
+  .tb{height:34px;display:flex;align-items:center;justify-content:space-between;padding-left:14px;
+    background:#fff;border-bottom:1px solid #f1f2f5}
+  .dlg.dark .tb{background:#14171e;border-bottom-color:#1c2029}
+  .tb .t{font-size:13px;color:#14161c;letter-spacing:.2px}
+  .dlg.dark .tb .t{color:#f2f5fa}
+  .tb .x{width:44px;height:34px;display:flex;align-items:center;justify-content:center;
+    font-size:12px;color:#4f5869;line-height:1}
+  .dlg.dark .tb .x{color:#aab3c5}
+  .bd{padding:28px 32px 24px;text-align:center}
+  .lockup{display:block;margin:0 auto;height:176px;width:auto}
+  .ver{display:inline-flex;align-items:center;height:26px;padding:0 12px;margin-top:16px;border-radius:999px;
+    background:#eceef3;color:#4f5869;font-size:12px;letter-spacing:.5px}
+  .dlg.dark .ver{background:#0d1016;color:#aab3c5}
+  .hr{height:1px;background:#e3e6ec;margin:22px 0 16px}
+  .dlg.dark .hr{background:#232936}
+  .link{display:block;margin:0 auto;height:26px;line-height:26px;padding:0 10px;border:0;border-radius:6px;
+    background:transparent;color:#3a48c2;font-size:13px;font-family:inherit;cursor:pointer;white-space:nowrap}
+  .dlg.dark .link{color:#97a5ff}
+  .link + .link{margin-top:4px}
+  .link:hover{background:#eef0fd}
+  .dlg.dark .link:hover{background:#1a2246}
+  .link:active{background:#e7ecfc}
+  .dlg.dark .link:active{background:#26306a}
+  .foot{display:flex;align-items:center;justify-content:space-between;margin-top:20px;text-align:left}
+  .copy{font-size:11px;color:#6b7488;letter-spacing:.3px}
+  .ok{height:36px;min-width:88px;padding:0 18px;border:0;border-radius:8px;background:#4553d6;color:#fff;
+    font-size:13px;font-family:inherit;cursor:pointer;
+    box-shadow:0 1px 2px rgba(69,83,214,.28),0 6px 14px rgba(69,83,214,.22)}
+  .ok:hover{background:#4d5ade}
+
+  /* ---------- spec table ---------- */
+  .spec{background:#fff;border-radius:14px;padding:16px 18px;box-shadow:0 2px 6px rgba(16,24,40,.06),0 12px 28px rgba(16,24,40,.12);margin-bottom:20px}
+  .spec h2{font-size:14px;font-weight:700;margin:2px 0 10px}
+  table{width:100%;border-collapse:collapse;font-size:12.5px}
+  th{text-align:left;color:var(--ink2);font-weight:600;padding:7px 10px;background:#f4f5f8;border-radius:6px 6px 0 0}
+  td{padding:8px 10px;border-top:1px solid var(--line);color:var(--ink);vertical-align:top;line-height:1.55}
+  td.k{white-space:nowrap;color:var(--ink2);width:96px}
+  code{font-family:Consolas,"Cascadia Mono",monospace;font-size:12px;background:#f2f3f7;border-radius:4px;padding:1px 5px}
+  .callout{font-size:12.5px;color:var(--ink2);line-height:1.65;background:#fff;border-radius:12px;padding:12px 16px;
+    box-shadow:0 2px 6px rgba(16,24,40,.06),0 12px 28px rgba(16,24,40,.12)}
+  .callout b{color:var(--ink)}
+</style>
+</head>
+<body>
+<h1>关于页优化 · 顶层「轻识」只出现一次，标题栏跟主题（#W184）</h1>
+<p class="sub">改前 = 1.4.0 实拍（用户 09:51 截图）；改后沿用 12-18 基准 / #W178 批量页 / #W183 看图细节同一套令牌：纯白卡 + 柔影、<code>@bg-sunken</code> 胶囊、<code>@brand-ink</code> 链接色、<code>@line</code> 发丝线、实心 brand 主按钮。无新色、无新功能。</p>
+
+<div class="row">
+  <div class="col">
+    <div class="colhead">改前 · 1.4.0 实拍 <span class="badge before">Before</span></div>
+    <div class="stage"><img class="shot" src="before-实拍.png" alt="改前实拍" style="width:420px;border-radius:10px;border:0;box-shadow:0 1px 2px rgba(16,24,40,.10),0 10px 24px rgba(16,24,40,.14),0 30px 60px rgba(16,24,40,.18)"></div>
+    <ul class="note">
+      <li>标题栏是系统深色（随系统外观），身体是纯白 → 第一眼就割裂；主窗口是自绘浅色顶栏，两个窗口像两个软件。</li>
+      <li>竖版 lockup 里已经有「轻识 + 图片批量处理器」，下面又来一行黑体「轻识 v1.4.0」——品牌名一屏出现 3 次，版本反而被淹没。</li>
+      <li>邮箱/主页是青色：那是 Qt 富文本 <code>&lt;a&gt;</code> 的默认 Link 调色板，不是品牌链接色；也没有 hover 反馈。</li>
+      <li>「知道了」是 96×34 白字小块，孤立在右下；左下什么都没有，版权/版本无处安放。</li>
+      <li>整体是「一堆居中的东西」：没有「品牌区 → 分隔 → 联系区 → 底栏」的段落节奏。</li>
+    </ul>
+  </div>
+
+  <div class="col">
+    <div class="colhead">改后 · 浅色 <span class="badge after">After</span></div>
+    <div class="stage">
+      <div class="dlg">
+        <div class="tb"><span class="t">关于 轻识图片批量处理器</span><span class="x">✕</span></div>
+        <div class="bd">
+          <img class="lockup" src="../../assets/brand/lockup-v-light.png" alt="轻识">
+          <div class="ver">v1.4.0</div>
+          <div class="hr"></div>
+          <button class="link">82389890@qq.com</button>
+          <button class="link">https://yjiw7bbxzs2c.meoo.run</button>
+          <div class="foot"><span class="copy">© NK</span><button class="ok">知道了</button></div>
+        </div>
+      </div>
+    </div>
+    <ul class="note">
+      <li><b>标题栏跟主题</b>：浅色 → 白色 caption（与身体无缝）；深色 → <code>#14171e</code>。原生窗体不换，只加 DWM 配色。</li>
+      <li><b>品牌只出现一次</b>：lockup 已是完整字标，下方只留一枚 <code>v1.4.0</code> 胶囊（<code>@bg-sunken</code> 底、12px <code>@fg-2</code>）。</li>
+      <li><b>联系区</b>：两行扁平链接钮，<code>@brand-ink</code> 13px；hover 浅洗底（<code>@brand-soft</code>）、press 再深一档（<code>@bg-sel</code>），字色不变。</li>
+      <li><b>底栏</b>：左「© NK」11px <code>@fg-muted</code>，右「知道了」88×36 实心 <code>@brand</code> 白字；一行收住，不再孤零零。</li>
+    </ul>
+  </div>
+</div>
+
+<div class="row">
+  <div class="col darkwrap">
+    <div class="colhead">改后 · 深色 <span class="badge after">After</span></div>
+    <div class="stage dark">
+      <div class="dlg dark">
+        <div class="tb"><span class="t">关于 轻识图片批量处理器</span><span class="x">✕</span></div>
+        <div class="bd">
+          <img class="lockup" src="../../assets/brand/lockup-v-dark.png" alt="轻识">
+          <div class="ver">v1.4.0</div>
+          <div class="hr"></div>
+          <button class="link">82389890@qq.com</button>
+          <button class="link">https://yjiw7bbxzs2c.meoo.run</button>
+          <div class="foot"><span class="copy">© NK</span><button class="ok">知道了</button></div>
+        </div>
+      </div>
+    </div>
+    <ul class="note">
+      <li>同一套令牌切深：卡 <code>#14171e</code>、胶囊 <code>#0d1016</code>、线 <code>#232936</code>、链接 <code>@brand-soft</code> <code>#97a5ff</code>、hover 底 <code>@brand-ghost</code>。</li>
+      <li>lockup 换 <code>lockup-v-dark.png</code>（白字标）；标题栏 caption 同步变 <code>#14171e</code>。</li>
+      <li>主按钮仍是实心 <code>@brand</code>，深色下对比度不变。</li>
+    </ul>
+  </div>
+
+  <div class="col" style="background:transparent;box-shadow:none;padding:0">
+    <div class="spec">
+      <h2>尺寸与层级（420 宽，总高 ≈ 452）</h2>
+      <table>
+        <tr><td class="k">标题栏</td><td>原生 34（系统）；caption 色 = <code>@bg-card</code>，dark flag = 非浅色。见下方「标题栏方案」</td></tr>
+        <tr><td class="k">外边距</td><td>左右 32 / 上 28 / 下 24；居中列</td></tr>
+        <tr><td class="k">lockup</td><td>136×176（<code>scaledToHeight(176)</code>，不变；规范 §2.5 的 160–200 区间内）</td></tr>
+        <tr><td class="k">版本胶囊</td><td>高 26，padding 0 12，<code>r-pill</code>，底 <code>@bg-sunken</code>，12px <code>@fg-2</code>，距 lockup 16；文案只写 <code>v1.4.0</code></td></tr>
+        <tr><td class="k">分隔线</td><td>1px <code>@line</code>；距版本胶囊 22、距链接 16</td></tr>
+        <tr><td class="k">链接</td><td>扁钮 26 高，padding 0 10，圆角 6，13px；浅 <code>@brand-ink</code> / 深 <code>@brand-soft</code>；行间 4</td></tr>
+        <tr><td class="k">底栏</td><td>距链接 20；左「© NK」11px <code>@fg-muted</code>；右「知道了」88×36、<code>@brand</code> 实心白字、圆角 8、阴影 2 层</td></tr>
+      </table>
+    </div>
+    <div class="callout">
+      <b>标题栏方案（推荐 A）</b>：保留原生窗体，在 <code>about_dialog()</code> 里用现成的 <code>title_frame.set_colors(int(dlg.winId()), card, dark=not light)</code>（已经会写 <code>DWMWA_USE_IMMERSIVE_DARK_MODE</code> + <code>DWMWA_CAPTION_COLOR</code>），并 <code>QTimer.singleShot(0, ...)</code> 在 exec 后补一次。Win11 标题栏变白/变深；Win10 不支持 caption 色时至少把 dark flag 关掉，回到系统浅色。不采用自绘无边框（模态窗拖拽/圆角/任务栏都要重做，收益不抵风险）。
+    </div>
+  </div>
+</div>
+
+<div class="spec">
+  <h2>交互与状态（遵 #W143 全局交互态）</h2>
+  <table>
+    <tr><th>元素</th><th>默认</th><th>hover</th><th>press</th><th>焦点 / Esc</th></tr>
+    <tr><td>链接（邮箱 / 主页）</td><td>透明底，<code>@brand-ink</code>（深 <code>@brand-soft</code>）13px</td><td>底 <code>@brand-soft</code>（深 <code>@brand-ghost</code>），字色不变</td><td>底 <code>@bg-sel</code>，字色不变</td><td>键盘 Tab 可达；点开用系统浏览器 / 邮件</td></tr>
+    <tr><td>知道了</td><td>实心 <code>@brand</code> 白字，88×36</td><td><code>@brand-hover</code></td><td><code>@brand-pressed</code></td><td>默认焦点；Enter / Esc 关闭</td></tr>
+  </table>
+</div>
+
+<div class="callout">
+  <b>版本号 / 版权 / 更新检查怎么放</b>：版本号只留胶囊（单一出口，<code>brand.VERSION</code>）；版权放底栏左「© NK」（<code>brand.COPYRIGHT</code>，维持用户已认可的「© NK」）；<b>本版不新增「检查更新」</b>。未来若加，位置预留在底栏左：<code>© NK · 检查更新</code>（「检查更新」做成和链接同款的 <code>@brand-ink</code> 文本钮，不另起按钮），不与「知道了」抢重心。
+</div>
+</body>
+</html>

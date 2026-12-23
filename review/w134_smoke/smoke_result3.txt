@@ -1,0 +1,25 @@
+SETUP srcExists=True outsideExe=True len=48510164
+PRE  real ProgID=17 OWP=0 ST=0 App=True uninstallEntry=True
+PRE  smoke root exists=False smoke uninstallEntry=False
+[A_two_common] tasks='assoc_png,assoc_jpg' installExit=0 done=True ms=6431 expect=jpg,png
+[A_two_common]   ProgID=png,jpg OWP=(none) SupportedTypes=(none) App=True -> FAIL
+[A_two_common]   LOGERR: 2026-12-21 10:55:59.186   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_A_two_common\_internal\api-ms-win-core-errorhandling-l1-1-0.dll
+[A_two_common]   LOGTAIL: 2026-12-21 10:56:02.755   Successfully created the key. | 2026-12-21 10:56:02.755   Saving uninstall information. | 2026-12-21 10:56:02.755   Creating new uninstall key: HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Uninstall\{5A0B1C2D-3E4F-4A5B-8C9D-0E1F2A3B4C5D}_is1 | 2026-12-21 10:56:02.755   Writing uninstall key values. | 2026-12-21 10:56:02.756   Detected previous administrative 64-bit install? No | 2026-12-21 10:56:02.756   Detected previous administrative 32-bit install? No | 2026-12-21 10:56:02.763   Installation process succeeded. | 2026-12-21 10:56:02.764   Need to restart Windows? No | 2026-12-21 10:56:02.768   Deinitializing Setup. | 2026-12-21 10:56:02.773   Log closed.
+[A_two_common]   uninstallExit=0 done=True ms=3406 smokeKeysClean=True smokeUninstallEntryGone=True dirLeft=False -> PASS
+[B_one_more] tasks='assoc_avif' installExit=0 done=True ms=4557 expect=avif
+[B_one_more]   ProgID=avif OWP=(none) SupportedTypes=(none) App=True -> FAIL
+[B_one_more]   LOGERR: 2026-12-21 10:56:08.051   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_B_one_more\_internal\api-ms-win-core-errorhandling-l1-1-0.dll
+[B_one_more]   LOGTAIL: 2026-12-21 10:56:11.780   Successfully created the key. | 2026-12-21 10:56:11.780   Saving uninstall information. | 2026-12-21 10:56:11.780   Creating new uninstall key: HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Uninstall\{5A0B1C2D-3E4F-4A5B-8C9D-0E1F2A3B4C5D}_is1 | 2026-12-21 10:56:11.780   Writing uninstall key values. | 2026-12-21 10:56:11.781   Detected previous administrative 64-bit install? No | 2026-12-21 10:56:11.781   Detected previous administrative 32-bit install? No | 2026-12-21 10:56:11.788   Installation process succeeded. | 2026-12-21 10:56:11.788   Need to restart Windows? No | 2026-12-21 10:56:11.790   Deinitializing Setup. | 2026-12-21 10:56:11.798   Log closed.
+[B_one_more]   uninstallExit=0 done=True ms=3609 smokeKeysClean=True smokeUninstallEntryGone=True dirLeft=True -> PASS
+[C_all_master] tasks='associmg' installExit=0 done=True ms=6464 expect=avif,bmp,dib,gif,ico,j2k,jp2,jpeg,jpg,jxl,pbm,pgm,png,ppm,tif,tiff,webp
+[C_all_master]   ProgID=png,jpg,jpeg,webp,gif,bmp,avif,tif,tiff,jxl,jp2,j2k,ppm,pgm,pbm,dib,ico OWP=(none) SupportedTypes=(none) App=True -> FAIL
+[C_all_master]   LOGERR: 2026-12-21 10:56:17.131   Dest filename: C:\Users\82389\AppData\Local\Temp\nk_w134_smoke\inst_C_all_master\_internal\api-ms-win-core-errorhandling-l1-1-0.dll
+[C_all_master]   LOGTAIL: 2026-12-21 10:56:22.713   Successfully created the key. | 2026-12-21 10:56:22.713   Saving uninstall information. | 2026-12-21 10:56:22.714   Creating new uninstall key: HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Uninstall\{5A0B1C2D-3E4F-4A5B-8C9D-0E1F2A3B4C5D}_is1 | 2026-12-21 10:56:22.714   Writing uninstall key values. | 2026-12-21 10:56:22.715   Detected previous administrative 64-bit install? No | 2026-12-21 10:56:22.715   Detected previous administrative 32-bit install? No | 2026-12-21 10:56:22.719   Installation process succeeded. | 2026-12-21 10:56:22.720   Need to restart Windows? No | 2026-12-21 10:56:22.725   Deinitializing Setup. | 2026-12-21 10:56:22.736   Log closed.
+[C_all_master]   uninstallExit=0 done=True ms=4511 smokeKeysClean=True smokeUninstallEntryGone=True dirLeft=True -> PASS
+[D_none] tasks='' installExit=0 done=True ms=6071 expect=(none)
+[D_none]   ProgID=(none) OWP=(none) SupportedTypes=(none) App=False -> PASS
+[D_none]   uninstallExit=0 done=True ms=4956 smokeKeysClean=True smokeUninstallEntryGone=True dirLeft=True -> PASS
+POST real ProgID=17 OWP=0 ST=0 App=True uninstallEntry=True unchanged=True
+CLEANUP removed HKCU:\Software\ClassesSmokeW134 (exists now=False)
+CLEANUP removed C:\Users\82389\AppData\Local\Temp\nk_w134_smoke (exists now=False)
+SMOKE_RESULT=HAS_FAIL

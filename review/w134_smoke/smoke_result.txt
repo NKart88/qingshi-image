@@ -1,0 +1,16 @@
+PRE  real ProgID=17 OWP=0 ST=0 App=True uninstallEntry=True
+PRE  smoke root exists=False smoke uninstallEntry=False
+[A_two_common] tasks='assoc_png,assoc_jpg' installExit=1 expect=jpg,png
+[A_two_common]   ProgID=(none) OWP=(none) SupportedTypes=(none) App=False -> FAIL
+[A_two_common]   uninstallExit=-1 smokeKeysClean=True smokeUninstallEntryGone=True -> PASS
+[B_one_more] tasks='assoc_avif' installExit=1 expect=avif
+[B_one_more]   ProgID=(none) OWP=(none) SupportedTypes=(none) App=False -> FAIL
+[B_one_more]   uninstallExit=-1 smokeKeysClean=True smokeUninstallEntryGone=True -> PASS
+[C_all_master] tasks='associmg' installExit=1 expect=avif,bmp,dib,gif,ico,j2k,jp2,jpeg,jpg,jxl,pbm,pgm,png,ppm,tif,tiff,webp
+[C_all_master]   ProgID=(none) OWP=(none) SupportedTypes=(none) App=False -> FAIL
+[C_all_master]   uninstallExit=-1 smokeKeysClean=True smokeUninstallEntryGone=True -> PASS
+[D_none] tasks='' installExit=1 expect=(none)
+[D_none]   ProgID=(none) OWP=(none) SupportedTypes=(none) App=False -> FAIL
+[D_none]   uninstallExit=-1 smokeKeysClean=True smokeUninstallEntryGone=True -> PASS
+POST real ProgID=17 OWP=0 ST=0 App=True uninstallEntry=True unchanged=True
+SMOKE_RESULT=HAS_FAIL

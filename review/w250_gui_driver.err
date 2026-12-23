@@ -1,0 +1,9 @@
+另一个程序正在使用此文件，进程无法访问。
+使用“2”个参数调用“ReadAllText”时发生异常:“文件“C:\Users\82389\Documents\deepseek-harness\default-workspace\image-
+tool\review\w250_gui_run1.log”正由另一进程使用，因此该进程无法访问此文件。”
+所在位置 C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w250_gui.ps1:19 字符: 1
++ $text = [System.IO.File]::ReadAllText($log, [System.Text.Encoding]::U ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : IOException
+ 

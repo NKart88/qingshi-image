@@ -1,0 +1,6 @@
+﻿g1_test_py EXIT=0 :: 测试完成 | ==================================================================
+g2_tokens EXIT=0 :: PASS: 深色 + 浅色两套主题渲染正常，共 41630 chars，令牌全有定义、无裸色值、对比度检查通过
+g3_build_theme EXIT=0 :: wrote C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\design\icons\check.svg | wrote C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\design\icons\check_2x.svg
+g4_test_gui EXIT=0 :: [W133-rev4] 胶片条底板/预览无黑边/缩略图清晰度/箭头统一 通过 ✔ | [W134-rev5] 旋转/翻转不截字 + 滑杆实心圆点 + 安装按格式勾选（静态）通过 ✔
+g5_w2_check EXIT=0 ::  | W2 行为自检全部通过 ✔
+g6_w14_check EXIT=0 ::  | W14 app 级断言：38 过 / 0 挂

@@ -1,0 +1,23 @@
+﻿INVENTORY 2026-12-21 11:17:34 base=HKCU:\Software\Classes
+PROGID NkartImageEditor.avif subkeys=[DefaultIcon,shell] values=[]
+PROGID NkartImageEditor.bmp subkeys=[DefaultIcon,shell] values=[]
+PROGID NkartImageEditor.dib subkeys=[DefaultIcon,shell] values=[]
+PROGID NkartImageEditor.gif subkeys=[DefaultIcon,shell] values=[]
+PROGID NkartImageEditor.ico subkeys=[DefaultIcon,shell] values=[]
+PROGID NkartImageEditor.j2k subkeys=[DefaultIcon,shell] values=[]
+PROGID NkartImageEditor.jp2 subkeys=[DefaultIcon,shell] values=[]
+PROGID NkartImageEditor.jpeg subkeys=[DefaultIcon,shell] values=[]
+PROGID NkartImageEditor.jpg subkeys=[DefaultIcon,shell] values=[]
+PROGID NkartImageEditor.jxl subkeys=[DefaultIcon,shell] values=[]
+PROGID NkartImageEditor.pbm subkeys=[DefaultIcon,shell] values=[]
+PROGID NkartImageEditor.pgm subkeys=[DefaultIcon,shell] values=[]
+PROGID NkartImageEditor.png subkeys=[DefaultIcon,shell] values=[]
+PROGID NkartImageEditor.ppm subkeys=[DefaultIcon,shell] values=[]
+PROGID NkartImageEditor.tif subkeys=[DefaultIcon,shell] values=[]
+PROGID NkartImageEditor.tiff subkeys=[DefaultIcon,shell] values=[]
+PROGID NkartImageEditor.webp subkeys=[DefaultIcon,shell] values=[]
+APPKEY subkeys=[shell,SupportedTypes] values=[]
+TARGET_COUNT=18
+ORIGIN=real rev4 install (uninstall entry Selected Tasks=desktopicon,associmg); all keys value-less (Inno 6.7.3 missing ValueType defect)
+AFTER_DELETE_LEFT=[]
+DELETE_DONE 2026-12-21 11:17:34

@@ -1,0 +1,48 @@
+ok s01 开文件夹：胶片条装载 8/8
+ok s01 当前图=第 1 张
+shot: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w244_smoke\s01_open_folder.png
+ok s02 翻图：→ 到第 2 张
+shot: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w244_smoke\s02_next_image.png
+ok s03 缩略图单元存在：8
+ok s03 点缩略图：跳到第 5 张
+shot: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w244_smoke\s03_thumb_click.png
+ok s04 悬浮条「编辑」可用
+ok s04 悬浮条进编辑态
+shot: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w244_smoke\s04_enter_edit.png
+ok s05 改一笔后 chip=未保存
+shot: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w244_smoke\s05_stroke.png
+ok s06 未保存守卫浮条出现
+ok s06 守卫三钮顺序：['保存并看图', '放弃并看图', '取消']
+shot: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w244_smoke\s06_guard_cancel.png
+ok s06 点取消：留在编辑态
+ok s06 点取消：改动保留
+ok s07 放弃并看图：回看图态
+ok s07 放弃后不再脏
+ok s07 放弃后撤销栈清空
+ok s07 放弃=磁盘文件不变
+shot: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w244_smoke\s07_guard_discard.png
+ok s08 保存并看图：回看图态
+ok s08 保存后清脏
+ok s08 保存=磁盘文件已更新
+shot: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w244_smoke\s08_guard_save.png
+ok s09 「完成」保存并退出到看图
+ok s09 完成后清脏
+shot: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w244_smoke\s09_done.png
+ok s10 悬浮条「批量」打开批量页
+ok s10 批量页标题
+shot: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w244_smoke\s10_batch.png
+ok s11 返回钮回到看图窗
+ok s11 返回后模式保持
+ok s11 返回后当前图不变
+ok s11 胶片条位置恢复：96
+shot: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w244_smoke\s11_back_restore.png
+ok s12 Delete：文件已入回收站（磁盘无此文件）
+ok s12 胶片条同步移除：8→7
+shot: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w244_smoke\s12_delete.png
+ok s13 Delete 后撤销栈清空（新会话）
+ok s13 undo 后仍为空（无可撤销操作）
+ok s13 undo 未复活已删文件
+ok s13 已删文件不回胶片条
+shot: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w244_smoke\s13_undo.png
+==================================================
+W244_SMOKE: PASS

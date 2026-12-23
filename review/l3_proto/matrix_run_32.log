@@ -1,0 +1,100 @@
+﻿C:\Python314\python.exe : [ WARN:0@6.892] global loadsave.cpp:1108 imwrite_ Unsupported depth image for selected encode
+r is fallbacked to CV_8U.
+所在位置 行:1 字符: 666
++ ... _BITS='32'; C:\Python314\python.exe -X utf8 review\l3_proto\l3_matrix ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([ WARN:0@6.892]...acked to CV_8U.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[ WARN:0@11.673] global loadsave.cpp:1674 imencodeWithMetadata Unsupported depth image for selected encoder is fallback
+ed to CV_8U.
+== ENV ==
+blind_watermark 0.4.4 opencv 5.1.0 numpy 2.5.1 pywt 1.8.0 PIL 12.3.0
+payload layout: salt16|fp32|crc8|ver8, passwords: 0x5a17 0x9e3b
+
+Welcome to use blind-watermark, version = 0.4.4
+Make sure the version is the same when encode and decode
+Your star means a lot: https://github.com/guofei9987/blind_watermark
+This message only show once. To close it: `blind_watermark.bw_notes.close()`
+            
+[EMBED] imgA_电商全景_2448.png psnr=39.75dB shape=(1048, 2448, 3)
+[SELF-CHECK] imgA_电商全景_2448.png clean bits ok 32/32
+[ATTACK] imgA_电商全景_2448.png jpeg_q75 direct success=1 biterr=0 psnr=35.71dB
+[ATTACK] imgA_电商全景_2448.png jpeg_q50 direct success=1 biterr=0 psnr=33.26dB
+[ATTACK] imgA_电商全景_2448.png crop10 direct success=0 biterr=19 psnr=99.00dB
+[ATTACK] imgA_电商全景_2448.png rot_p2 direct success=0 biterr=21 psnr=10.85dB
+[ATTACK] imgA_电商全景_2448.png rot_m2 direct success=0 biterr=20 psnr=10.84dB
+[ATTACK] imgA_电商全景_2448.png scale50 direct success=1 biterr=0 psnr=24.69dB
+[ATTACK] imgA_电商全景_2448.png noise_g5 direct success=1 biterr=0 psnr=35.27dB
+[ATTACK] imgA_电商全景_2448.png screenshot direct success=1 biterr=0 psnr=26.82dB
+[ORB] imgA_电商全景_2448.png crop10 success=1 biterr=0
+[ORB] imgA_电商全景_2448.png rot_p2 success=1 biterr=0
+[ORB] imgA_电商全景_2448.png rot_m2 success=1 biterr=0
+[ORB] imgA_电商全景_2448.png scale50 success=1 biterr=0
+[EMBED] imgB_电商块_2400.png psnr=38.35dB shape=(2400, 2400, 3)
+[SELF-CHECK] imgB_电商块_2400.png clean bits ok 32/32
+[ATTACK] imgB_电商块_2400.png jpeg_q75 direct success=1 biterr=0 psnr=38.38dB
+[ATTACK] imgB_电商块_2400.png jpeg_q50 direct success=0 biterr=1 psnr=36.81dB
+[ATTACK] imgB_电商块_2400.png crop10 direct success=0 biterr=18 psnr=99.00dB
+[ATTACK] imgB_电商块_2400.png rot_p2 direct success=0 biterr=10 psnr=15.51dB
+[ATTACK] imgB_电商块_2400.png rot_m2 direct success=0 biterr=13 psnr=15.32dB
+[ATTACK] imgB_电商块_2400.png scale50 direct success=1 biterr=0 psnr=37.42dB
+[ATTACK] imgB_电商块_2400.png noise_g5 direct success=1 biterr=0 psnr=34.29dB
+[ATTACK] imgB_电商块_2400.png screenshot direct success=1 biterr=0 psnr=35.56dB
+[ORB] imgB_电商块_2400.png crop10 success=1 biterr=0
+[ORB] imgB_电商块_2400.png rot_p2 success=1 biterr=0
+[ORB] imgB_电商块_2400.png rot_m2 success=1 biterr=0
+[ORB] imgB_电商块_2400.png scale50 success=1 biterr=0
+[EMBED] imgC_电商块_2400b.png psnr=39.21dB shape=(2400, 2400, 3)
+[SELF-CHECK] imgC_电商块_2400b.png clean bits ok 32/32
+[ATTACK] imgC_电商块_2400b.png jpeg_q75 direct success=1 biterr=0 psnr=36.32dB
+[ATTACK] imgC_电商块_2400b.png jpeg_q50 direct success=1 biterr=0 psnr=34.43dB
+[ATTACK] imgC_电商块_2400b.png crop10 direct success=0 biterr=20 psnr=99.00dB
+[ATTACK] imgC_电商块_2400b.png rot_p2 direct success=0 biterr=10 psnr=13.72dB
+[ATTACK] imgC_电商块_2400b.png rot_m2 direct success=0 biterr=14 psnr=13.50dB
+[ATTACK] imgC_电商块_2400b.png scale50 direct success=1 biterr=0 psnr=31.77dB
+[ATTACK] imgC_电商块_2400b.png noise_g5 direct success=1 biterr=0 psnr=34.82dB
+[ATTACK] imgC_电商块_2400b.png screenshot direct success=1 biterr=0 psnr=32.09dB
+[ORB] imgC_电商块_2400b.png crop10 success=1 biterr=0
+[ORB] imgC_电商块_2400b.png rot_p2 success=1 biterr=0
+[ORB] imgC_电商块_2400b.png rot_m2 success=1 biterr=0
+[ORB] imgC_电商块_2400b.png scale50 success=1 biterr=0
+[EMBED] imgD_渐变底_2000.png psnr=36.70dB shape=(1400, 2000, 3)
+[SELF-CHECK] imgD_渐变底_2000.png clean bits ok 32/32
+[ATTACK] imgD_渐变底_2000.png jpeg_q75 direct success=1 biterr=0 psnr=38.23dB
+[ATTACK] imgD_渐变底_2000.png jpeg_q50 direct success=1 biterr=0 psnr=36.74dB
+[ATTACK] imgD_渐变底_2000.png crop10 direct success=0 biterr=18 psnr=99.00dB
+[ATTACK] imgD_渐变底_2000.png rot_p2 direct success=0 biterr=19 psnr=18.39dB
+[ATTACK] imgD_渐变底_2000.png rot_m2 direct success=0 biterr=19 psnr=18.49dB
+[ATTACK] imgD_渐变底_2000.png scale50 direct success=1 biterr=0 psnr=35.10dB
+[ATTACK] imgD_渐变底_2000.png noise_g5 direct success=1 biterr=0 psnr=34.32dB
+[ATTACK] imgD_渐变底_2000.png screenshot direct success=1 biterr=0 psnr=33.97dB
+[ORB] imgD_渐变底_2000.png crop10 success=1 biterr=0
+[ORB] imgD_渐变底_2000.png rot_p2 success=1 biterr=0
+[ORB] imgD_渐变底_2000.png rot_m2 success=0 biterr=6
+[ORB] imgD_渐变底_2000.png scale50 success=1 biterr=0
+[EMBED] imgE_纯色底_2000.png psnr=38.57dB shape=(2000, 2000, 3)
+[SELF-CHECK] imgE_纯色底_2000.png clean bits ok 32/32
+[ATTACK] imgE_纯色底_2000.png jpeg_q75 direct success=1 biterr=0 psnr=41.63dB
+[ATTACK] imgE_纯色底_2000.png jpeg_q50 direct success=1 biterr=0 psnr=39.62dB
+[ATTACK] imgE_纯色底_2000.png crop10 direct success=0 biterr=15 psnr=99.00dB
+[ATTACK] imgE_纯色底_2000.png rot_p2 direct success=0 biterr=15 psnr=15.15dB
+[ATTACK] imgE_纯色底_2000.png rot_m2 direct success=0 biterr=14 psnr=15.15dB
+[ATTACK] imgE_纯色底_2000.png scale50 direct success=1 biterr=0 psnr=32.76dB
+[ATTACK] imgE_纯色底_2000.png noise_g5 direct success=1 biterr=0 psnr=35.40dB
+[ATTACK] imgE_纯色底_2000.png screenshot direct success=1 biterr=0 psnr=33.99dB
+[ORB] imgE_纯色底_2000.png crop10 success=0 biterr=4
+[ORB] imgE_纯色底_2000.png rot_p2 success=0 biterr=4
+[ORB] imgE_纯色底_2000.png rot_m2 success=0 biterr=9
+[ORB] imgE_纯色底_2000.png scale50 success=1 biterr=0
+== SUMMARY ==
+images=5 pairs_direct=40 ok_direct=24 composite_direct=60.0%
+pairs_orb=20 ok_orb=16 composite_hybrid=87.5%
+embed_psnr imgA_电商全景_2448.png 39.75dB
+embed_psnr imgB_电商块_2400.png 38.35dB
+embed_psnr imgC_电商块_2400b.png 39.21dB
+embed_psnr imgD_渐变底_2000.png 36.70dB
+embed_psnr imgE_纯色底_2000.png 38.57dB
+VERDICT(composite_direct>=95% and embed_psnr>=36dB): FAIL
+elapsed 605.2s
+CSV written: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\l3_proto\matrix_results_32bit.csv

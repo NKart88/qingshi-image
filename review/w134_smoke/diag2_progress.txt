@@ -1,0 +1,28 @@
+10:45:38.911 A start
+10:45:39.001 ARCH=AMD64 ARCH64= Is64BitOS=True Is64BitProc=True
+10:45:39.564 OS=Microsoft Windows 11 专业版 ver=10.0.26300 build=26300 arch=64 位
+10:45:39.830 C_FREE_GB=215.77 C_USED_GB=436.52
+10:45:39.832 TEMP=C:\Users\82389\AppData\Local\Temp
+10:45:39.884 MANIFEST NkartSetup_smoke.exe :: <requestedExecutionLevel level="asInvoker"            uiAccess="false"/>
+10:45:39.909 MANIFEST tasks_expr_test_V.exe :: <requestedExecutionLevel level="asInvoker"            uiAccess="false"/>
+10:45:39.910 B after manifest
+10:45:39.967 C uninstall-key enum ok count=30 ms=51
+10:45:39.969 C2 after uninstall enum
+10:45:40.214 D leftovers=0
+10:45:40.215 D2 after cleanup
+10:45:40.485 E WinEnum2 loaded
+10:45:40.508 F temp is-*.tmp before: 1
+10:45:40.521 F_SILENT launching: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w134_smoke\NkartSetup_smoke.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /DIR="C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w134_smoke\diag2_silent_dir" /LOG="C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w134_smoke\diag2_silent.log"
+10:45:40.642 F_SILENT done=True exit=1 stdout='' stderr=''
+10:45:40.647 F after silent: log=False dir=False tempIsTmp=1
+10:45:40.649 F2 done
+10:45:40.651 G launching GUI mode
+10:45:40.686 G started pid=1988
+10:45:47.705 G alive=False exit=1 log=False dir=False
+10:45:47.990 G visible windows total=23
+10:45:47.993 G WIN PID=11404 CLASS=Shell_TrayWnd TITLE='' CHILD=[DesktopWindowXamlSource || DesktopWindowXamlSource || 开始 || 运行中的应用程序 || 运行中的应用程序]
+10:45:48.041 G temp is-*.tmp: is-1G62FEXW12-uninstall.tmp@22:51:19
+10:45:48.267 G killed tree
+10:45:48.293 H REAL_EXE len=6371914 mtime=12/19/2026 19:15:40
+10:45:48.601 H real ProgID keys=17
+10:45:48.602 DIAG2_DONE

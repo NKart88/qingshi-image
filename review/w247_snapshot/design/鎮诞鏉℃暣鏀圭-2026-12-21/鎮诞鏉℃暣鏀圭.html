@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>悬浮条整改稿 rev6.1 · 改前/改后（深浅双主题）</title>
+<style>
+  :root{
+    /* 浅色令牌 */
+    --l-bg-base:#eef0f4; --l-canvas:#f4f5f8; --l-bg-card:#ffffff; --l-bg-raise:#f4f6f9;
+    --l-bg-sunken:#eceef3; --l-brand:#4553d6; --l-brand-hover:#4d5ade; --l-brand-soft:#eef0fd;
+    --l-bg-sel:#e7ecfc; --l-fg-strong:#14161c; --l-fg:#242a35; --l-fg-2:#4f5869; --l-fg-muted:#6b7488;
+    --l-fg-disabled:#aab1be; --l-line:#e3e6ec; --l-line-input:#c9cfd9; --l-field-bg:#f4f5f7;
+    /* 深色令牌 */
+    --d-bg-base:#0b0e15; --d-canvas:#0b0d12; --d-bg-card:#14171e; --d-bg-raise:#161a22;
+    --d-bg-sunken:#0d1016; --d-brand:#4f5fd6; --d-brand-hover:#5566e0; --d-brand-soft:#97a5ff;
+    --d-bg-sel:#26306a; --d-fg-strong:#f2f5fa; --d-fg:#dfe5ef; --d-fg-2:#aab3c5; --d-fg-muted:#8b93a7;
+    --d-fg-disabled:#667085; --d-line:#232936; --d-line-input:#5a6478; --d-bg-input-hover:#232a36;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:28px;font-family:"Microsoft YaHei UI","Segoe UI",sans-serif;background:#20242c;color:#e8ecf3}
+  h1{font-size:20px;margin:0 0 4px} h2{font-size:15px;margin:30px 0 10px;color:#c9d2e6;border-left:3px solid #4f5fd6;padding-left:10px}
+  .sub{color:#9aa6c0;font-size:13px;margin-bottom:18px;line-height:1.6}
+  .stage{border-radius:14px;padding:26px 22px;margin-bottom:14px;position:relative}
+  .stage.light{background:var(--l-canvas)} .stage.dark{background:var(--d-canvas)}
+  .tag{position:absolute;top:10px;left:14px;font-size:11px;font-weight:700;letter-spacing:.5px;padding:3px 9px;border-radius:999px}
+  .tag.before{background:#da3633;color:#fff} .tag.after{background:#1f883d;color:#fff}
+  .tag.theme{right:14px;left:auto;background:#00000055;color:#fff;font-weight:600}
+  .cap{display:inline-flex;align-items:center;gap:6px;padding:8px 10px;border-radius:999px;position:relative}
+  /* ===== 改前：复刻现状缺陷 ===== */
+  .before .cap{background:var(--l-bg-sunken);border:1px solid var(--l-line)}
+  .before.dark .cap{background:var(--d-bg-sunken);border:1px solid var(--d-line)}
+  .before .btn{border-radius:8px;padding:5px 10px;font-size:13px;height:30px;line-height:1}
+  .before .arrow{color:var(--l-brand);font-size:16px;padding:0 6px} .before .step{color:var(--l-fg);font-size:16px;padding:0 4px}
+  .before .chip{background:var(--l-bg-card);border:1px solid var(--l-line);color:var(--l-fg)}
+  .before .chip.clip{overflow:hidden;align-items:flex-start} .before .chip.clip span{transform:translateY(3px)}
+  .before.dark .chip{background:var(--d-bg-card);border:1px solid var(--d-line);color:var(--d-fg)}
+  .before.dark .arrow{color:var(--d-brand-soft)} .before.dark .step{color:var(--d-fg)}
+  .before .sliderwrap{background:var(--l-bg-card);border:1px solid var(--l-line);border-radius:8px;padding:6px 10px;display:flex;align-items:center;gap:8px}
+  .before.dark .sliderwrap{background:var(--d-bg-card);border:1px solid var(--d-line)}
+  .before .sep{width:1px;height:22px;background:var(--l-line-input);margin:0 2px} .before.dark .sep{background:var(--d-line-input)}
+  /* ===== 改后：统一扁平 ghost 钮 + 单层胶囊底 ===== */
+  .after .cap{gap:4px}
+  .after.light .cap{background:var(--l-bg-card);border:1px solid var(--l-line);box-shadow:0 6px 20px #1a22461f,0 1px 2px #00000010}
+  .after.dark .cap{background:var(--d-bg-card);border:1px solid var(--d-line);box-shadow:0 8px 24px #00000066}
+  .after .btn{height:32px;border-radius:8px;padding:0 12px;font-size:13px;background:transparent;border:none;display:inline-flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap;transition:background .14s}
+  .after.light .btn{color:var(--l-fg)} .after.dark .btn{color:var(--d-fg)}
+  .after .btn.icon{width:32px;padding:0;font-size:16px}
+  .after.light .btn.icon{color:var(--l-brand)} .after.dark .btn.icon{color:var(--d-brand-soft)}
+  .after .sep{width:1px;height:20px;margin:0 4px} .after.light .sep{background:var(--l-line)} .after.dark .sep{background:var(--d-line)}
+  /* 改后滑杆：直接坐在胶囊上，无白底 */
+  .after .slider{display:flex;align-items:center;gap:8px;padding:0 4px}
+  .after .track{position:relative;width:120px;height:4px;border-radius:2px}
+  .after.light .track{background:var(--l-line-input)} .after.dark .track{background:var(--d-line-input)}
+  .after .fill{position:absolute;left:0;top:0;height:4px;border-radius:2px} .after.light .fill{background:var(--l-brand)} .after.dark .fill{background:var(--d-brand)}
+  .after .knob{position:absolute;top:50%;transform:translate(-50%,-50%);width:16px;height:16px;border-radius:50%;border:none}
+  .after.light .knob{background:var(--l-brand)} .after.dark .knob{background:var(--d-brand)}
+  /* 注释气泡 */
+  .note{font-size:12px;color:#c9d2e6;margin:6px 0 0;line-height:1.7}
+  .note b{color:#fff} .fix{color:#7ee89a;font-weight:700} .bug{color:#ff9a94;font-weight:700}
+  .lbl{font-size:11px;color:#9aa6c0;margin:2px 0 6px}
+  /* hover 网格 */
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:8px}
+  .cell{border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:8px}
+  .cell.light{background:var(--l-bg-card);border:1px solid var(--l-line)} .cell.dark{background:var(--d-bg-card);border:1px solid var(--d-line)}
+  .cell .st{font-size:11px;color:#9aa6c0}
+  .pillbtn{height:32px;border-radius:8px;padding:0 12px;font-size:13px;display:inline-flex;align-items:center;justify-content:center;border:none}
+  .pillbtn.def.l{background:transparent;color:var(--l-fg);border:1px dashed var(--l-line-input)}
+  .pillbtn.hov.l{background:var(--l-brand-soft);color:var(--l-brand)}
+  .pillbtn.def.d{background:transparent;color:var(--d-fg);border:1px dashed var(--d-line-input)}
+  .pillbtn.hov.d{background:var(--d-bg-input-hover);color:var(--d-brand-soft)}
+  .pillbtn.pre.l{background:var(--l-bg-sel);color:var(--l-brand)} .pillbtn.pre.d{background:var(--d-bg-sel);color:var(--d-brand-soft)}
+  /* 标注图 */
+  .anno{background:#0d1016;border:1px solid #2a3140;border-radius:12px;padding:22px;color:#c9d2e6;font-size:12px}
+  .anno .row{display:flex;align-items:center;gap:14px;margin:8px 0}
+  .dim{display:inline-block;border-left:1px solid #6b7689;border-right:1px solid #6b7689;position:relative}
+  table{border-collapse:collapse;width:100%;margin-top:10px;font-size:12px}
+  th,td{border:1px solid #2a3140;padding:7px 10px;text-align:left} th{background:#161a22;color:#c9d2e6}
+  td code{background:#0b0e15;color:#97a5ff;padding:1px 5px;border-radius:4px}
+  .rec{background:#10281a;border:1px solid #1f883d;border-radius:10px;padding:14px 16px;margin-top:12px;color:#d7f5df}
+  .rec b{color:#7ee89a}
+</style></head>
+<body>
+<h1>看图悬浮条 rev6.1 整改稿 · 改前 / 改后（深浅双主题）</h1>
+<div class="sub">对应实机 6 条反馈。核心改法一句话：<b>把"白底方块按钮 + 白底滑杆"全部改成「单层胶囊底 + 扁平 ghost 按钮」**——按钮默认透明、仅 hover/press 上色，滑杆轨道直接坐在胶囊上。一处改法同时解掉反馈 1/2/3/4/5。数值全用 DESIGN.md 令牌，可抄进 <code>viewer.py:_bar_qss()</code>。</div>
+
+<h2>① 浅色主题</h2>
+<div class="stage light before"><span class="tag before">改前</span><span class="tag theme">浅色</span>
+  <div class="cap">
+    <span class="btn arrow">‹</span><span class="btn arrow">›</span>
+    <span class="btn step">−</span>
+    <span class="sliderwrap"><span style="width:96px;height:4px;background:var(--l-line-input);border-radius:2px;position:relative"><span style="position:absolute;left:0;top:0;height:4px;width:46px;background:var(--l-brand);border-radius:2px"></span><span style="position:absolute;left:46px;top:50%;transform:translate(-50%,-50%);width:14px;height:14px;border-radius:50%;background:#fff;border:1px solid var(--l-line-input)"></span></span></span>
+    <span class="btn step">+</span><span class="sep"></span>
+    <span class="btn chip clip"><span>适应窗口</span></span>
+    <span class="btn chip clip"><span>1:1</span></span>
+    <span class="btn chip clip"><span>旋转</span></span>
+    <span class="btn chip clip"><span>转格式 ▾</span></span>
+    <span class="btn chip clip"><span>压缩</span></span>
+    <span class="btn chip clip"><span>打印</span></span>
+    <span class="btn chip clip"><span>图片信息</span></span>
+    <span class="btn chip clip"><span>⋯</span></span>
+    <span class="btn chip clip"><span>批量处理…</span></span>
+  </div>
+  <div class="note"><span class="bug">现状缺陷：</span>① 每个钮是白底方块(<code>ctlChip/toolBtn</code> background=@bg-card)→"一片白"；② 固定高 30 + padding 5px 上下 → 文字底半截被裁(红线处)；③ 滑杆坐在白底小面板里(<code>add-page</code> 未定义+白底)；④ 只有 −/+ 有 hover(通用规则)，白方块钮无 hover 规则→反馈4。</div>
+</div>
+
+<div class="stage light after"><span class="tag after">改后</span><span class="tag theme">浅色</span>
+  <div class="cap">
+    <span class="btn icon">‹</span><span class="btn icon">›</span>
+    <span class="btn icon">−</span>
+    <span class="slider"><span class="track"><span class="fill" style="width:46px"></span><span class="knob" style="left:46px"></span></span></span>
+    <span class="btn icon">+</span><span class="sep"></span>
+    <span class="btn">适应窗口</span>
+    <span class="btn">1:1</span>
+    <span class="btn">旋转</span>
+    <span class="btn">转格式 ▾</span>
+    <span class="btn">压缩</span>
+    <span class="btn">打印</span>
+    <span class="btn">图片信息</span>
+    <span class="btn icon">⋯</span>
+    <span class="btn">批量处理…</span>
+  </div>
+  <div class="note"><span class="fix">改后：</span>按钮<b>默认透明</b>（只 hover/press 上色）→ 无白方块、无截字、统一 32px 高、文字垂直居中；滑杆轨道+实心 brand 圆点（去白描边）直接坐胶囊上；<b>每个钮都有 hover</b>（见 ③）。胶囊=单层 <code>@bg-card</code> + 发丝边 + 柔影，与画布 <code>@canvas</code> 拉开。</div>
+</div>
+
+<h2>② 深色主题</h2>
+<div class="stage dark before"><span class="tag before">改前</span><span class="tag theme">深色</span>
+  <div class="cap">
+    <span class="btn arrow">‹</span><span class="btn arrow">›</span>
+    <span class="btn step">−</span>
+    <span class="sliderwrap"><span style="width:96px;height:4px;background:var(--d-line-input);border-radius:2px;position:relative"><span style="position:absolute;left:0;top:0;height:4px;width:46px;background:var(--d-brand);border-radius:2px"></span><span style="position:absolute;left:46px;top:50%;transform:translate(-50%,-50%);width:14px;height:14px;border-radius:50%;background:var(--d-bg-card);border:1px solid var(--d-line-input)"></span></span></span>
+    <span class="btn step">+</span><span class="sep"></span>
+    <span class="btn chip clip"><span>适应窗口</span></span><span class="btn chip clip"><span>1:1</span></span><span class="btn chip clip"><span>旋转</span></span><span class="btn chip clip"><span>转格式 ▾</span></span><span class="btn chip clip"><span>压缩</span></span><span class="btn chip clip"><span>打印</span></span><span class="btn chip clip"><span>图片信息</span></span><span class="btn chip clip"><span>⋯</span></span><span class="btn chip clip"><span>批量处理…</span></span>
+  </div>
+  <div class="note"><span class="bug">现状：</span>白/深灰方块(<code>@bg-card</code>)贴深胶囊、底截字、滑杆白面板、仅 −/+ 有 hover。</div>
+</div>
+<div class="stage dark after"><span class="tag after">改后</span><span class="tag theme">深色</span>
+  <div class="cap">
+    <span class="btn icon">‹</span><span class="btn icon">›</span><span class="btn icon">−</span>
+    <span class="slider"><span class="track"><span class="fill" style="width:46px"></span><span class="knob" style="left:46px"></span></span></span>
+    <span class="btn icon">+</span><span class="sep"></span>
+    <span class="btn">适应窗口</span><span class="btn">1:1</span><span class="btn">旋转</span><span class="btn">转格式 ▾</span><span class="btn">压缩</span><span class="btn">打印</span><span class="btn">图片信息</span><span class="btn icon">⋯</span><span class="btn">批量处理…</span>
+  </div>
+  <div class="note"><span class="fix">改后：</span>同浅色逻辑，深色胶囊 <code>@bg-card</code> + <code>@line</code> 边 + 深影；文字 <code>@fg</code>；hover <code>@bg-input-hover</code>；实心 <code>@brand</code> 圆点手柄无白环。</div>
+</div>
+
+<h2>③ 每个按钮：默认态 / hover / pressed（反馈4：全钮覆盖，不只 +/-）</h2>
+<div class="lbl">浅色（hover 走 <code>@brand-soft</code> 底 + <code>@brand</code> 字；press 再深一档 <code>@bg-sel</code>；140ms；lift≤1px 见全局交互态规范）</div>
+<div class="grid">
+  <div class="cell light"><div class="st">默认 transparent</div><div class="pillbtn def l">适应窗口</div><div class="st">hover</div><div class="pillbtn hov l">适应窗口</div><div class="st">press</div><div class="pillbtn pre l">适应窗口</div></div>
+  <div class="cell light"><div class="st">默认</div><div class="pillbtn def l">1:1</div><div class="st">hover</div><div class="pillbtn hov l">1:1</div><div class="st">press</div><div class="pillbtn pre l">1:1</div></div>
+  <div class="cell light"><div class="st">默认</div><div class="pillbtn def l">旋转</div><div class="st">hover</div><div class="pillbtn hov l">旋转</div><div class="st">press</div><div class="pillbtn pre l">旋转</div></div>
+  <div class="cell light"><div class="st">默认</div><div class="pillbtn def l">转格式 ▾</div><div class="st">hover</div><div class="pillbtn hov l">转格式 ▾</div><div class="st">press</div><div class="pillbtn pre l">转格式 ▾</div></div>
+  <div class="cell light"><div class="st">默认</div><div class="pillbtn def l">压缩</div><div class="st">hover</div><div class="pillbtn hov l">压缩</div><div class="st">press</div><div class="pillbtn pre l">压缩</div></div>
+  <div class="cell light"><div class="st">默认</div><div class="pillbtn def l">打印</div><div class="st">hover</div><div class="pillbtn hov l">打印</div><div class="st">press</div><div class="pillbtn pre l">打印</div></div>
+  <div class="cell light"><div class="st">默认</div><div class="pillbtn def l">图片信息</div><div class="st">hover</div><div class="pillbtn hov l">图片信息</div><div class="st">press</div><div class="pillbtn pre l">图片信息</div></div>
+  <div class="cell light"><div class="st">默认</div><div class="pillbtn def l">批量处理…</div><div class="st">hover</div><div class="pillbtn hov l">批量处理…</div><div class="st">press</div><div class="pillbtn pre l">批量处理…</div></div>
+</div>
+<div class="lbl" style="margin-top:14px">深色（hover <code>@bg-input-hover</code> 底 + <code>@brand-soft</code> 字；press <code>@bg-sel</code>）</div>
+<div class="grid">
+  <div class="cell dark"><div class="st">默认</div><div class="pillbtn def d">适应窗口</div><div class="st">hover</div><div class="pillbtn hov d">适应窗口</div><div class="st">press</div><div class="pillbtn pre d">适应窗口</div></div>
+  <div class="cell dark"><div class="st">默认</div><div class="pillbtn def d">旋转</div><div class="st">hover</div><div class="pillbtn hov d">旋转</div><div class="st">press</div><div class="pillbtn pre d">旋转</div></div>
+  <div class="cell dark"><div class="st">默认</div><div class="pillbtn def d">转格式 ▾</div><div class="st">hover</div><div class="pillbtn hov d">转格式 ▾</div><div class="st">press</div><div class="pillbtn pre d">转格式 ▾</div></div>
+  <div class="cell dark"><div class="st">默认</div><div class="pillbtn def d">批量处理…</div><div class="st">hover</div><div class="pillbtn hov d">批量处理…</div><div class="st">press</div><div class="pillbtn pre d">批量处理…</div></div>
+</div>
+
+<h2>④ 旋转按钮：两方案</h2>
+<div class="grid" style="grid-template-columns:1fr 1fr">
+  <div class="cell light"><div class="st"><b>方案 A（推荐）</b>：与 适应窗口/1:1 同款扁平文字钮</div>
+    <div class="pillbtn def l" style="border:none;background:transparent">旋转</div>
+    <div class="st">hover</div><div class="pillbtn hov l">旋转</div>
+    <div class="note" style="color:#9aa6c0">与邻居同族、可发现性好、零新图标；"白块突兀"根因即取消（默认透明）。</div></div>
+  <div class="cell light"><div class="st">方案 B：独立图标钮（↻ 24×24）</div>
+    <div class="pillbtn def l" style="border:none;width:32px;font-size:16px">↻</div>
+    <div class="st">hover</div><div class="pillbtn hov l" style="width:32px;font-size:16px">↻</div>
+    <div class="note" style="color:#9aa6c0">更紧凑、区分"动作 vs 视图态"；但纯图标可发现性弱、需补图标资源。</div></div>
+</div>
+<div class="rec">推荐 <b>方案 A</b>：本轮目标是"统一、不截字、无白块"。旋转本质与 适应窗口/1:1 同为视图操作，做成同款扁平文字钮最一致、改动最小、无需新图标；方案 B 留作后续若旋转使用频率高再考虑加图标。</div>
+
+<h2>⑤ 尺寸标注图（Coder 直接抄进 QSS）</h2>
+<div class="anno">
+  <div class="row"><span class="dim" style="height:48px;width:2px"></span><span><b>胶囊 floatDock 高 = 48px</b>（内容 32 + 上下 margin 8×2）→ border-radius = 高/2 = <b>24px</b>（胶囊）</span></div>
+  <div class="row"><span class="dim" style="height:32px;width:2px"></span><span><b>按钮高 = 32px</b>（介于 h-md30/h-lg36，取 32 治截字：32 容 13px 字居中）；border-radius <b>8px</b>；padding <b>0 12px</b>（仅横向，纵向靠居中）</span></div>
+  <div class="row"><span class="dim" style="height:20px;width:2px"></span><span>图标钮(‹ › − + ⋯) 宽 <b>32px</b>（正方形），font-size 16px</span></div>
+  <div class="row"><span class="dim" style="height:4px;width:120px;border:none;border-top:1px solid #6b7689;border-bottom:1px solid #6b7689"></span><span>滑杆轨道高 <b>4px</b> r2；实心圆点手柄 <b>16×16</b>（无白描边）；sub-page=@brand，add-page=@line-input</span></div>
+  <div class="row"><span>钮间距 <b>gap 4px</b>(sp-2)；滑杆组与按钮组之间分隔竖线 <b>1×20</b> @line，左右各留 <b>4px</b>；胶囊内左右 padding <b>10px</b>(sp-5)</span></div>
+  <table>
+    <tr><th>元素</th><th>选择器（viewer.py:_bar_qss）</th><th>改后值（令牌）</th></tr>
+    <tr><td>胶囊底</td><td><code>QWidget#floatDock</code></td><td>浅 <code>@bg-card</code> / 深 <code>@bg-card</code>，border 1 <code>@line</code>，radius 24，柔影(Python 侧 _SHADOW lg)</td></tr>
+    <tr><td>所有钮默认</td><td><code>#floatDock QPushButton, QToolButton</code></td><td>background:<b>transparent</b>，color <code>@fg</code>，height 32，padding 0 12，radius 8</td></tr>
+    <tr><td>钮 hover</td><td>同上加 <code>:hover</code></td><td>浅 <code>@brand-soft</code>+字<code>@brand</code> / 深 <code>@bg-input-hover</code>+字<code>@brand-soft</code></td></tr>
+    <tr><td>钮 press</td><td>同上加 <code>:pressed</code></td><td>浅 <code>@bg-sel</code> / 深 <code>@bg-sel</code>（再深一档）</td></tr>
+    <tr><td>箭头/步进</td><td><code>#ctlArrow,#ctlStep</code></td><td>width 32 padding 0，color <code>@brand</code>(浅)/<code>@brand-soft</code>(深)</td></tr>
+    <tr><td>滑杆控件底</td><td><code>QSlider#sldZoom</code></td><td>background:<b>transparent</b>（去白面板）</td></tr>
+    <tr><td>轨道/填充/未填</td><td><code>::groove / ::sub-page / ::add-page</code></td><td>groove 4 <code>@line-input</code>；sub-page <code>@brand</code>；<b>add-page <code>@line-input</code>（现缺→白底元凶）</b></td></tr>
+    <tr><td>手柄</td><td><code>::handle</code></td><td>16×16 radius 8，background <code>@brand</code>，<b>border:none</b>（画掉 theme 里白描边）</td></tr>
+  </table>
+</div>
+<div class="note" style="margin-top:12px"><b>图2 顶/底两条白条是什么、怎么消：</b>① 滑杆右侧未填轨道 <code>add-page</code> 无样式 → Qt 画成浅色块（"白底还在"）；② 白方块按钮 <code>@bg-card</code> 贴浅胶囊 <code>@bg-sunken #eceef3</code>（近白）→ 上下露出胶囊底色像两条白边。<b>消法：</b>按钮改透明 + 胶囊统一 <code>@bg-card</code> 加发丝边和柔影与画布分层 + 补 <code>add-page</code> 样式 + 滑杆控件底 transparent。改后整条只剩<b>一层胶囊底</b>。</div>
+</body></html>

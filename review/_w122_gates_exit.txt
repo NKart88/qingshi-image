@@ -1,0 +1,7 @@
+﻿timing_after exit=0
+test exit=0
+test_gui exit=0
+w2 exit=2
+w14 exit=2
+tokens exit=0
+build_theme exit=0

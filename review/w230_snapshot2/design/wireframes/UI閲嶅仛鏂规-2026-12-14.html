@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nkart UI 重做方案 · 线框稿 A/B（含功能分类 + 图像软件借鉴）</title>
+<style>
+  :root{
+    --bg-base:#0e1016; --bg-card:#14171e; --bg-card-hi:#1e2531; --bg-sunken:#0a0c11;
+    --line:#2a3140; --line-hi:#3a4658; --line-lo:#0a0c11;
+    --text:#e6e9ef; --text-2:#9aa4b2; --text-3:#6b7688;
+    --accent:#4c8dff; --accent-hi:#6ba3ff; --success:#3ecf8e; --warn:#f5a623; --purple:#a98bff; --orange:#ff9d5c;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#05070b;color:var(--text);font-family:"Segoe UI","Microsoft YaHei",sans-serif;padding:26px;line-height:1.5}
+  h1{font-size:20px;margin-bottom:4px}
+  .lead{color:var(--text-2);font-size:13px;margin-bottom:18px;max-width:1180px}
+  .refstrip{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+  .ref{font-size:11px;color:var(--text-2);border:1px solid var(--line);border-radius:7px;padding:5px 9px;background:var(--bg-card)}
+  .ref b{color:var(--accent-hi)}
+  .wrap{display:flex;gap:26px;flex-wrap:wrap;align-items:flex-start}
+  .col{flex:1;min-width:600px}
+  .cap{font-size:14px;font-weight:600;color:var(--accent);margin-bottom:4px}
+  .cap .tag{background:rgba(76,141,255,.14);color:var(--accent-hi);border-radius:6px;padding:2px 8px;font-size:11px;margin-left:8px}
+  .cap .tag.alt{background:rgba(169,139,255,.14);color:var(--purple)}
+  .subcap{font-size:12px;color:var(--text-3);margin-bottom:12px}
+  .win{background:var(--bg-base);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.5)}
+  .bar{height:30px;background:var(--bg-card);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:7px;padding:0 12px}
+  .dot{width:11px;height:11px;border-radius:50%}
+  .dot.r{background:#ff5f57}.dot.y{background:#febc2e}.dot.g{background:#28c840}
+  .bar .wt{margin-left:10px;font-size:12px;color:var(--text-3)}
+  .hd{display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line)}
+  .logo{width:26px;height:26px;border-radius:7px;background:linear-gradient(160deg,var(--accent-hi),var(--accent))}
+  .brand b{font-size:15px}.brand span{display:block;font-size:11px;color:var(--text-3)}
+  .hd .sp{flex:1}
+  .pill{border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-size:12px;color:var(--text-2);background:var(--bg-card)}
+  .pill.on{color:var(--accent-hi);border-color:var(--accent)}
+  .panes{display:flex;gap:14px;padding:14px}
+  .pane{background:var(--bg-card);border:1px solid var(--line);border-radius:10px}
+  .pl{flex:1.05;padding:14px;display:flex;flex-direction:column;gap:11px}
+  .pr{flex:1;padding:12px;display:flex;flex-direction:column;gap:9px}
+  .drop{border:2px dashed var(--line-hi);border-radius:10px;padding:18px;text-align:center;color:var(--text-2);background:var(--bg-sunken)}
+  .drop .ic{font-size:24px;opacity:.6}
+  .drop b{display:block;color:var(--text);margin:6px 0 2px}
+  .btn{border-radius:8px;padding:9px 14px;font-size:13px;border:1px solid var(--line);background:var(--bg-card-hi);color:var(--text);display:inline-flex;align-items:center;gap:6px}
+  .btn.pri{background:linear-gradient(180deg,var(--accent-hi),var(--accent));border-color:var(--accent);color:#fff;font-weight:600}
+  .btn.ghost{background:transparent}
+  .btn.big{padding:13px 18px;font-size:15px}
+  .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  .tbl{border:1px solid var(--line);border-radius:8px;overflow:hidden;font-size:12px}
+  .tbl .th{display:grid;grid-template-columns:1.4fr 1fr 1fr .8fr;background:var(--bg-card-hi);color:var(--text-2);padding:6px 10px}
+  .tbl .tr{display:grid;grid-template-columns:1.4fr 1fr 1fr .8fr;padding:6px 10px;border-top:1px solid var(--line)}
+  .tbl .tr.sel{background:rgba(76,141,255,.10)}
+  .inline-stat{font-size:11px;color:var(--text-3)}.inline-stat b{color:var(--text-2)}
+  .pvmini{border:1px solid var(--line);border-radius:8px;background:var(--bg-sunken);padding:8px 10px;font-size:11px;color:var(--text-3);display:flex;justify-content:space-between}
+  /* grouped accordion */
+  .grp{border:1px solid var(--line);border-radius:9px;background:var(--bg-card);border-top:1px solid var(--line-hi);border-bottom:1px solid var(--line-lo);overflow:hidden}
+  .gh{display:flex;align-items:center;gap:9px;padding:10px 12px;font-size:13px;font-weight:600;cursor:default}
+  .gh .n{width:18px;height:18px;border-radius:5px;background:var(--bg-card-hi);border:1px solid var(--line-hi);display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--text-2)}
+  .gh .sp{flex:1}.gh .sum{font-weight:400;color:var(--text-3);font-size:11px}
+  .gh .ar{color:var(--text-3);font-size:11px}
+  .grp.open{border-color:var(--accent);box-shadow:0 0 0 1px rgba(76,141,255,.4)}
+  .grp.open .gh{background:rgba(76,141,255,.10)}.grp.open .gh .n{background:var(--accent);border-color:var(--accent);color:#fff}
+  .gb{padding:4px 12px 12px;display:flex;flex-direction:column;gap:11px}
+  .grp.closed .gb{display:none}
+  .grp.closed .gh{font-weight:500;color:var(--text-2)}
+  .outbar{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--text-2);border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:var(--bg-card-hi)}
+  .outbar .ro{color:var(--text);font-weight:600}.outbar .sp{flex:1}.outbar .g{color:var(--accent-hi)}
+  .chips{display:flex;gap:7px;flex-wrap:wrap}
+  .chip{border:1px solid var(--line);border-radius:20px;padding:6px 12px;font-size:12px;color:var(--text-2);background:var(--bg-card)}
+  .chip.on{border-color:var(--accent);color:var(--accent-hi);background:rgba(76,141,255,.12)}
+  .fld label{font-size:12px;color:var(--text-2);display:block;margin-bottom:5px}
+  .fld label small{color:var(--text-3);font-weight:400}
+  .sel{border:1px solid var(--line);border-radius:8px;padding:8px 11px;font-size:13px;background:var(--bg-sunken);display:flex;justify-content:space-between}
+  .slider{height:6px;border-radius:4px;background:var(--bg-sunken);position:relative}
+  .slider i{position:absolute;left:0;top:0;bottom:0;width:70%;background:var(--accent);border-radius:4px}
+  .slider b{position:absolute;left:70%;top:50%;transform:translate(-50%,-50%);width:15px;height:15px;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.5)}
+  .chk{display:flex;gap:6px;align-items:center;font-size:12px;color:var(--text-2)}
+  .chk .box{width:15px;height:15px;border-radius:4px;border:1px solid var(--line-hi);background:var(--bg-sunken)}
+  .chk .box.on{background:var(--accent);border-color:var(--accent)}
+  .action{border-top:1px solid var(--line);padding-top:11px;display:flex;gap:10px;align-items:center;background:var(--bg-base);margin:0 -12px -12px;padding:12px}
+  .action .prog{flex:1}
+  .action .prog .pb{height:8px;border-radius:5px;background:var(--bg-sunken);overflow:hidden}
+  .action .prog .pb i{display:block;height:100%;width:42%;background:linear-gradient(90deg,var(--accent),var(--success))}
+  .action .prog .pt{font-size:11px;color:var(--text-3);margin-top:4px}
+  /* wizard */
+  .steps{display:flex;align-items:center;padding:15px 20px;border-bottom:1px solid var(--line)}
+  .st{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--text-3)}
+  .st .n{width:24px;height:24px;border-radius:50%;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:12px}
+  .st.done .n{background:var(--success);border-color:var(--success);color:#04110a}
+  .st.act{color:var(--text)}.st.act .n{background:var(--accent);border-color:var(--accent);color:#fff}
+  .st .ln{width:36px;height:1px;background:var(--line);margin:0 9px}
+  .wbody{display:flex;gap:0;min-height:360px}
+  .nav{width:150px;border-right:1px solid var(--line);padding:12px 8px;display:flex;flex-direction:column;gap:6px;background:var(--bg-card)}
+  .navi{display:flex;align-items:center;gap:9px;padding:11px 12px;border-radius:9px;font-size:13px;color:var(--text-2)}
+  .navi .e{font-size:15px}
+  .navi.act{background:rgba(76,141,255,.13);color:var(--accent-hi);box-shadow:0 0 0 1px var(--accent) inset}
+  .navi small{display:block;font-size:10px;color:var(--text-3)}
+  .content{flex:1;padding:18px}
+  .content h4{font-size:14px;margin-bottom:4px}.content p{font-size:12px;color:var(--text-3);margin-bottom:14px}
+  .bigpick{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+  .pcard{border:1px solid var(--line);border-radius:12px;padding:14px 10px;text-align:center;background:var(--bg-card)}
+  .pcard.on{border-color:var(--accent);background:rgba(76,141,255,.12);box-shadow:0 0 0 1px var(--accent) inset}
+  .pcard .e{font-size:22px}.pcard b{display:block;font-size:12px;margin:7px 0 3px}.pcard span{font-size:10px;color:var(--text-3)}
+  .navrow{display:flex;justify-content:space-between;margin-top:6px}
+  .legend{display:flex;gap:16px;flex-wrap:wrap;font-size:11px;color:var(--text-2);margin-top:10px}
+  .legend .k{display:flex;align-items:center;gap:6px}.legend .sw{width:12px;height:12px;border-radius:3px}
+  .note{font-size:12px;color:var(--text-2);margin-top:8px}
+  .note b{color:var(--accent-hi)}
+  .badge{font-size:10px;color:var(--purple);border:1px solid rgba(169,139,255,.4);border-radius:5px;padding:1px 6px;margin-left:6px}
+</style>
+</head>
+<body>
+  <h1>Nkart 图像编辑器 · UI 重做线框稿（#W68）</h1>
+  <div class="lead">深色延续现有 tokens · 主操作进底部拇指区 · 右栏按<b>功能分类</b>（一屏见全部类目、只展开当前组、<b>不滚动</b>）· 硬约束：简单模式五项常用+三勾选+只读输出目录 / 不覆盖原图 / 切图·PDF·编辑不删。桌面端适配鼠标键盘。</div>
+  <div class="refstrip">
+    <span class="ref">借鉴 <b>Lightroom</b> Develop 右面板 → A 案右栏分组手风琴（标题常显·折叠）</span>
+    <span class="ref">借鉴 <b>Canva</b> 左侧类别导航 → B 案左导航+每类一页</span>
+    <span class="ref">借鉴 <b>美图/醒图</b> 大卡片一点即选 → 平台预设 chip/大卡</span>
+    <span class="ref">借鉴 <b>Photoshop/Figma</b> 右检查器分节 → 组标题 + 简单/高级</span>
+    <span class="ref">不引入：图层/曲线/画笔、库目录、模板市场（Nkart 非专业修图）</span>
+  </div>
+
+  <div class="wrap">
+    <!-- ================= OPTION A ================= -->
+    <div class="col">
+      <div class="cap">方案 A — 单窗口 + 右栏 4 组分类手风琴<span class="tag">推荐</span><span class="badge">参照 Lightroom</span></div>
+      <div class="subcap">左=动作区（文件队列）｜右=参数区（4 类分组，默认只展开「压缩与格式」）｜底部 sticky 开始带</div>
+      <div class="win">
+        <div class="bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="wt">Nkart 图像编辑器</span></div>
+        <div class="hd">
+          <div class="logo"></div><div class="brand"><b>Nkart</b><span>本地图片处理</span></div>
+          <div class="sp"></div><div class="pill on">简单模式 ▾</div><div class="pill">查看 / 编辑</div>
+        </div>
+        <div class="panes">
+          <div class="pane pl">
+            <div class="drop"><div class="ic">🖼</div><b>把图片拖到这里</b><span style="font-size:12px">或点下方「添加文件」开始</span></div>
+            <div class="row"><span class="btn pri">＋ 添加文件</span><span class="btn ghost">＋ 文件夹</span><span class="btn ghost">⋯</span></div>
+            <div class="inline-stat"><b>2 张</b> · 源 46KB · 节省 —</div>
+            <div class="tbl"><div class="th"><span>文件</span><span>原格式</span><span>新格式</span><span>状态</span></div>
+              <div class="tr sel"><span>a.png</span><span>PNG</span><span>JPEG</span><span>等待</span></div>
+              <div class="tr"><span>b.jpg</span><span>JPEG</span><span>JPEG</span><span>等待</span></div></div>
+            <div class="pvmini"><span>▸ a.png 预览</span><span style="color:var(--accent-hi)">查看大图 · 编辑 · 一键修复</span></div>
+          </div>
+          <div class="pane pr">
+            <!-- group 1 output -->
+            <div class="outbar"><span class="ro">① 输出到：源目录</span><span style="color:var(--text-3)">· 不覆盖原图</span><span class="sp"></span><span class="g">改…</span></div>
+            <!-- group 2 compress open -->
+            <div class="grp open">
+              <div class="gh"><span class="n">②</span>压缩与格式<span class="sp"></span><span class="sum">JPEG · 画质92 · ≤1MB</span><span class="ar">▾</span></div>
+              <div class="gb">
+                <div><div class="fld" style="margin-bottom:6px"><label>平台预设 <small>点一下自动配好格式+大小</small></label></div>
+                  <div class="chips"><span class="chip on">微信</span><span class="chip">网页</span><span class="chip">打印归档</span><span class="chip">最高画质</span></div></div>
+                <div class="fld"><label>输出格式 <small>JPEG 体积小 / PNG 留透明</small></label><div class="sel"><span>JPEG（有损·兼容最好）</span><span>▾</span></div></div>
+                <div class="fld"><label>画质 <small>越高越清晰、文件越大</small></label><div class="row"><div class="slider" style="flex:1"><i></i><b></b></div><span style="font-size:12px;color:var(--text-2)">92</span></div></div>
+                <div class="row" style="gap:12px"><span class="chk"><span class="box"></span>无损</span><span class="chk"><span class="box"></span>最高画质</span><span class="chk"><span class="box on"></span>不变形</span></div>
+                <div class="row" style="gap:8px;font-size:12px;color:var(--text-2)"><span class="chk"><span class="box on"></span>压到指定大小</span><span style="color:var(--text-3)">每张 ≤ </span><span class="sel" style="padding:4px 9px">1 MB</span></div>
+              </div>
+            </div>
+            <!-- group 3 closed -->
+            <div class="grp closed"><div class="gh"><span class="n">③</span>尺寸与裁剪<span class="sp"></span><span class="sum">未设置</span><span class="ar">▸</span></div></div>
+            <!-- group 4 closed -->
+            <div class="grp closed"><div class="gh"><span class="n">④</span>高级 · PDF · 切图<span class="sp"></span><span class="sum">未启用</span><span class="ar">▸</span></div></div>
+            <!-- sticky action -->
+            <div class="action">
+              <span class="btn pri big">▶ 开始处理</span>
+              <div class="prog"><div class="pb"><i></i></div><div class="pt">0% · 等待开始</div></div>
+              <span class="btn ghost">⏸</span><span class="btn ghost">■</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="legend">
+        <span class="k"><span class="sw" style="background:var(--accent)"></span>4 组标题①②③④全部可见</span>
+        <span class="k"><span class="sw" style="background:rgba(76,141,255,.4)"></span>仅②展开，③④折叠一行</span>
+        <span class="k"><span class="sw" style="background:var(--bg-card-hi)"></span>开始处理进底部 sticky</span>
+      </div>
+      <div class="note"><b>不滚动的原理</b>：折叠态 ①一行条 + ④/③各一行标题 + ②展开内容 < 视口高；点开③则②互斥收起（Lightroom 手风琴）。简单模式一屏见 4 类目、3 步完成。</div>
+    </div>
+
+    <!-- ================= OPTION B ================= -->
+    <div class="col">
+      <div class="cap">方案 B — 分步骤向导 + 步骤②左分类导航<span class="tag alt">更激进</span><span class="badge">参照 Canva</span></div>
+      <div class="subcap">①添加 → ②设置（左侧 4 类导航 + 右侧该类内容）→ ③处理；一类一屏，天然无滚</div>
+      <div class="win">
+        <div class="bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="wt">Nkart 图像编辑器</span></div>
+        <div class="steps">
+          <div class="st done"><span class="n">✓</span>添加图片</div><div class="st"><span class="ln"></span></div>
+          <div class="st act"><span class="n">2</span>设置输出</div><div class="st"><span class="ln"></span></div>
+          <div class="st"><span class="n">3</span>开始处理</div>
+          <div style="flex:1"></div><div class="pill on">简单模式 ▾</div>
+        </div>
+        <div class="wbody">
+          <div class="nav">
+            <div class="navi"><span class="e">📁</span><div>输出与文件<small>存到哪·不覆盖</small></div></div>
+            <div class="navi act"><span class="e">🗜️</span><div>压缩与格式<small>格式·画质·大小</small></div></div>
+            <div class="navi"><span class="e">📐</span><div>尺寸与裁剪<small>缩放·裁剪·透明</small></div></div>
+            <div class="navi"><span class="e">⚙️</span><div>高级<small>PDF·切图</small></div></div>
+          </div>
+          <div class="content">
+            <h4>压缩与格式</h4>
+            <p>当前类目 · 点左侧其它类目切换页面（每类一屏，不滚动）</p>
+            <div class="fld" style="margin-bottom:10px"><label style="font-size:13px">选一个方式，其余参数自动配好</label></div>
+            <div class="bigpick">
+              <div class="pcard on"><div class="e">💬</div><b>微信发送</b><span>JPEG · ≤1MB</span></div>
+              <div class="pcard"><div class="e">🌐</div><b>网页用图</b><span>JPEG · 画质80</span></div>
+              <div class="pcard"><div class="e">🖨</div><b>打印归档</b><span>高质量·锁比例</span></div>
+              <div class="pcard"><div class="e">⭐</div><b>最高画质</b><span>不降质</span></div>
+            </div>
+            <div class="fld"><label>输出格式</label><div class="sel"><span>JPEG（有损·兼容最好）</span><span>▾</span></div></div>
+            <div class="fld" style="margin-top:12px"><label>画质</label><div class="row"><div class="slider" style="flex:1"><i></i><b></b></div><span style="font-size:12px;color:var(--text-2)">92</span></div></div>
+            <div class="row" style="gap:14px;margin-top:14px"><span class="chk"><span class="box"></span>无损</span><span class="chk"><span class="box"></span>最高画质</span><span class="chk"><span class="box on"></span>不变形</span><span class="chk"><span class="box on"></span>压到 ≤1MB</span></div>
+            <div class="outbar" style="margin-top:16px"><span class="ro">输出到：源目录 / 自选文件夹</span><span style="color:var(--text-3)">· 重名自动加序号，不覆盖</span><span class="sp"></span><span class="g">改…</span></div>
+            <div class="navrow">
+              <span class="btn ghost">← 上一步</span>
+              <span class="btn pri">下一步：开始处理 →</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="legend">
+        <span class="k"><span class="sw" style="background:var(--success)"></span>步骤①完成</span>
+        <span class="k"><span class="sw" style="background:var(--accent)"></span>左侧当前类目（Canva 式）</span>
+        <span class="k"><span class="sw" style="background:var(--line)"></span>右侧只显该类内容</span>
+      </div>
+      <div class="note">✅ <b>已定稿采用（2026-12-14 #W70）。</b>信息过载彻底消除、新手最友好。简单模式主路径 ≤3–5 次点击出图：拖入(0)→下一步(1)→调参(0–2)→下一步(1)→开始(1)。代价：改动最大、批量/多预设来回跳步需「上一步」补。实施清单见 <code>B案逐控件实施清单-2026-12-14.md</code>，流程图见 <code>B案定稿流程-2026-12-14.md</code>。</div>
+    </div>
+  </div>
+</body>
+</html>

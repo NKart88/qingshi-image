@@ -1,0 +1,10 @@
+PASS T1 圆钮尺寸(布局内): old=(42, 30) want_old=(42, 30) old_red=True new=(42, 42) new_green=True
+PASS T1 圆钮 sizeHint: old=(76, 30) want_old=(76, 30) old_red=True new=(42, 42) new_green=True
+PASS T2 圆钮底色(取(7,h/2)): old=(255, 255, 255) want_old=(255, 255, 255) old_red=True new=(236, 238, 242) new_green=True
+PASS T3 底板 WA_StyledBackground: old=False want_old=False old_red=True new=True new_green=True
+PASS T4 底板上内边距: old=6 want_old=6 old_red=True new=8 new_green=True
+PASS T4 底板左内边距: old=10 want_old=10 old_red=True new=10 new_green=True
+PASS T4 距底: old=12 want_old=12 old_red=True new=20 new_green=True
+PASS T5 分段尺寸(按源码构造+布局内): old=(64, 38) want_old=(64, 38) old_red=True new=(54, 26) new_green=True
+PASS T5 分段圆角: old=6 want_old=6 old_red=True new=8 new_green=True
+FAILS=0

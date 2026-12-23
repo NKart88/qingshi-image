@@ -1,0 +1,9 @@
+源图 1600x1200，画布 1000x750，scale=0.625000
+当前实现 paint_cache 尺寸 = 1000x750
+指标（越大越清晰）：gx=水平梯度均值 gy=垂直梯度均值 lap=拉普拉斯均值
+  ref(LANCZOS)   gx= 18.215 gy= 26.079 lap=  65.997
+  old(1.3.2)     gx= 12.889 gy= 17.947 lap=  38.486
+  cur(1.3.3)     gx= 11.324 gy= 16.119 lap=  45.716
+cur/ref  lap=0.693  gx=0.622
+old/ref  lap=0.583  gx=0.708
+cur/old  lap=1.188  gx=0.879

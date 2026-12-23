@@ -1,0 +1,8 @@
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+set_directory 60 张耗时 0.8 ms; bar max=7290
+第30张 点击→加载+渲染 204 ms, bar=3579/7290
+末张   点击→加载+渲染 214 ms, bar=7290/7290
+末张可视区：label=PySide6.QtCore.QRect(504, 2, 126, 126) viewport=PySide6.QtCore.QRect(0, 0, 636, 130)
+键盘 ← 后 index=58 bar=7290/7290
+W203-60大图末张 通过 ✔

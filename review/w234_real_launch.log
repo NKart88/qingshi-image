@@ -1,0 +1,12 @@
+A windows: [(30543798, '看图 / 编辑 - 轻识图片批量处理器')] in 8.5s
+A viewer=True no_main=True
+A shot: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w185_real-空态-启动.png (2560, 1720)
+A center_stddev=37.75
+closing A -> closed
+B windows: [(15276124, '看图 / 编辑 - 轻识图片批量处理器')] in 8.1s
+B viewer=True no_main=True
+B shot: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w185_real-带图-启动.png (2560, 1720)
+B center_stddev=78.87
+closing B -> closed
+REAL_SMOKE_FAILS=0 []
+W185_REAL_SMOKE PASS

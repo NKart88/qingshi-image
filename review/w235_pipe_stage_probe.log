@@ -1,0 +1,20 @@
+win 1440x810
+ffmpeg started
+frame 0 start 77.31
+rendered 0
+toImage 0 4665600
+written 0
+frame 1 start 77.35
+rendered 1
+toImage 1 4665600
+written 1
+frame 2 start 77.36
+rendered 2
+toImage 2 4665600
+written 2
+frame 3 start 77.38
+rendered 3
+toImage 3 4665600
+written 3
+rc 0 size 34231
+

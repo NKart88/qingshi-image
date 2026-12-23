@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><title>看图空态 · 方案 A / B 对比</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#dfe3ea;font:14px/1.5 "Segoe UI","Microsoft YaHei",system-ui,sans-serif;padding:24px;color:#242a35;width:1420px}
+  h1{font-size:18px;margin-bottom:4px}
+  .sub{font-size:13px;color:#6b7488;margin-bottom:18px}
+  .pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-bottom:22px;align-items:start}
+  .col{min-width:0;background:#fff;border-radius:14px;padding:14px;box-shadow:0 2px 6px rgba(16,24,40,.06),0 12px 28px rgba(16,24,40,.12)}
+  .col h2{font-size:14px;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+  .tag{font-size:11px;padding:2px 9px;border-radius:999px;font-weight:600}
+  .rec .tag{background:#eef0fd;color:#3a48c2} .alt .tag{background:#eef0f0;color:#4f5869}
+  .col img{width:100%;border-radius:8px;border:1px solid #e3e6ec;display:block}
+  .list{font-size:12px;color:#4f5869;margin-top:10px;padding-left:18px;line-height:1.9}
+  .list b{color:#3a48c2}
+  .note{font-size:12.5px;color:#4f5869;background:#fff;border-radius:12px;padding:14px 16px;line-height:1.85;box-shadow:0 2px 6px rgba(16,24,40,.06)}
+  .note b{color:#3a48c2}
+</style></head><body>
+  <h1>两个方向对比 · 看图空态</h1>
+  <div class="sub">同一套令牌、同一套品牌资产，只差信息结构。推荐方案 A。</div>
+  <div class="pair">
+    <div class="col rec"><h2>方案 A · 拖放主区（推荐）<span class="tag">主推</span></h2>
+      <img src="_clean-A-light.png" alt="方案 A">
+      <ul class="list">
+        <li><b>一个视觉中心</b>：拖放区 = 主入口 → 一个主按钮；没有并列选项要比较。</li>
+        <li><b>品牌感最强</b>：竖版 lockup 140px 居首，空态本身就是「轻识」的欢迎页。</li>
+        <li>拖放提示在卡内，<b>消除视线跳转</b>；两个次入口以快捷键呈现，成本低。</li>
+        <li>改动更重：_build_empty 结构重排，需同步更新 test_gui 的旧三卡断言。</li>
+      </ul></div>
+    <div class="col alt"><h2>方案 B · 三卡紧凑<span class="tag">备选</span></h2>
+      <img src="_clean-B-light.png" alt="方案 B">
+      <ul class="list">
+        <li>保留 R142 方案 B 的三卡，只做压缩 + 去散乱 + 补品牌（mark + 真文本）。</li>
+        <li>三卡仍并列，<b>主次靠按钮深浅</b>；改造成本较低，可复用现有卡片对象名。</li>
+        <li>三卡在同一屏里把「打开图片」的权重压回 1/3，<b>不如 A 聚焦</b>。</li>
+        <li>拖放带仍在三卡之下，与卡片的距离靠压缩解决，不如 A 自然。</li>
+      </ul></div>
+  </div>
+  <div class="note"><b>为什么推荐 A：</b>用户这轮点名的核心是「一屏太空、没重心」——B 只是把已有的三卡收拢，主次依旧是均分的；A 把「打开/拖入」合成一个中心，其他两个入口降级为次级按钮，首屏从「三选一」变成「先做这件事」。A 也更接近 12-18 基准的 hero 卡 + 唯一主 CTA 语言，与批量页同族。B 作为保底：若时间只够小改，按 B 落，也能拿到「去散乱 + 品牌感」。</div>
+</body></html>

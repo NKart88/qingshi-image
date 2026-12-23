@@ -1,0 +1,7 @@
+PASS T1 非阻塞 set_files 耗时 0.026s（旧实现同规模 ≈ 6s+）
+PASS T2 占位 占位 120 / 文件 120
+PASS T3 回填 已生成 120 / 120
+PASS T4 进度 进度序列尾=40/40（样例 ['1/120', '2/120', '3/120']）
+PASS T5 交互 fileSelected=['C:\\Users\\82389\\AppData\\Local\\Temp\\w123_thumb_i_8f9_4e\\img_003.png']
+PASS T6 缓存 二次 set_files 0.012s
+---- 结论: PASS（失败项 0）

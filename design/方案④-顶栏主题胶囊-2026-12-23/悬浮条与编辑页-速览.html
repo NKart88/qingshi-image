@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh"><head><meta charset="utf-8"><title>方案④ 悬浮条 & 编辑页 · 速览</title>
+<style>
+:root{--bg:#eef0f6;--bar:#fff;--tx:#1c1e26;--tx2:#8a8fa3;--line:#e4e6ef;--brand:#4f46e5;--brand2:#6d6aff;--chip:#f6f7fb;--hover:#f2f3f9;--sh:0 6px 24px rgba(30,35,80,.14)}
+.dark{--bg:#17181d;--bar:#232530;--tx:#e8eaf2;--tx2:#9096aa;--line:#343746;--brand:#6d6aff;--chip:#2b2e3b;--hover:#2f3240;--sh:0 6px 24px rgba(0,0,0,.5)}
+*{box-sizing:border-box;margin:0;padding:0;font-family:"Segoe UI","Microsoft YaHei",sans-serif}
+body{background:var(--bg);color:var(--tx);padding:26px 32px}
+h2{font-size:15px;font-weight:600;margin:26px 0 12px}
+.note{font-size:12px;color:var(--tx2);line-height:1.8;max-width:1060px;margin-top:10px}
+/* ── 悬浮条 ── */
+.stage{position:relative;height:150px;border-radius:12px;background:linear-gradient(135deg,#dfe3f0,#cfd6e8);display:flex;align-items:flex-end;justify-content:center;padding-bottom:18px;max-width:1060px}
+.dark .stage{background:linear-gradient(135deg,#20222c,#14151b)}
+.fbar{display:flex;align-items:center;gap:6px;background:var(--bar);border:1px solid var(--line);border-radius:14px;padding:7px 10px;box-shadow:var(--sh)}
+.ib{font-size:13px;color:var(--tx);padding:7px 11px;border-radius:8px;cursor:default;white-space:nowrap}
+.ib:hover{background:var(--hover)}
+.sep{width:1px;height:20px;background:var(--line);margin:0 4px}
+.sld{width:90px;height:4px;border-radius:2px;background:var(--line);position:relative;margin:0 6px}
+.sld i{position:absolute;left:0;top:0;height:100%;width:55%;background:var(--brand);border-radius:2px}
+.sld b{position:absolute;left:55%;top:-4px;width:12px;height:12px;border-radius:50%;background:var(--bar);border:2px solid var(--brand);transform:translateX(-6px)}
+.btnO{font-size:13px;color:var(--brand);border:1px solid var(--brand);background:transparent;padding:7px 13px;border-radius:8px;white-space:nowrap}
+.btnF{font-size:13px;color:#fff;background:var(--brand);padding:7px 15px;border-radius:8px;white-space:nowrap;box-shadow:0 2px 8px rgba(80,70,230,.35)}
+/* ── 编辑页整页 ── */
+.win{max-width:1060px;border:1px solid var(--line);border-radius:12px;background:var(--bar);overflow:hidden;box-shadow:var(--sh)}
+.tbar{display:flex;align-items:center;gap:10px;padding:8px 10px;border-bottom:1px solid var(--line)}
+.fname{font-size:13px;padding:6px 12px;background:var(--chip);border-radius:8px}
+.chip{font-size:12px;padding:4px 10px;border-radius:8px;background:#fff3e6;color:#b45309;border:1px solid #f5d9b8}
+.dark .chip{background:#3a2c17;color:#fbbf24;border-color:#57401f}
+.sp{flex:1}
+.theme{position:relative;display:flex;background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:3px}
+.theme .knob{position:absolute;top:3px;left:3px;width:34px;height:26px;border-radius:999px;background:var(--brand)}
+.theme.on-moon .knob{left:37px}
+.theme span{position:relative;width:34px;height:26px;display:flex;align-items:center;justify-content:center;font-size:14px;color:var(--tx2)}
+.theme.on-sun span.s,.theme.on-moon span.m{color:#fff}
+.ghost{font-size:13px;color:var(--tx2);padding:6px 12px;border-radius:8px}
+.body{display:flex;height:300px}
+.tools{width:56px;border-right:1px solid var(--line);display:flex;flex-direction:column;align-items:center;padding-top:10px;gap:6px}
+.ti{width:38px;height:38px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:16px;color:var(--tx2)}
+.ti.on{background:var(--brand);color:#fff}
+.canvas{flex:1;display:flex;align-items:center;justify-content:center;background:var(--bg);font-size:13px;color:var(--tx2)}
+.panel{width:250px;border-left:1px solid var(--line);padding:12px}
+.pc{background:var(--chip);border:1px solid var(--line);border-radius:10px;padding:10px;font-size:12px;color:var(--tx2);line-height:2}
+.strip{display:flex;gap:6px;padding:8px 10px;border-top:1px solid var(--line);align-items:center}
+.th{width:44px;height:32px;border-radius:6px;background:var(--chip);border:2px solid transparent}
+.th.cur{border-color:var(--brand)}
+.botbar{display:flex;align-items:center;gap:10px;padding:10px 14px;border-top:1px solid var(--line)}
+.ur{font-size:15px;color:var(--tx2);padding:6px 8px;border-radius:8px}
+.btnG{font-size:13px;color:var(--tx2);padding:8px 14px;border-radius:8px}
+.btnS{font-size:13px;color:var(--tx);border:1px solid var(--line);background:var(--bar);padding:8px 16px;border-radius:8px}
+</style></head><body>
+
+<h2>① 看图态 · 悬浮条（终态：右端新增 批量+编辑）</h2>
+<div class="stage"><div class="fbar">
+  <div class="ib">‹</div><div class="ib">›</div><div class="sep"></div>
+  <div class="ib">−</div><div class="sld"><i></i><b></b></div><div class="ib">＋</div><div class="sep"></div>
+  <div class="ib">适应窗口</div><div class="ib">1:1</div><div class="sep"></div>
+  <div class="ib">图片信息</div><div class="ib">提取文字</div><div class="ib">⋯</div><div class="sep"></div>
+  <div class="btnO">⧉ 批量</div><div class="btnF">✎ 编辑</div>
+</div></div>
+<div class="note">批量=描边次级钮（品牌色描边+图标），编辑=实心主 CTA，两钮同排贴最右；顺序照 §6 顺序A（批量在左、主操作最右）。⋯ 悬停 250ms 弹菜单（#W238 第4条），其中保留一份「主题」冗余项，主入口是顶栏胶囊。</div>
+
+<h2>② 编辑态 · 整页（顶栏胶囊 + 底栏三钮 新增）</h2>
+<div class="win">
+  <div class="tbar"><div class="fname">demo1.png</div><div class="chip">● 未保存</div><div class="sp"></div>
+    <div class="theme on-sun"><div class="knob"></div><span class="s">☀</span><span class="m">🌙</span></div>
+    <div class="ghost">关于</div><div class="ghost">— ▢ ✕</div></div>
+  <div class="body">
+    <div class="tools"><div class="ti on">✂</div><div class="ti">🎨</div><div class="ti">T</div><div class="ti">✏</div><div class="ti">▢</div></div>
+    <div class="canvas">主画布（当前图 + 工具操作）</div>
+    <div class="panel"><div class="pc">右侧工具面板<br>（裁剪/调色/文字…）<br><br>● 未保存 chip 同步顶栏</div></div>
+  </div>
+  <div class="strip"><div class="th"></div><div class="th cur"></div><div class="th"></div><div class="th"></div><div class="th"></div><div class="sp"></div><div style="font-size:11px;color:var(--tx2)">胶片条常驻（1.4.1 已有）</div></div>
+  <div class="botbar">
+    <div class="ur">↺</div><div class="ur">↻</div><div class="sp"></div>
+    <div class="btnG">取消</div><div class="btnS">另存为…</div><div class="btnF">✓ 完成</div>
+  </div>
+</div>
+<div class="note">
+底栏三钮口径：<b>取消</b>（文字钮，最左=退出编辑回看图；有未保存改动弹拦截浮条「保存并看图/放弃并看图/取消」）· <b>另存为…</b>（描边钮，落副本不离开编辑）· <b>✓ 完成</b>（实心主 CTA 最右=保存并回看图）。Esc=取消同义，Ctrl+S=完成同义。<br>
+编辑态不再显示看图悬浮条（工具出口都在底栏），顶栏主题胶囊常驻；「批量」在编辑态走 Ctrl+B 或顶栏？——<b>建议：编辑态底栏不加批量，回看图后经悬浮条进入，避免底栏堆钮</b>。有异议现在提。
+</div>
+
+<h2>③ 深色 · 悬浮条</h2>
+<div class="stage dark" style="background:linear-gradient(135deg,#20222c,#14151b)"><div class="fbar dark">
+  <div class="ib">‹</div><div class="ib">›</div><div class="sep"></div>
+  <div class="ib">−</div><div class="sld"><i></i><b></b></div><div class="ib">＋</div><div class="sep"></div>
+  <div class="ib">适应窗口</div><div class="ib">1:1</div><div class="sep"></div>
+  <div class="ib">图片信息</div><div class="ib">提取文字</div><div class="ib">⋯</div><div class="sep"></div>
+  <div class="btnO">⧉ 批量</div><div class="btnF">✎ 编辑</div>
+</div></div>
+
+<h2>④ 深色 · 编辑态整页</h2>
+<div class="win dark">
+  <div class="tbar"><div class="fname">demo1.png</div><div class="chip">● 未保存</div><div class="sp"></div>
+    <div class="theme on-moon"><div class="knob"></div><span class="s">☀</span><span class="m">🌙</span></div>
+    <div class="ghost">关于</div><div class="ghost">— ▢ ✕</div></div>
+  <div class="body">
+    <div class="tools"><div class="ti on">✂</div><div class="ti">🎨</div><div class="ti">T</div><div class="ti">✏</div><div class="ti">▢</div></div>
+    <div class="canvas">主画布</div>
+    <div class="panel"><div class="pc">右侧工具面板</div></div>
+  </div>
+  <div class="strip"><div class="th"></div><div class="th cur"></div><div class="th"></div><div class="sp"></div></div>
+  <div class="botbar">
+    <div class="ur">↺</div><div class="ur">↻</div><div class="sp"></div>
+    <div class="btnG">取消</div><div class="btnS">另存为…</div><div class="btnF">✓ 完成</div>
+  </div>
+</div>
+<div class="note">以上为速览稿：布局与按钮口径已按你 00:35/00:38 确认的方案④；像素级视觉（间距/圆角/色值）界面设计 #W240 正式 mock 收尾后对齐，冲突以本稿口径为准。</div>
+
+<h2>⑤ 批量页 · 顶栏统一（页面主体不动，1.4.1 高级感版保留）</h2>
+<div class="win">
+  <div class="tbar"><div class="fname" style="min-width:auto">‹ 返回看图</div><div style="font-size:13px;font-weight:600">批量处理</div><div class="sp"></div>
+    <div class="theme on-sun"><div class="knob"></div><span class="s">☀</span><span class="m">🌙</span></div>
+    <div class="ghost">关于</div><div class="ghost">— ▢ ✕</div></div>
+  <div style="padding:18px;display:flex;gap:14px;height:190px">
+    <div class="pc" style="flex:1">步骤① 选文件夹/文件<br>（现有布局不动）</div>
+    <div class="pc" style="flex:1">步骤② 预设与参数<br>（预设磁贴 16 条已上线）</div>
+    <div class="pc" style="flex:1">步骤③ 执行/结果<br>（主图体检列已上线）</div>
+  </div>
+</div>
+<div class="note">
+批量页只动顶栏，与看图/编辑统一语言：<b>左端「‹ 返回看图」</b>（=回到离开前的态：看图或编辑+当前图+胶片条位置，S4 返回恢复逻辑已有）+ 页面标题；<b>主题胶囊三页常驻</b>；「开始处理」仍是批量页内实心主 CTA，不进顶栏。批量页内不再放「看图/编辑」分段（分段槽已全局撤销）。Ctrl+B 双向：编辑/看图中开批量，批量页 Ctrl+Esc/← 返回。
+</div>
+</body></html>

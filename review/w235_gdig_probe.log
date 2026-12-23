@@ -1,0 +1,8 @@
+win size 1440 810 dpr 2.0
+win pos 0 0
+client top-left global 0 29
+screen PySide6.QtCore.QSize(1920, 1080) 2.0
+[2x] rc 0 exists True err 
+   -> (2880, 1620)
+[1x] rc 0 exists True err 
+   -> (1440, 810)

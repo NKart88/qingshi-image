@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<defs>
+  <linearGradient id="abg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#6E7CFF"/>
+    <stop offset="52%" stop-color="#4655DB"/>
+    <stop offset="100%" stop-color="#2F37B4"/>
+  </linearGradient>
+  <radialGradient id="ahl" cx="0.22" cy="0.14" r="0.85">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.26"/>
+    <stop offset="60%" stop-color="#FFFFFF" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="aband" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="100%" stop-color="#BCC4FF"/>
+  </linearGradient>
+  <filter id="ash" x="-30%" y="-30%" width="160%" height="160%">
+    <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#171B66" flood-opacity="0.38"/>
+  </filter>
+</defs>
+<clipPath id="acl"><circle cx="317" cy="262" r="52"/><rect x="0" y="262" width="1024" height="762"/></clipPath>
+<clipPath id="acr"><circle cx="707" cy="762" r="52"/><rect x="0" y="0" width="1024" height="762"/></clipPath>
+<rect width="1024" height="1024" rx="232" fill="url(#abg)"/><rect width="1024" height="1024" rx="232" fill="url(#ahl)"/>
+<g clip-path="url(#acl)"><rect x="265" y="207" width="104" height="184" rx="28" fill="#FFFFFF"/><rect x="265" y="417" width="104" height="184" rx="28" fill="#FFFFFF"/><rect x="265" y="627" width="104" height="184" rx="28" fill="#FFFFFF"/></g>
+<rect x="655" y="207" width="104" height="604" rx="28" fill="#FFFFFF" clip-path="url(#acr)"/>
+<path d="M317 262 L707 762" fill="none" stroke="url(#aband)" filter="url(#ash)"
+      stroke-width="104" stroke-linecap="round"/>
+</svg>

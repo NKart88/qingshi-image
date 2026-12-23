@@ -1,0 +1,722 @@
+/* ==========================================================================
+   Nkart 图像编辑器 · theme.qss  v1
+   --------------------------------------------------------------------------
+   唯一样式真相来源。数值全部来自 design/tokens.py，本文件只写 @令牌名。
+   加载方式：app.setStyleSheet(design.tokens.build_qss())
+   （build_qss 会把 @令牌替换成真实值；未定义令牌会直接抛错）
+
+   禁止事项：
+   - 不要在这里写 #RRGGBB（test_tokens.py 会报错）
+   - 不要在 app.py 里再写 setStyleSheet(...) 覆盖本文件的规则
+   - 新增控件请复用 §9 的 objectName 约定，而不是新造选择器
+   ========================================================================== */
+
+/* ---------- 1. 基础 ---------- */
+/* 注意：QMainWindow/QDialog 的 background 必须写在下面 QWidget{background:transparent}
+   之后 —— 两者特异性相同（都是单类型选择器），后写者胜；QWidget 规则在后会把
+   窗口底压成 transparent（露出色板黑 #000），实测见 review\w29\probe_bg.py。 */
+QWidget {
+    color: #dfe5ef;
+    font-family: "Segoe UI", "Microsoft YaHei UI", "Microsoft YaHei", sans-serif;
+    font-size: 13px;
+    background: transparent;
+}
+/* 2026-12-16 品质感 B 档：窗口底由平铺纯色改为极淡中心提亮径向渐变，
+   让卡片「坐」在有纵深的画布上而非一摊平黑（纯 QSS 可达，替代不了柔影但能造纵深）。 */
+QMainWindow, QDialog { background: qradialgradient(cx:0.5, cy:0.16, radius:1.2, fx:0.5, fy:0.16, stop:0 #12161f, stop:0.6 #0b0e15, stop:1 #0b0d12); }
+/* W109/W110①：看图/编辑窗（顶层普通 QWidget）同窗口底，修黑底暗字 */
+QWidget#mediaWindow { background: qradialgradient(cx:0.5, cy:0.16, radius:1.2, fx:0.5, fy:0.16, stop:0 #12161f, stop:0.6 #0b0e15, stop:1 #0b0d12); }
+/* W142 ⑤（1.3.4 项 D，用户 12:42「转格式 tooltip 别留系统白框」）：
+   tooltip 统一深色气泡（双主题同值令牌），无箭头，留白 6/8、字 12px。 */
+QToolTip {
+    background: #171b23;
+    color: #dfe5ef;
+    border: 1px solid #5a6478;
+    border-radius: 8px;
+    padding: 6px 8px;
+    font-size: 12px;
+}
+
+/* 文本角色（Python 侧用 setObjectName 指定） */
+QLabel#title      { color: #f2f5fa; font-size: 20px; font-weight: 700; letter-spacing: 0.5px; }
+QLabel#subtitle   { color: #8b93a7;  font-size: 11px; }
+QLabel#capLabel   { color: #8b93a7;  font-size: 11px; }
+QLabel#summary    { color: #aab3c5;      font-size: 12px; }
+QLabel#sectionTitle {
+    color: #aab3c5; font-size: 12px; font-weight: 600;
+    padding-left: 8px; border-left: 3px solid #97a5ff;
+}
+QLabel#dropText   { color: #8b93a7; font-size: 13px; }
+/* W174 参数面板重做：标题行/ⓘ/组名/数值列/底部提示（editor_ui._page_adjust 等） */
+QLabel#panelTitle   { color: #f2f5fa; font-size: 13px; font-weight: 600; background: transparent; border: none; }
+QLabel#panelInfo    { color: #8b93a7;  font-size: 12px; background: transparent; border: none; }
+QLabel#panelGroup   { color: #8b93a7;  font-size: 12px; font-weight: 700; background: transparent; border: none; }
+QLabel#sliderValue  { color: #aab3c5;      font-size: 13px; font-weight: 600; background: transparent; border: none; }
+QLabel#panelTip     { color: #8b93a7;  font-size: 12px; background: transparent; border: none; }
+QLabel#formLabel    { color: #aab3c5;      font-size: 13px; background: transparent; border: none; }
+/* W174 §C.3：颜色字段按钮（色块 icon + 文案，次级描边，非白胶囊） */
+QPushButton#fieldBtn {
+    background: transparent; border: 1px solid #5a6478;
+    border-radius: 6px; min-height: 30px;
+    padding: 0 8px; color: #dfe5ef; text-align: left;
+}
+QPushButton#fieldBtn:hover   { background: #161a22; border-color: #6b7689; }
+QPushButton#fieldBtn:pressed { background: #232a36; }
+QPushButton#fieldBtn:focus-visible { border: 2px solid #8a9bff; }
+QLabel#disabledNote { color: #667085; font-size: 11px; }
+/* W105⑧a：队列摘要行数据段（普通文本不可点；链接色只在 #link 动作段） */
+QLabel#queueData  { color: #aab3c5; }
+
+/* ---------- 2. 卡片 ---------- */
+/* 立体感（2026-12-16 折中，借 Linear「暗色少描边高光」）：保留底边 line-lo 硬阴影 +
+   面板渐变 bg-card-hi→bg-card 给浮起，去掉顶边 line-hi 受光高光（顶光最像旧立体控件，
+   是 Impeccable 红线的擦边项）。即「留影去光」：抬升靠底色与下影，不再靠上缘打亮。 */
+QGroupBox#card {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #1e2531, stop:1 #14171e);
+    border: 1px solid #232936;
+    border-bottom: 1px solid #0a0c11;
+    border-radius: 10px;
+    margin-top: 12px;              /* 给标题留位 */
+    padding: 12px 14px 12px;
+    font-size: 13px;
+}
+QGroupBox#card::title {
+    left: 12px; top: 6px;
+    color: #f2f5fa; font-size: 15px; font-weight: 600;
+    background: #1e2531; padding: 0 4px;   /* 与渐变顶面同色，标题不露边 */
+}
+/* 子组 = 卡内的内凹凹槽：上缘压暗 line-lo（内阴影），与卡片抬升方向相反形成「嵌入」。
+   同折中处理：去掉下缘受光高光 line-hi，只留上缘阴影。 */
+QGroupBox#subGroup {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #0d1016, stop:1 #14171e);
+    border: 1px solid #232936;
+    border-top: 1px solid #0a0c11;
+    border-radius: 8px;
+    margin-top: 10px;
+    padding: 8px;
+}
+QGroupBox#subGroup::title {
+    left: 8px; top: 5px;
+    color: #aab3c5; font-size: 12px; font-weight: 600;
+    background: #0d1016; padding: 0 4px;
+}
+QGroupBox:disabled::title { color: #667085; }
+
+/* ---------- 3. 顶部统计卡 ---------- */
+QFrame#statCard {
+    background: #161a22;
+    border: 1px solid #232936;
+    border-bottom: 1px solid #0a0c11;
+    border-radius: 10px;
+    min-width: 104px;
+    padding: 8px 12px;
+}
+QLabel#statTitle { color: #8b93a7; font-size: 11px; }
+QLabel#statValue { color: #f2f5fa; font-size: 18px; font-weight: 700; }
+QLabel#statSub   { color: #8b93a7; font-size: 11px; }
+
+/* ---------- 3b. 品质感 B 档组件（2026-12-16）---------- */
+/* eyebrow 分组小标题：大写字距 + brand 竖标（setLetterSpacing 在 Python 侧，QSS 无效）。
+   竖条单色 brand-soft，不用渐变/彩虹——颜色只表意不装饰，多色竖标是 slop。 */
+QLabel#eyebrow {
+    color: #97a5ff; font-size: 11px; font-weight: 600;
+    padding-left: 9px; border-left: 2px solid #97a5ff;
+}
+/* hero 卡：一屏的当前焦点卡（如「压缩目标」），W193 改为品牌环（mock 组1）。
+   这是「唯一焦点」的辅助标记，仍受「一屏只一个实心蓝 CTA」铁律约束。 */
+QGroupBox#card[hero="true"] {
+    border: 1px solid #8a9bff;
+}
+/* 卡内大数字指标卡（预计输出 / 节省 / 尺寸）：比卡片再凹一档，制造层次。 */
+QFrame#metric {
+    background: #0e141e; border: 1px solid #222d42;
+    border-radius: 8px; padding: 6px 10px;
+}
+QLabel#metricKey   { color: #7d93b3; font-size: 11px; font-weight: 600; }
+QLabel#metricValue { color: #f2f5fa; font-size: 18px; font-weight: 700; }
+QLabel#metricValue[accent="positive"] { color: #3fb950; }
+/* 输入框内单位小标签 PX / MB / KB：把单位做成「控件」而非旁挂 QLabel。 */
+QLabel#unit {
+    background: #141b28; border: 1px solid #283248; border-radius: 4px;
+    color: #7d93b3; font-size: 11px; font-weight: 600;
+    padding: 1px 6px;
+}
+
+/* accent 竖条：颜色只表达语义，不做装饰。原 brand/purple/success/orange 四色
+   彩虹已统一为中性——顶部指标条应当安静，让右侧工作区与主按钮成为视觉焦点。
+   竖条宽度保持 3px 不变（_GEOM_LOCK 的 min-width 补偿按 3px 算），只把颜色压成
+   #232936（近不可见），等效于「去掉彩条」。仅 [accent="positive"] 保留语义色，
+   待 Python 侧在「节省>0」时点亮。 */
+QFrame#statCard[accent="brand"],
+QFrame#statCard[accent="purple"],
+QFrame#statCard[accent="orange"],
+QFrame#statCard[accent="success"] { border-left: 3px solid #232936; }
+QFrame#statCard[accent="positive"] { border-left: 3px solid #3fb950; }
+
+/* ---------- 4. 投放区 / 空态 ---------- */
+QFrame#dropArea {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #0d1016, stop:1 #14171e);
+    border: 2px dashed #5a6478;
+    border-radius: 12px;
+    min-height: 104px;
+}
+QFrame#dropArea[hover="true"] {
+    border-color: #97a5ff;
+    background: #1a2246;
+}
+QFrame#emptyState { background: transparent; border: none; }
+QLabel#emptyTitle { color: #aab3c5; font-size: 13px; font-weight: 400; }
+QLabel#emptyHint  { color: #8b93a7; font-size: 11px; }
+
+/* 1.3.3 ②B：队列空态的预设磁贴（拖到磁贴 = 套用该预设并直接开跑） */
+QFrame#presetTile {
+    background: #14171e;
+    border: 1px solid #232936;
+    border-radius: 8px;
+}
+QFrame#presetTile:hover { border-color: #6b7689; background: #161a22; }
+QFrame#presetTile[hover="true"] {
+    border-color: #97a5ff;
+    background: #1a2246;
+}
+QLabel#presetTileTitle { color: #f2f5fa; font-size: 13px; font-weight: 600; }
+QLabel#presetTileDesc  { color: #8b93a7; font-size: 11px; }
+QLabel#presetTilesHint { color: #aab3c5; font-size: 12px; }
+
+/* ---------- 5. 按钮 ---------- */
+QPushButton {
+    background: #1a1f28;
+    border: 1px solid #5a6478;
+    border-radius: 6px;
+    min-height: 30px;
+    padding: 0 12px;
+    color: #dfe5ef;
+    font-size: 13px;
+}
+QPushButton:hover   { background: #232a36; border-color: #6b7689; }
+QPushButton:pressed { background: #0d1016; }
+QPushButton:focus-visible { border: 2px solid #8a9bff; }
+QPushButton:disabled {
+    background: #14171e; border-color: #232936; color: #667085;
+}
+/* 选中态（一键预设等可点选按钮）：高亮边 + 底色，不能只靠细微底色差别 */
+QPushButton:checked {
+    background: #1a2246; border-color: #97a5ff; color: #f2f5fa;
+    font-weight: 400;
+}
+
+QPushButton#primary {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #5566e0, stop:1 #4f5fd6);
+    border: 1px solid #4251c2;
+    border-top: 1px solid #5566e0;
+    border-bottom: 1px solid #4251c2;
+    color: #ffffff; font-weight: 600;
+    min-height: 30px; padding: 0 12px;
+}
+QPushButton#primary:hover   { background: #5566e0; }
+QPushButton#primary:pressed { background: #4251c2; }
+QPushButton#primary:disabled {
+    background: #14171e; border-color: #232936; color: #667085;
+}
+
+QPushButton#danger {
+    background: #da3633; border: 1px solid #da3633;
+    color: #ffffff; font-weight: 600;
+}
+QPushButton#danger:hover { background: #e5534b; border-color: #e5534b; }
+
+/* W105⑧a：全行唯一链接色；hover 下划线用透明底边着色（QSS 无 transition，
+   border-bottom 保证下划线一定渲染，text-decoration 若引擎支持则叠加） */
+QPushButton#link {
+    background: transparent; border: none;
+    border-bottom: 1px solid transparent;
+    color: #97a5ff; padding: 0 4px 1px; min-height: 20px;
+}
+QPushButton#link:hover {
+    border-bottom-color: #97a5ff; text-decoration: underline;
+}
+QPushButton#link:disabled { color: #667085; }
+
+/* 主 CTA：全窗口唯一的「实心大蓝按钮」——开始处理 / 导出。尺寸与配色双重加重，
+   使它在多个蓝色里仍是唯一焦点（普通 #primary 保持标准高度）。 */
+QPushButton#cta {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #5566e0, stop:1 #4251c2);
+    border: 1px solid #4251c2;
+    border-top: 1px solid #5566e0;
+    border-bottom: 1px solid #4251c2;
+    color: #ffffff; font-weight: 600;
+    min-height: 36px; padding: 0 16px; font-size: 15px;
+}
+QPushButton#cta:hover   { background: #5566e0; }
+QPushButton#cta:pressed { background: #4251c2; }
+QPushButton#cta:disabled {
+    background: #14171e; border-color: #232936; color: #667085;
+}
+
+/* 次级按钮：导航 / 快捷入口（如「查看 / 编辑」）。描边而非实心，不与主 CTA 抢焦点。 */
+QPushButton#secondary {
+    background: #1a1f28; border: 1px solid #5a6478;
+    color: #97a5ff; font-weight: 400;
+    min-height: 30px; padding: 0 12px;
+}
+QPushButton#secondary:hover   { background: #232a36; border-color: #6b7689; color: #f2f5fa; }
+QPushButton#secondary:pressed { background: #0d1016; }
+QPushButton#secondary:disabled { background: #14171e; border-color: #232936; color: #667085; }
+
+/* W105⑧d：ghost 次要按钮（向导「上一步」）——描边、透明底，不与实心 primary 抢焦点 */
+QPushButton#ghost {
+    background: transparent; border: 1px solid #5a6478;
+    color: #dfe5ef;
+}
+QPushButton#ghost:hover   { background: #232a36; border-color: #6b7689; }
+QPushButton#ghost:pressed { background: #0d1016; }
+QPushButton#ghost:disabled { border-color: #232936; color: #667085; }
+
+/* 分段按钮组（顶栏分段统一-2026-12-21 · 数值表⑥，用户 18:35 确认口径）
+   Qt 口径：QPushButton setCheckable + QButtonGroup 互斥，选中走 :checked 伪态；
+   槽底 QWidget#segTrack 只给背景色、禁 border 画框；不加 transition（#W143 瞬切）。
+   覆盖 2026-12-16「主色不作段填充」折中：分段选中态改回实心 #4f5fd6 白字，
+   以 12-21 界面设计统一稿为准（实心蓝仍归 #cta/#primary 主流程按钮）。 */
+QWidget#segTrack {
+    background: #0d1016;
+    border: none;
+    border-radius: 9px;
+}
+QPushButton[seg="true"] {
+    background: transparent;
+    border: none;
+    border-radius: 6px;
+    min-height: 28px;
+    padding: 0 14px;
+    color: #8b93a7;
+    font-weight: 400;
+    font-size: 13px;
+}
+QPushButton[seg="true"]:hover { background: #26306a; color: #dfe5ef; }
+QPushButton[seg="true"]:checked {
+    background: #4f5fd6;
+    color: #ffffff;
+    font-weight: 600;
+}
+QPushButton[seg="true"]:checked:hover {
+    background: #4f5fd6;
+    color: #ffffff;
+}
+QPushButton[seg="true"]:disabled { color: #667085; background: transparent; }
+
+/* 工具栏图标按钮（看图/编辑器） */
+QToolButton[toolbtn="true"] {
+    background: transparent; border: 1px solid transparent;
+    border-radius: 6px; min-width: 30px; min-height: 30px;
+    color: #aab3c5;
+}
+QToolButton[toolbtn="true"]:hover   { background: #1a1f28; border-color: #5a6478; color: #dfe5ef; }
+QToolButton[toolbtn="true"]:checked { background: #1a2246; border-color: #97a5ff; color: #f2f5fa; }
+QToolButton[toolbtn="true"]:disabled { color: #667085; }
+
+/* ---------- 6. 输入控件 ---------- */
+QLineEdit, QSpinBox, QDoubleSpinBox, QComboBox {
+    background: #0d1016;
+    border: 1px solid #5a6478;
+    border-radius: 6px;
+    min-height: 30px;
+    padding: 0 8px;
+    color: #dfe5ef;
+    selection-background-color: #4f5fd6;
+    selection-color: #ffffff;
+}
+QLineEdit:hover, QSpinBox:hover, QDoubleSpinBox:hover, QComboBox:hover { border-color: #6b7689; }
+QLineEdit:focus, QSpinBox:focus, QDoubleSpinBox:focus, QComboBox:focus { border: 2px solid #8a9bff; }
+QLineEdit:disabled, QSpinBox:disabled, QDoubleSpinBox:disabled, QComboBox:disabled {
+    color: #667085; border-color: #232936; background: #14171e;
+}
+QLineEdit[invalid="true"] { border: 2px solid #e5534b; }
+
+QComboBox::drop-down { width: 20px; border: none; }
+/* W174 §A P0：箭头改真 chevron 资源（border 三角在 Qt 子控件上会回退成黑方块） */
+QComboBox::down-arrow {
+    image: url(design/icons/chevron-down-dark.svg);
+    width: 12px; height: 12px;
+    margin-right: 8px;
+}
+QComboBox::down-arrow:disabled { image: url(design/icons/chevron-down-dark.svg); }
+QComboBox QAbstractItemView {
+    background: #171b23;
+    border: 1px solid #5a6478;
+    border-radius: 8px;
+    padding: 2px;
+    color: #dfe5ef;
+    outline: none;
+}
+QComboBox QAbstractItemView::item { min-height: 30px; padding: 0 8px; border-radius: 4px; }
+QComboBox QAbstractItemView::item:hover   { background: #1a1f28; }
+QComboBox QAbstractItemView::item:selected { background: #4f5fd6; color: #ffffff; }
+
+QSpinBox::up-button, QDoubleSpinBox::up-button,
+QSpinBox::down-button, QDoubleSpinBox::down-button {
+    background: #1a1f28; width: 16px; border: none;
+}
+QSpinBox::up-button:hover, QDoubleSpinBox::up-button:hover,
+QSpinBox::down-button:hover, QDoubleSpinBox::down-button:hover { background: #232a36; }
+QSpinBox::up-arrow, QDoubleSpinBox::up-arrow {
+    image: url(design/icons/chevron-up-dark.svg);
+    width: 10px; height: 10px;
+}
+QSpinBox::down-arrow, QDoubleSpinBox::down-arrow {
+    image: url(design/icons/chevron-down-dark.svg);
+    width: 10px; height: 10px;
+}
+
+/* 复选框：必须画出勾号 */
+QCheckBox { spacing: 6px; color: #dfe5ef; font-size: 13px; min-height: 24px; }
+QCheckBox::indicator {
+    width: 16px; height: 16px;
+    border-radius: 4px;
+    border: 1px solid #5a6478;
+    background: #0d1016;
+}
+QCheckBox::indicator:hover { border-color: #97a5ff; }
+QCheckBox::indicator:checked {
+    background: #4f5fd6; border: 1px solid #5566e0;
+    image: url(design/icons/check.svg);      /* tokens.check_icon() 生成的白色勾号 */
+}
+QCheckBox::indicator:disabled { background: #14171e; border-color: #232936; }
+QCheckBox::indicator:checked:disabled { background: #667085; border-color: #667085; }
+QCheckBox:disabled { color: #667085; }
+
+/* 滑杆（W157 ⑤ 滑杆去白底/正圆统一 · 悬浮条整改稿 §3「画掉 theme 里白描边」
+   + 用户 13:13 点名紧凑的间距规范同批整改）：手柄 16×16 实心主题色圆点、
+   border:none 去 2px 白描边、radius 8（=半宽，999px 会退化成直角方块）；
+   hover 放大到 18×18；未填充段补 add-page（缺了 Qt 会画成白底块）；
+   已填充段主题色、未填充段中性灰。 */
+QSlider { min-height: 24px; }
+QSlider::groove:horizontal {
+    height: 4px; border-radius: 2px; background: #1a1f28;
+    border: 1px solid #5a6478;
+}
+QSlider::sub-page:horizontal { background: #4f5fd6; border-radius: 2px; border: none; }
+QSlider::add-page:horizontal {
+    background: transparent; border-radius: 2px; border: none;
+}
+QSlider::handle:horizontal {
+    width: 16px; height: 16px; margin: -6px 0;
+    border-radius: 8px;
+    background: #4f5fd6; border: none;
+}
+QSlider::handle:horizontal:hover {
+    width: 18px; height: 18px; margin: -7px 0;
+    border-radius: 9px;
+    background: #5566e0; border: none;
+}
+QSlider::handle:horizontal:pressed { background: #4251c2; }
+/* W174：伪态必须写在子控件之后（`::sub-page:horizontal:disabled`）——
+   写成 `QSlider:disabled::sub-page` 会被 Qt 当无效选择器整条匹配，把整条槽涂成禁用灰。 */
+QSlider::sub-page:horizontal:disabled { background: #667085; border-radius: 2px; }
+QSlider::handle:horizontal:disabled { background: #667085; border: none; }
+
+/* ---------- 7. 表格 / 列表 ---------- */
+QTableWidget, QTreeView, QListWidget {
+    background: #12151b;
+    alternate-background-color: #161a22;
+    border: 1px solid #232936;
+    border-radius: 10px;
+    gridline-color: #1e232c;
+    color: #dfe5ef;
+    font-size: 13px;
+    outline: none;
+}
+QTableWidget::item, QTreeView::item, QListWidget::item {
+    min-height: 30px; padding: 0 6px;
+}
+QTableWidget::item:selected, QTreeView::item:selected, QListWidget::item:selected {
+    background: #26306a; color: #f2f5fa;
+    border-left: 2px solid #97a5ff;
+    /* note②：列宽按未选中内容算，选中多出的 2px 边框会吃掉文本宽（选中行反被
+       截断）。左边距减 2px（6px 6px → 4px）把边框补回来，两态文本区相等。 */
+    padding-left: 4px;
+}
+HeaderView { background: #161a22; color: #aab3c5; font-size: 12px; font-weight: 600; }
+QHeaderView::section {
+    background: #161a22; color: #aab3c5;
+    font-size: 12px; font-weight: 600;
+    padding: 6px 8px; border: none;
+    border-bottom: 1px solid #232936;
+}
+QHeaderView::section:first { border-top-left-radius: 10px; }
+QHeaderView::section:last  { border-top-right-radius: 10px; }
+
+/* 状态胶囊（表格单元格内用 QLabel 承载） */
+QLabel[chip="wait"]  { background: #1a1f28;  color: #aab3c5;         border-radius: 999px; padding: 2px 6px; font-size: 11px; font-weight: 600; }
+QLabel[chip="run"]   { background: #161f3d; color: #a9c8ff; border-radius: 999px; padding: 2px 6px; font-size: 11px; font-weight: 600; }
+QLabel[chip="ok"]    { background: #10281a;  color: #7ee89a;   border-radius: 999px; padding: 2px 6px; font-size: 11px; font-weight: 600; }
+QLabel[chip="warn"]  { background: #3d2b00; color: #ffd76a; border-radius: 999px; padding: 2px 6px; font-size: 11px; font-weight: 600; }
+QLabel[chip="error"] { background: #3a1416; color: #ffb3b0;  border-radius: 999px; padding: 2px 6px; font-size: 11px; font-weight: 600; }
+
+/* 1.3.3 ③：批跑完的「完成摘要条」——结论 + 三个动作 */
+QFrame#summaryBar {
+    background: #161a22;
+    border: 1px solid #232936;
+    border-left: 3px solid #97a5ff;
+    border-radius: 8px;
+}
+QLabel#summaryText { color: #aab3c5; font-size: 13px; }
+
+/* 提示条 */
+QFrame[notice="info"]  { background: #161f3d; border-left: 3px solid #6ea8ff;    border-radius: 6px; padding: 6px 8px; }
+QFrame[notice="warn"]  { background: #3d2b00; border-left: 3px solid #d29922; border-radius: 6px; padding: 6px 8px; }
+QFrame[notice="error"] { background: #3a1416;  border-left: 3px solid #da3633;  border-radius: 6px; padding: 6px 8px; }
+QFrame[notice] QLabel  { color: #dfe5ef; font-size: 12px; background: transparent; border: none; }
+
+/* Toast */
+QFrame#toast {
+    background: #171b23; border: 1px solid #5a6478;
+    border-radius: 8px; padding: 8px 12px;
+}
+QLabel#toastText { color: #dfe5ef; font-size: 13px; }
+
+/* ---------- 8. 进度 ---------- */
+QProgressBar {
+    background: #0d1016;
+    border: 1px solid #5a6478;
+    border-radius: 8px;
+    min-height: 22px;
+    color: #f2f5fa;
+    font-size: 12px; font-weight: 600;
+}
+QProgressBar::chunk {
+    border-radius: 8px;
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #4f5fd6, stop:1 #97a5ff);
+}
+/* 注意：不要写 QProgressBar:indeterminate::chunk —— 实测 Qt 6.8 上只要存在
+   这条规则，正常 range(0,100)/value(0) 的进度条也会被整条涂成 #97a5ff
+   （复现见 review\w29 最小实验：仅 base+ind 即全宽蓝）。本应用不使用
+   indeterminate 模式，删去该规则；0% 时应露出 #0d1016 轨道。 */
+QLabel#stageLabel { color: #aab3c5; font-size: 12px; }
+
+/* ---------- 9. 容器 / 滚动 / 分隔 ---------- */
+QWidget#sideInner { background: transparent; }
+QWidget#toolbar   { background: #14171e; border-bottom: 1px solid #232936; }
+QWidget#statusbar { background: #161a22; border-top: 1px solid #232936; }
+QLabel#statusText { color: #8b93a7; font-size: 11px; }
+QFrame#vline, QFrame#hline { background: #232936; border: none; }
+
+/* QScrollArea 的 viewport 是它的直接子 QWidget，不会被 QScrollArea{background} 命中，
+   默认按 palette Base 涂白 → ②设置页（包在滚动区里）整片变浅色的根因。显式把
+   viewport 与内容容器设透明，透出窗口深色底。（2026-12-16 修复） */
+QScrollArea { background: transparent; border: none; }
+QScrollArea > QWidget { background: transparent; }
+QScrollArea > QWidget > QWidget { background: transparent; }
+QScrollBar:vertical {
+    background: #0b0e15; width: 10px; margin: 0;
+}
+QScrollBar::handle:vertical {
+    background: #232a36; border-radius: 999px; min-height: 32px;
+}
+QScrollBar::handle:vertical:hover { background: #6b7689; }
+QScrollBar:horizontal {
+    background: #0b0e15; height: 10px; margin: 0;
+}
+QScrollBar::handle:horizontal {
+    background: #232a36; border-radius: 999px; min-width: 32px;
+}
+QScrollBar::handle:horizontal:hover { background: #6b7689; }
+QScrollBar::add-line, QScrollBar::sub-line { width: 0; height: 0; background: none; }
+QScrollBar::add-page, QScrollBar::sub-page { background: none; }
+
+QSplitter::handle { background: #14171e; }
+QSplitter::handle:hover { background: #97a5ff; }
+QSplitter::handle:horizontal { width: 6px; }
+QSplitter::handle:vertical { height: 6px; }
+
+/* ---------- 10. 看图 / 编辑画布 ---------- */
+QFrame#canvas       { background: #0b0d12; border: 1px solid #232936; border-radius: 8px; }
+QFrame#filmstrip    { background: #14171e; border-top: 1px solid #232936; }
+QLabel#thumb        { background: #0d1016; border: 1px solid #232936; border-radius: 6px; }
+QLabel#thumb[current="true"] { border: 2px solid #97a5ff; }
+QFrame#cropPreview  { background: #0d1016; border: 1px solid #232936; border-radius: 8px; }
+QLabel#zoomBadge    { background: #171b23; color: #aab3c5; border-radius: 6px; padding: 2px 6px; font-size: 11px; }
+
+/* ---------- 11. 步骤条（W71 批1 向导骨架） ---------- */
+/* state 属性由 app.py _goto_page 驱动：current=当前步 accent 描边、
+   done=完成步绿 ✓（配色沿用 ok 胶囊令牌）、todo=未到步置灰。 */
+QLabel#stepBadge {
+    background: #161a22; border: 1px solid #232936;
+    border-radius: 999px;
+    padding: 3px 8px;
+    color: #8b93a7; font-size: 12px; font-weight: 600;
+}
+QLabel#stepBadge[state="current"] {
+    background: #1a2246; border: 1px solid #97a5ff;
+    color: #f2f5fa;
+}
+QLabel#stepBadge[state="done"] {
+    background: #10281a; border: 1px solid #10281a;
+    color: #7ee89a;
+}
+QFrame#stepConn { background: #232936; border: none; }
+/* W193 批量页步骤条：带 ✓ / 当前实心 / 连接线的进度条（_goto_page 驱动 state） */
+QFrame#stepItem {
+    background: transparent; border: 1px solid transparent;
+    border-radius: 999px;
+}
+QFrame#stepItem[state="current"] {
+    background: #14171e; border: 1px solid #232936;
+}
+QLabel#stepDot {
+    background: #161a22; border: 1px solid #232936;
+    border-radius: 999px;
+    color: #aab3c5; font-size: 11px; font-weight: 700;
+}
+QLabel#stepDot[state="current"] {
+    background: #4f5fd6; border-color: #4f5fd6; color: #ffffff;
+}
+QLabel#stepDot[state="done"] {
+    background: #1f883d; border-color: #1f883d; color: #ffffff;
+}
+QLabel#stepText {
+    color: #8b93a7; font-size: 13px; background: transparent;
+}
+QLabel#stepText[state="current"] {
+    color: #f2f5fa; font-weight: 600;
+}
+QLabel#stepText[state="done"] { color: #aab3c5; }
+QFrame#stepConn[state="done"] { background: #1f883d; }
+
+/* ---------- 11b. W193 批量页：快速预设 chips / 队列 / 更多格式 ---------- */
+QPushButton[chip="preset"] {
+    background: #161a22; border: 1px solid #232936;
+    border-radius: 8px; text-align: left; padding: 0;
+    min-height: 60px; max-height: 60px;
+}
+QPushButton[chip="preset"]:hover {
+    background: #232a36; border-color: #6b7689;
+}
+QPushButton[chip="preset"]:checked {
+    background: #26306a; border: 1px solid #4f5fd6;
+}
+QLabel#chipTitle {
+    color: #f2f5fa; font-size: 13px; font-weight: 600;
+    background: transparent;
+}
+QLabel#chipDesc {
+    color: #8b93a7; font-size: 11px; background: transparent;
+}
+QListWidget#setupQueue { background: transparent; border: none; outline: 0; }
+QListWidget#setupQueue::item {
+    background: transparent; border: none; padding: 0;
+}
+QFrame#setupQueueRow {
+    background: #14171e; border: 1px solid #232936; border-radius: 8px;
+}
+QFrame#setupQueueRow:hover {
+    background: #232a36; border-color: #6b7689;
+}
+QLabel#sqName {
+    color: #f2f5fa; font-size: 13px; font-weight: 400;
+    background: transparent;
+}
+QLabel#sqMeta {
+    color: #8b93a7; font-size: 11px; background: transparent;
+}
+QToolButton#fmtMore {
+    background: #161a22; border: 1px solid #232936; border-radius: 6px;
+    color: #aab3c5; font-size: 12px; padding: 0 8px; min-height: 30px;
+}
+QToolButton#fmtMore:hover {
+    background: #232a36; border-color: #6b7689; color: #f2f5fa;
+}
+
+/* ---------- 12. 步骤②左导航（W71 批2a，清单2.1；Chief 裁定①两行形态） ---------- */
+/* self.nav = QListWidget(objectName stepNav)：图标 + 人话名 + 一行副标，
+   选中态由 app.py _build_page_setup 的 currentRowChanged 驱动切页。 */
+QListWidget#stepNav {
+    background: #161a22; border: 1px solid #232936;
+    border-radius: 8px;
+    padding: 4px;
+    outline: 0;
+}
+QListWidget#stepNav::item {
+    padding: 6px 8px;
+    border-radius: 6px;
+    border: 1px solid transparent;
+    color: #aab3c5; font-size: 12px;
+}
+QListWidget#stepNav::item:hover { background: #232a36; }
+QListWidget#stepNav::item:selected {
+    background: #1a2246; border: 1px solid #97a5ff;
+    color: #f2f5fa; font-weight: 600;
+}
+
+/* ---- W107⑨ 菜单：两套主题都要有底/字规则（全局 QWidget color 会把菜单
+   字上成主题字色，无背景规则时 Qt 用默认深底 → 深底深字看不清） ---- */
+QMenu {
+    background: #171b23; color: #dfe5ef;
+    border: 1px solid #232936; border-radius: 8px; padding: 4px;
+}
+QMenu::item { padding: 6px 20px; background: transparent; color: #dfe5ef; border-radius: 4px; }
+QMenu::item:selected { background: #26306a; color: #f2f5fa; }
+QMenu::item:disabled { color: #667085; }
+QMenu::separator { height: 1px; background: #0a0c11; margin: 4px 10px; }
+
+/* ---------- 13. W197/W199 编辑页 shell：工具列 / 属性白卡 / 分组底栏 ---------- */
+QListWidget#toolList {
+    background: #14171e; border: none; outline: 0;
+    padding: 8px 8px;
+}
+QListWidget#toolList::item {
+    color: #aab3c5; font-size: 13px; font-weight: 400;
+    border-radius: 8px; padding: 0 10px; min-height: 36px;
+}
+QListWidget#toolList::item:hover { background: #161a22; color: #dfe5ef; }
+QListWidget#toolList::item:selected {
+    background: #1a2246; color: #97a5ff;
+    font-weight: 600;
+}
+QFrame#propsRoot { background: #14171e; border-left: 1px solid #232936; }
+QFrame#groupCard {
+    background: #14171e; border: 1px solid #232936; border-radius: 12px;
+}
+QLabel#panelGroup { padding-top: 4px; }
+QPushButton[seg="true"][compact="true"] { padding: 0 4px; }
+QPushButton#editBtn {
+    /* W255：底栏「对比原图 / 撤销 / 重做」原来 28+2=30 高，与右侧 34 高的
+       取消/另存为/完成 同排不同命（各自垂直居中 → 中线差 2px）。统一内容高
+       32+2=34，整排底栏钮同一水平线。 */
+    background: transparent; border: 1px solid #232936; border-radius: 8px;
+    min-height: 32px; max-height: 32px; padding: 0 10px;
+    color: #aab3c5; font-size: 12px;
+}
+QPushButton#editBtn:hover { background: #161a22; border-color: #6b7689; color: #dfe5ef; }
+QPushButton#editBtn:pressed { background: #232a36; }
+QPushButton#editBtn:checked {
+    background: #1a2246; border-color: #97a5ff; color: #97a5ff;
+}
+QPushButton#editBtn:disabled { color: #667085; border-color: #232936; }
+QPushButton#editBtn:focus-visible { border: 2px solid #8a9bff; }
+QPushButton#rotBtn {
+    background: transparent; border: 1px solid #232936; border-radius: 8px;
+    min-height: 30px; max-height: 30px; padding: 0 8px;
+    color: #aab3c5; font-size: 13px;
+}
+QPushButton#rotBtn:hover { background: #161a22; border-color: #6b7689; color: #dfe5ef; }
+QPushButton#rotBtn:pressed { background: #232a36; }
+QPushButton#rotBtn:checked {
+    background: #1a2246; border-color: #97a5ff; color: #97a5ff;
+}
+QPushButton#rotBtn:focus-visible { border: 2px solid #8a9bff; }
+QLabel#barInfo { color: #8b93a7; font-size: 12px; background: transparent; border: none; }
+QFrame#barSep { background: #232936; border: none; }
+QLineEdit#capsule {
+    background: #1a1f28; border: 1px solid transparent; border-radius: 6px;
+    min-height: 28px; max-height: 28px; padding: 0 6px; color: #dfe5ef;
+}
+QLineEdit#capsule:hover { border-color: #6b7689; }
+QLineEdit#capsule:focus { background: #14171e; border: 2px solid #8a9bff; }
+QPushButton[switch="true"] {
+    background: #1a1f28; border: 1px solid #5a6478; border-radius: 11px;
+    min-width: 36px; max-width: 36px; min-height: 20px; max-height: 20px;
+    padding: 0;
+}
+QPushButton[switch="true"]:hover { border-color: #6b7689; }
+QPushButton[switch="true"]:checked { background: #4f5fd6; border-color: #4f5fd6; }
+QPushButton[switch="true"]:focus-visible { border: 2px solid #8a9bff; }

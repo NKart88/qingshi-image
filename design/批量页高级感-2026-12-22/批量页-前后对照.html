@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><title>批量页 前后对照</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#dfe3ea;font:14px/1.5 "Segoe UI","Microsoft YaHei",system-ui,sans-serif;padding:24px;color:#242a35}
+  h1{font-size:18px;margin-bottom:4px}
+  .sub{font-size:13px;color:#6b7488;margin-bottom:18px}
+  .pair{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:26px}
+  .col{background:#fff;border-radius:14px;padding:14px;box-shadow:0 2px 6px rgba(16,24,40,.06),0 12px 28px rgba(16,24,40,.12)}
+  .col h2{font-size:14px;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+  .tag{font-size:11px;padding:2px 9px;border-radius:999px;font-weight:600}
+  .before .tag{background:#fff4d6;color:#9a6700} .after .tag{background:#eef0fd;color:#3a48c2}
+  .col img{width:100%;border-radius:8px;border:1px solid #e3e6ec;display:block}
+  .cap{font-size:12px;color:#6b7488;margin-top:10px;line-height:1.7}
+  .cap b{color:#3a48c2}
+  .list{font-size:12px;color:#4f5869;margin-top:8px;padding-left:18px;line-height:1.9}
+</style></head><body>
+  <h1>批量处理页 · 前后对照（#W177 P0）</h1>
+  <div class="sub">基准线 = design\wireframes\设置页-高级感-mock-2026-12-18.html；新稿只比它好、不比它素。令牌取自 tokens_light.py / DESIGN.md。</div>
+
+  <div class="pair">
+    <div class="col before"><h2>现状（1.4.0 实拍）<span class="tag">Before</span></h2>
+      <img src="file:///C:/Users/82389/Documents/deepseek-harness/default-workspace/image-tool/site_assets/14-批量-浅色.png">
+      <div class="cap">素白平铺、步骤条是纯文字 tab、预设卡沉到底部无主次、拖放区过大空旷、底栏动作挤在一起。</div></div>
+    <div class="col after"><h2>新方案（浅色）<span class="tag">After</span></h2>
+      <img src="file:///C:/Users/82389/Documents/deepseek-harness/default-workspace/image-tool/design/批量页高级感-2026-12-22/批量页-浅色.png">
+      <div class="cap">承接高级感基准线并补全整页。</div>
+      <ul class="list">
+        <li>步骤条 → <b>带✓完成/当前实心/连接线的进度条</b></li>
+        <li>文件队列 → <b>缩略图 + 节省%状态胶囊</b></li>
+        <li>压缩输出卡 → <b>hero 品牌环 + 分段格式 + 渐变滑杆 + 等宽数值</b></li>
+        <li>预设 → <b>可选 chip（图标 + 选中 brand 环）</b></li>
+        <li>主 CTA「开始处理」→ <b>渐变实心 + 柔影</b>，全页仅此一处实心</li>
+        <li>底栏 → 动作分组、间距令牌化</li>
+      </ul></div>
+  </div>
+
+  <div class="pair">
+    <div class="col before"><h2>现状（深色）<span class="tag">Before</span></h2>
+      <img src="file:///C:/Users/82389/Documents/deepseek-harness/default-workspace/image-tool/site_assets/14-批量-深色.png"></div>
+    <div class="col after"><h2>新方案（深色）<span class="tag">After</span></h2>
+      <img src="file:///C:/Users/82389/Documents/deepseek-harness/default-workspace/image-tool/design/批量页高级感-2026-12-22/批量页-深色.png"></div>
+  </div>
+</body></html>

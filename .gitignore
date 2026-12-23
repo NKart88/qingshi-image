@@ -1,0 +1,34 @@
+# 构建与打包产物（本地历史 10.3GB 的主因）——永不入库
+dist*/
+build*/
+backup/
+work_*/
+*.zip
+*.tar
+*.7z
+*.exe
+
+# 测试与取证工作区（脚本/日志/表格保留，见下段）
+_test/
+_test_gui/
+_shot/
+_w*/
+pi_test/
+site_assets/
+review_/
+.agents/
+__pycache__/
+*.pyc
+
+# review 内大取证图/压缩包/冻结探针产物/大夹具（.py .ps1 .md .csv .log 保留）
+review/_probe_dist/
+*.pyz
+*.jxl
+review/**/*.png
+review/**/*.jpg
+review/**/*.jpeg
+review/**/*.gif
+review/**/*.webp
+_shot*.png
+_icon_preview.png
+_tmp_*.log

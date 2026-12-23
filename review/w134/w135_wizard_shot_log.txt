@@ -1,0 +1,12 @@
+== W135 向导勾选页截图 v6（继承环境，不重定向 TEMP）==
+SETUP= C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_w124\NkartSetup.exe
+用户实例目录（保护，不触碰）: appdata\local\programs\nkartimageeditor
+HKCU\Software\Classes 快照(前) 条目数: 30189
+隐藏桌面句柄: 576
+安装器 pid=32892 cmdline="C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_w124\NkartSetup.exe" /LOG="C:\Users\82389\.dsh\bot\workspace\w135_inno_tmp\setup.log" cwd=C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_w124
+t= 0.00s 主进程退出 退出码=3221225794 (0xC0000142)
+未找到向导窗口；隐藏桌面窗口数=0
+setup.log: 不存在
+!! 拒绝 kill 非安装器进程 pid=32892 img=
+HKCU\Software\Classes 快照(后) 条目数: 30189 增量: 0
+残留安装器进程: []

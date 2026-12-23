@@ -1,0 +1,15 @@
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+[w197-裁剪-无选区-浅.png] 1820x1024 63475 bytes OK
+[w197-裁剪-有选区-浅.png] 1820x1024 67736 bytes OK
+[w197-旋转-浅.png] 1820x1024 64802 bytes OK
+[W197-浅] 裁剪(分段/胶囊/主CTA启用)+旋转 面板 OK
+[w197-裁剪-无选区-深.png] 1820x1024 64539 bytes OK
+[w197-裁剪-有选区-深.png] 1820x1024 68394 bytes OK
+[w197-旋转-深.png] 1820x1024 65728 bytes OK
+[W197-深] 裁剪(分段/胶囊/主CTA启用)+旋转 面板 OK
+W197SHOTS PASS (6/6)

@@ -1,0 +1,547 @@
+Inno Setup 6 Command-Line Compiler
+Copyright (C) 1997-2026 Jordan Russell. All rights reserved.
+Portions Copyright (C) 2000-2026 Martijn Laan. All rights reserved.
+Portions Copyright (C) 2001-2004 Alex Yackimoff. All rights reserved.
+https://www.innosetup.com
+
+Compiler engine version: Inno Setup 6.7.3
+Non-commercial use only
+
+Preprocessing
+   Reading file: C:\Users\82389\AppData\Local\Programs\Inno Setup 6\ISPPBuiltins.iss
+Parsing [Setup] section, line 50
+Parsing [Setup] section, line 51
+Parsing [Setup] section, line 52
+Parsing [Setup] section, line 53
+Parsing [Setup] section, line 55
+Parsing [Setup] section, line 56
+Parsing [Setup] section, line 57
+Parsing [Setup] section, line 59
+Parsing [Setup] section, line 60
+Parsing [Setup] section, line 61
+Parsing [Setup] section, line 62
+Parsing [Setup] section, line 63
+Parsing [Setup] section, line 64
+Parsing [Setup] section, line 65
+Parsing [Setup] section, line 66
+Parsing [Setup] section, line 67
+Parsing [Setup] section, line 68
+Parsing [Setup] section, line 69
+Parsing [Setup] section, line 70
+Parsing [Setup] section, line 71
+Parsing [Setup] section, line 72
+Parsing [Setup] section, line 73
+Parsing [Setup] section, line 74
+Parsing [Setup] section, line 75
+Parsing [Setup] section, line 76
+Parsing [Setup] section, line 78
+Parsing [Setup] section, line 79
+Reading file (WizardImageFile)
+Reading file (WizardSmallImageFile)
+Preparing Setup program executable
+   Verification successful
+   Updating icons (Setup.e32)
+   Updating version info (Setup.e32)
+Determining language code pages
+Parsing [Languages] section, line 82
+   Reading file: C:\Users\82389\AppData\Local\Programs\Inno Setup 6\Default.isl
+   Messages in script file
+Reading default messages from Default.isl
+Parsing [Languages] section, line 82
+   Reading file: C:\Users\82389\AppData\Local\Programs\Inno Setup 6\Default.isl
+Parsing [LangOptions], [Messages], and [CustomMessages] sections
+   Messages in script file
+Reading [Code] section
+Parsing [Tasks] section, line 85
+Parsing [Tasks] section, line 89
+Parsing [Tasks] section, line 91
+Parsing [Tasks] section, line 92
+Parsing [Tasks] section, line 93
+Parsing [Tasks] section, line 94
+Parsing [Tasks] section, line 95
+Parsing [Tasks] section, line 96
+Parsing [Tasks] section, line 98
+Parsing [Tasks] section, line 99
+Parsing [Tasks] section, line 100
+Parsing [Tasks] section, line 101
+Parsing [Tasks] section, line 102
+Parsing [Tasks] section, line 103
+Parsing [Tasks] section, line 104
+Parsing [Tasks] section, line 105
+Parsing [Tasks] section, line 106
+Parsing [Tasks] section, line 107
+Parsing [Tasks] section, line 108
+Parsing [Icons] section, line 126
+Parsing [Icons] section, line 127
+Parsing [Icons] section, line 128
+Parsing [Registry] section, line 141
+Parsing [Registry] section, line 142
+Parsing [Registry] section, line 143
+Parsing [Registry] section, line 144
+Parsing [Registry] section, line 146
+Parsing [Registry] section, line 147
+Parsing [Registry] section, line 148
+Parsing [Registry] section, line 149
+Parsing [Registry] section, line 151
+Parsing [Registry] section, line 152
+Parsing [Registry] section, line 153
+Parsing [Registry] section, line 154
+Parsing [Registry] section, line 156
+Parsing [Registry] section, line 157
+Parsing [Registry] section, line 158
+Parsing [Registry] section, line 159
+Parsing [Registry] section, line 161
+Parsing [Registry] section, line 162
+Parsing [Registry] section, line 163
+Parsing [Registry] section, line 164
+Parsing [Registry] section, line 166
+Parsing [Registry] section, line 167
+Parsing [Registry] section, line 168
+Parsing [Registry] section, line 169
+Parsing [Registry] section, line 171
+Parsing [Registry] section, line 172
+Parsing [Registry] section, line 173
+Parsing [Registry] section, line 174
+Parsing [Registry] section, line 176
+Parsing [Registry] section, line 177
+Parsing [Registry] section, line 178
+Parsing [Registry] section, line 179
+Parsing [Registry] section, line 181
+Parsing [Registry] section, line 182
+Parsing [Registry] section, line 183
+Parsing [Registry] section, line 184
+Parsing [Registry] section, line 186
+Parsing [Registry] section, line 187
+Parsing [Registry] section, line 188
+Parsing [Registry] section, line 189
+Parsing [Registry] section, line 191
+Parsing [Registry] section, line 192
+Parsing [Registry] section, line 193
+Parsing [Registry] section, line 194
+Parsing [Registry] section, line 196
+Parsing [Registry] section, line 197
+Parsing [Registry] section, line 198
+Parsing [Registry] section, line 199
+Parsing [Registry] section, line 201
+Parsing [Registry] section, line 202
+Parsing [Registry] section, line 203
+Parsing [Registry] section, line 204
+Parsing [Registry] section, line 206
+Parsing [Registry] section, line 207
+Parsing [Registry] section, line 208
+Parsing [Registry] section, line 209
+Parsing [Registry] section, line 211
+Parsing [Registry] section, line 212
+Parsing [Registry] section, line 213
+Parsing [Registry] section, line 214
+Parsing [Registry] section, line 216
+Parsing [Registry] section, line 217
+Parsing [Registry] section, line 218
+Parsing [Registry] section, line 219
+Parsing [Registry] section, line 221
+Parsing [Registry] section, line 222
+Parsing [Registry] section, line 223
+Parsing [Registry] section, line 224
+Parsing [Registry] section, line 227
+Parsing [Registry] section, line 228
+Parsing [Registry] section, line 230
+Parsing [Registry] section, line 231
+Parsing [Registry] section, line 232
+Parsing [Registry] section, line 233
+Parsing [Registry] section, line 234
+Parsing [Registry] section, line 235
+Parsing [Registry] section, line 236
+Parsing [Registry] section, line 237
+Parsing [Registry] section, line 238
+Parsing [Registry] section, line 239
+Parsing [Registry] section, line 240
+Parsing [Registry] section, line 241
+Parsing [Registry] section, line 242
+Parsing [Registry] section, line 243
+Parsing [Registry] section, line 244
+Parsing [Registry] section, line 245
+Parsing [Registry] section, line 246
+Parsing [InstallDelete] section, line 116
+Parsing [InstallDelete] section, line 117
+Parsing [InstallDelete] section, line 118
+Parsing [InstallDelete] section, line 119
+Parsing [InstallDelete] section, line 120
+Parsing [UninstallDelete] section, line 296
+Parsing [UninstallDelete] section, line 297
+Parsing [Run] section, line 249
+Parsing [UninstallRun] section, line 257
+Parsing [UninstallRun] section, line 258
+Parsing [UninstallRun] section, line 259
+Parsing [UninstallRun] section, line 260
+Parsing [UninstallRun] section, line 261
+Parsing [UninstallRun] section, line 262
+Parsing [UninstallRun] section, line 263
+Parsing [UninstallRun] section, line 264
+Parsing [UninstallRun] section, line 265
+Parsing [UninstallRun] section, line 266
+Parsing [UninstallRun] section, line 267
+Parsing [UninstallRun] section, line 268
+Parsing [UninstallRun] section, line 269
+Parsing [UninstallRun] section, line 270
+Parsing [UninstallRun] section, line 271
+Parsing [UninstallRun] section, line 272
+Parsing [UninstallRun] section, line 273
+Parsing [UninstallRun] section, line 274
+Parsing [UninstallRun] section, line 275
+Parsing [UninstallRun] section, line 276
+Parsing [UninstallRun] section, line 277
+Parsing [UninstallRun] section, line 278
+Parsing [UninstallRun] section, line 279
+Parsing [UninstallRun] section, line 280
+Parsing [UninstallRun] section, line 281
+Parsing [UninstallRun] section, line 282
+Parsing [UninstallRun] section, line 283
+Parsing [UninstallRun] section, line 284
+Parsing [UninstallRun] section, line 285
+Parsing [UninstallRun] section, line 286
+Parsing [UninstallRun] section, line 287
+Parsing [UninstallRun] section, line 288
+Parsing [UninstallRun] section, line 289
+Parsing [UninstallRun] section, line 290
+Parsing [UninstallRun] section, line 291
+Parsing [UninstallRun] section, line 292
+Parsing [Files] section, line 112
+Creating setup files
+   Verification successful
+   Updating icons (Setup.exe)
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\QingshiImage.exe
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\README.txt
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-core-console-l1-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-core-datetime-l1-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-core-debug-l1-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-core-errorhandling-l1-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-core-file-l1-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-core-file-l1-2-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-core-file-l2-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-core-handle-l1-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-core-heap-l1-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-core-interlocked-l1-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-core-libraryloader-l1-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-core-localization-l1-2-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-core-memory-l1-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-core-namedpipe-l1-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-core-processenvironment-l1-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-core-processthreads-l1-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-core-processthreads-l1-1-1.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-core-profile-l1-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-core-rtlsupport-l1-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-core-string-l1-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-core-synch-l1-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-core-synch-l1-2-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-core-sysinfo-l1-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-core-timezone-l1-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-core-util-l1-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-crt-conio-l1-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-crt-convert-l1-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-crt-environment-l1-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-crt-filesystem-l1-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-crt-heap-l1-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-crt-locale-l1-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-crt-math-l1-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-crt-private-l1-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-crt-process-l1-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-crt-runtime-l1-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-crt-stdio-l1-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-crt-string-l1-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-crt-time-l1-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\api-ms-win-crt-utility-l1-1-0.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\base_library.zip
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\icon.ico
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\libcrypto-3.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\libffi-8.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\libssl-3.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\logo.png
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\msvcp140.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\pyexpat.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\python3.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\python314.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\README.txt
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\select.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\ucrtbase.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\unicodedata.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\vcruntime140.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\vcruntime140_1.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\_asyncio.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\_bz2.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\_ctypes.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\_decimal.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\_elementtree.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\_hashlib.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\_lzma.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\_multiprocessing.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\_overlapped.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\_queue.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\_socket.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\_ssl.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\_wmi.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\_zstd.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\assets\brand\lockup-v-dark.png
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\assets\brand\lockup-v-light.png
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\assets\brand\nkart-lockup-b.png
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\assets\brand\nkart-logo-128.png
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\assets\brand\nkart-logo-256.png
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\assets\brand\nkart-logo-512.png
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\assets\brand\nkart-logo.svg
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\assets\brand\nkart-nk-dark.png
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\assets\brand\nkart-nk-white.png
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\assets\brand\nkart.ico
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\charset_normalizer\cd.cp314-win_amd64.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\charset_normalizer\md.cp314-win_amd64.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\cv2\config-3.py
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\cv2\config.py
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\cv2\cv2.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\cv2\load_config_py3.py
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\cv2\opencv_videoio_ffmpeg510_64.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\cv2\version.py
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\cv2\__init__.py
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\cv2\data\__init__.py
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\cv2\mat_wrapper\__init__.py
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\cv2\misc\version.py
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\cv2\misc\__init__.py
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\cv2\typing\__init__.py
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\cv2\utils\__init__.py
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\design\theme.generated.qss
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\design\theme.qss
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\design\theme_light.generated.qss
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\design\theme_light.qss
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\design\icons\check.svg
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\design\icons\check_2x.svg
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\design\icons\chevron-down-dark.svg
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\design\icons\chevron-down-light.svg
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\design\icons\chevron-up-dark.svg
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\design\icons\chevron-up-light.svg
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy\fft\_pocketfft_umath.cp314-win_amd64.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy\linalg\_umath_linalg.cp314-win_amd64.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy\random\bit_generator.cp314-win_amd64.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy\random\mtrand.cp314-win_amd64.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy\random\_bounded_integers.cp314-win_amd64.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy\random\_common.cp314-win_amd64.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy\random\_generator.cp314-win_amd64.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy\random\_mt19937.cp314-win_amd64.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy\random\_pcg64.cp314-win_amd64.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy\random\_philox.cp314-win_amd64.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy\random\_sfc64.cp314-win_amd64.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy\_core\_multiarray_tests.cp314-win_amd64.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy\_core\_multiarray_umath.cp314-win_amd64.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy-2.5.1.dist-info\DELVEWHEEL
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy-2.5.1.dist-info\entry_points.txt
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy-2.5.1.dist-info\INSTALLER
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy-2.5.1.dist-info\METADATA
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy-2.5.1.dist-info\RECORD
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy-2.5.1.dist-info\REQUESTED
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy-2.5.1.dist-info\WHEEL
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy-2.5.1.dist-info\licenses\LICENSE.txt
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy-2.5.1.dist-info\licenses\numpy\fft\pocketfft\LICENSE.md
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy-2.5.1.dist-info\licenses\numpy\linalg\lapack_lite\LICENSE.txt
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy-2.5.1.dist-info\licenses\numpy\ma\LICENSE
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy-2.5.1.dist-info\licenses\numpy\random\LICENSE.md
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy-2.5.1.dist-info\licenses\numpy\random\src\distributions\LICENSE.md
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy-2.5.1.dist-info\licenses\numpy\random\src\mt19937\LICENSE.md
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy-2.5.1.dist-info\licenses\numpy\random\src\pcg64\LICENSE.md
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy-2.5.1.dist-info\licenses\numpy\random\src\philox\LICENSE.md
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy-2.5.1.dist-info\licenses\numpy\random\src\sfc64\LICENSE.md
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy-2.5.1.dist-info\licenses\numpy\random\src\splitmix64\LICENSE.md
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy-2.5.1.dist-info\licenses\numpy\_core\include\numpy\libdivide\LICENSE.txt
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy-2.5.1.dist-info\licenses\numpy\_core\src\common\pythoncapi-compat\COPYING
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy-2.5.1.dist-info\licenses\numpy\_core\src\highway\LICENSE
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy-2.5.1.dist-info\licenses\numpy\_core\src\multiarray\dragon4_LICENSE.txt
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy-2.5.1.dist-info\licenses\numpy\_core\src\npysort\x86-simd-sort\LICENSE.md
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy-2.5.1.dist-info\licenses\numpy\_core\src\umath\svml\LICENSE
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy.libs\libscipy_openblas64_-b788215d9d47792bcba3a2e2a7114320.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\numpy.libs\msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\onnxruntime\capi\onnxruntime.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\onnxruntime\capi\onnxruntime_providers_shared.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\onnxruntime\capi\onnxruntime_pybind11_state.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PIL\_avif.cp314-win_amd64.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PIL\_imaging.cp314-win_amd64.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PIL\_imagingcms.cp314-win_amd64.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PIL\_imagingft.cp314-win_amd64.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PIL\_imagingmath.cp314-win_amd64.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PIL\_imagingtk.cp314-win_amd64.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PIL\_webp.cp314-win_amd64.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\psutil\_psutil_windows.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\pyclipper\_pyclipper.cp314-win_amd64.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\MSVCP140.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\MSVCP140_1.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\MSVCP140_2.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\opengl32sw.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\pyside6.abi3.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\Qt6Core.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\Qt6Gui.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\Qt6Network.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\Qt6OpenGL.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\Qt6Pdf.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\Qt6PrintSupport.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\Qt6Qml.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\Qt6QmlMeta.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\Qt6QmlModels.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\Qt6QmlWorkerScript.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\Qt6Quick.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\Qt6Svg.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\Qt6VirtualKeyboard.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\Qt6Widgets.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\QtCore.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\QtGui.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\QtNetwork.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\QtPrintSupport.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\QtWidgets.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\VCRUNTIME140.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\VCRUNTIME140_1.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\plugins\generic\qtuiotouchplugin.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\plugins\iconengines\qsvgicon.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\plugins\imageformats\qgif.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\plugins\imageformats\qicns.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\plugins\imageformats\qico.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\plugins\imageformats\qjpeg.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\plugins\imageformats\qpdf.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\plugins\imageformats\qsvg.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\plugins\imageformats\qtga.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\plugins\imageformats\qtiff.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\plugins\imageformats\qwbmp.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\plugins\imageformats\qwebp.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\plugins\networkinformation\qnetworklistmanager.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\plugins\platforminputcontexts\qtvirtualkeyboardplugin.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\plugins\platforms\qdirect2d.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\plugins\platforms\qminimal.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\plugins\platforms\qoffscreen.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\plugins\platforms\qwindows.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\plugins\styles\qmodernwindowsstyle.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\plugins\tls\qcertonlybackend.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\plugins\tls\qopensslbackend.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\plugins\tls\qschannelbackend.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qtbase_ar.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qtbase_bg.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qtbase_ca.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qtbase_cs.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qtbase_da.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qtbase_de.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qtbase_en.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qtbase_es.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qtbase_fa.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qtbase_fi.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qtbase_fr.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qtbase_gd.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qtbase_he.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qtbase_hr.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qtbase_hu.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qtbase_it.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qtbase_ja.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qtbase_ka.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qtbase_kk.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qtbase_ko.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qtbase_lg.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qtbase_lv.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qtbase_nl.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qtbase_nn.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qtbase_pl.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qtbase_pt_BR.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qtbase_ru.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qtbase_sk.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qtbase_sv.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qtbase_tr.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qtbase_uk.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qtbase_zh_CN.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qtbase_zh_TW.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_ar.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_bg.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_ca.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_cs.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_da.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_de.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_en.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_es.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_fa.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_fi.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_fr.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_gd.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_gl.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_he.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_help_ar.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_help_bg.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_help_ca.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_help_cs.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_help_da.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_help_de.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_help_en.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_help_es.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_help_fr.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_help_gl.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_help_hr.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_help_hu.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_help_it.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_help_ja.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_help_ka.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_help_kk.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_help_ko.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_help_nl.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_help_nn.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_help_pl.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_help_pt_BR.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_help_ru.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_help_sk.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_help_sl.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_help_sv.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_help_tr.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_help_uk.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_help_zh_CN.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_help_zh_TW.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_hr.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_hu.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_it.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_ja.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_ka.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_kk.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_ko.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_lg.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_lt.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_lv.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_nl.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_nn.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_pl.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_pt_BR.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_pt_PT.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_ru.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_sk.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_sl.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_sv.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_tr.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_uk.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_zh_CN.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\PySide6\translations\qt_zh_TW.qm
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\pywin32_system32\pywintypes314.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\rapidocr_onnxruntime\config.yaml
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\rapidocr_onnxruntime\ch_ppocr_v2_cls\config.yaml
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\rapidocr_onnxruntime\ch_ppocr_v3_det\config.yaml
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\rapidocr_onnxruntime\ch_ppocr_v3_rec\config.yaml
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\rapidocr_onnxruntime\models\ch_PP-OCRv3_det_infer.onnx
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\rapidocr_onnxruntime\models\ch_PP-OCRv3_rec_infer.onnx
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\rapidocr_onnxruntime\models\ch_ppocr_mobile_v2.0_cls_infer.onnx
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\shapely\lib.cp314-win_amd64.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\shapely\_geometry_helpers.cp314-win_amd64.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\shapely\_geos.cp314-win_amd64.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\Shapely.libs\geos-bf067cd6ff74ee0ad5f3ff52c7ef08c9.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\Shapely.libs\geos_c-6dd9fd915eef8a7928285416bef1e666.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\Shapely.libs\msvcp140-0fa7eb792d3fbcf2233e4ea47e9144b9.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\shiboken6\MSVCP140.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\shiboken6\MSVCP140_1.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\shiboken6\Shiboken.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\shiboken6\shiboken6.abi3.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\shiboken6\VCRUNTIME140.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\shiboken6\VCRUNTIME140_1.dll
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\win32\win32api.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\win32\win32evtlog.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\win32\win32pdh.pyd
+   Compressing: C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiImage\_internal\yaml\_yaml.cp314-win_amd64.pyd
+   Compressing Setup program executable
+   Updating version info (Setup.exe)
+   Updating manifest (Setup.exe)
+
+Warning: Architecture identifier "x64" is deprecated. Substituting "x64os", but note that "x64compatible" is preferred in most cases. See the "Architecture Identifiers" topic in help file for more information.
+
+Successful compile (80.500 sec). Resulting Setup program filename is:
+C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist_142\QingshiSetup-1.4.2.exe

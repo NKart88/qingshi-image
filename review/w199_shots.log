@@ -1,0 +1,15 @@
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+[w199-编辑-1280-浅.png] 1280x984 61271 bytes OK
+[w199-编辑-1920-浅.png] 1920x984 64480 bytes OK
+[w199-编辑-2558-浅.png] 2558x984 66784 bytes OK
+[W199-浅] 1280/1920/2558 编辑页 shell 截图 OK
+[w199-编辑-1280-深.png] 1280x984 61839 bytes OK
+[w199-编辑-1920-深.png] 1920x984 64845 bytes OK
+[w199-编辑-2558-深.png] 2558x984 67231 bytes OK
+[W199-深] 1280/1920/2558 编辑页 shell 截图 OK
+W199SHOTS PASS (6/6)

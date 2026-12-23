@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nkart · 批量处理页 高级感 mock · 浅/深可切（审美决策，非生产代码）</title>
+<style>
+  /* 令牌与控件语言完全承接 design/wireframes/设置页-高级感-mock-2026-12-18.html（最低审美基准线），并补全整页 */
+  :root,[data-theme="light"]{
+    --bg-outer:#dfe3ea; --bg-base:#eef0f4; --bg-card:#ffffff; --bg-raise:#f4f6f9;
+    --bg-input:#ffffff; --bg-sunken:#eceef3; --field-bg:#f4f5f7; --bg-sel:#e7ecfc; --bg-ghost:#eef0fd;
+    --fg-strong:#14161c; --fg:#242a35; --fg-2:#4f5869; --fg-muted:#6b7488; --fg-disabled:#aab1be;
+    --brand:#4553d6; --brand-hover:#4d5ade; --brand-ink:#3a48c2; --brand-soft:#eef0fd;
+    --brand-grad-a:#6e7cff; --brand-grad-b:#4655db; --brand-grad-c:#2f37b4; --logo-ink:#1c2438;
+    --line:#e3e6ec; --line-input:#c9cfd9; --line-subtle:#edeff2; --line-hover:#aab2c0;
+    --ok:#116329; --ok-bg:#e6f4ea; --info:#0969da; --warn:#9a6700; --warn-bg:#fff4d6;
+    --r-card:16px; --r-ctl:12px; --r-pill:999px;
+    --sh-sm:0 1px 2px rgba(16,24,40,.05);
+    --sh-md:0 1px 2px rgba(16,24,40,.04), 0 6px 18px rgba(16,24,40,.09);
+    --sh-lg:0 2px 6px rgba(16,24,40,.06), 0 16px 34px rgba(16,24,40,.14);
+    --card-grad:#ffffff; --hero-ring:rgba(69,83,214,.16);
+  }
+  [data-theme="dark"]{
+    --bg-outer:#05070b; --bg-base:#0e1016; --bg-card:#14171e; --bg-raise:#161a22;
+    --bg-input:#1a1f28; --bg-sunken:#0d1016; --field-bg:#1a1f28; --bg-sel:#26306a; --bg-ghost:#1a2246;
+    --fg-strong:#f2f5fa; --fg:#dfe5ef; --fg-2:#aab3c5; --fg-muted:#8b93a7; --fg-disabled:#667085;
+    --brand:#4f5fd6; --brand-hover:#5566e0; --brand-ink:#97a5ff; --brand-soft:#1a2246;
+    --brand-grad-a:#6e7cff; --brand-grad-b:#4655db; --brand-grad-c:#2f37b4; --logo-ink:#eef1f8;
+    --line:#232936; --line-input:#5a6478; --line-subtle:#1e232c; --line-hover:#6b7689;
+    --ok:#3fb950; --ok-bg:#12261a; --info:#6ea8ff; --warn:#d29922; --warn-bg:#2a2109;
+    --r-card:12px; --r-ctl:8px; --r-pill:999px;
+    --sh-sm:0 6px 16px rgba(0,0,0,.28);
+    --sh-md:0 10px 22px rgba(0,0,0,.30);
+    --sh-lg:0 16px 34px rgba(0,0,0,.40);
+    --card-grad:#1e2531; --hero-ring:rgba(151,165,255,.16);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg-outer);color:var(--fg);font:14px/1.5 "Segoe UI","Microsoft YaHei",system-ui,sans-serif;
+       display:flex;flex-direction:column;align-items:center;padding:26px;min-height:100vh;-webkit-font-smoothing:antialiased}
+  .switch{display:flex;align-items:center;gap:4px;background:var(--bg-card);border:1px solid var(--line);
+          padding:4px;border-radius:var(--r-pill);margin-bottom:18px;box-shadow:var(--sh-sm)}
+  .switch button{border:none;background:transparent;color:var(--fg-2);font-size:13px;padding:7px 18px;border-radius:var(--r-pill);cursor:pointer}
+  .switch button.on{background:var(--brand);color:#fff;font-weight:600}
+
+  .win{width:1240px;background:var(--bg-base);border-radius:16px;overflow:hidden;box-shadow:var(--sh-lg);border:1px solid var(--line)}
+  .topbar{display:flex;align-items:center;gap:12px;padding:14px 24px;border-bottom:1px solid var(--line-subtle)}
+  .logo{width:34px;height:34px;border-radius:9px;overflow:hidden;flex:none;box-shadow:0 2px 7px color-mix(in srgb,var(--brand-grad-c) 42%,transparent)}
+  .logo img{width:100%;height:100%;display:block}
+  .title{font-size:16px;font-weight:600;color:var(--logo-ink);letter-spacing:.2px}
+  .wm-n{color:var(--brand);font-weight:800} .wm-sub{font-size:11px;font-weight:500;color:var(--fg-muted);margin-left:8px;letter-spacing:.5px}
+  .subtitle{font-size:12px;color:var(--fg-muted);margin-top:1px}
+  .pill{margin-left:auto;font-size:12px;color:var(--fg-2);background:var(--bg-raise);border:1px solid var(--line);padding:6px 13px;border-radius:var(--r-pill)}
+  .pill b{color:var(--ok);font-variant-numeric:tabular-nums}
+
+  /* 步骤条：真正的进度感，非纯文字 tab */
+  .steps{display:flex;align-items:center;justify-content:center;gap:0;padding:16px 24px 6px}
+  .step{display:flex;align-items:center;gap:9px;padding:8px 16px;border-radius:var(--r-pill);font-size:13px;color:var(--fg-muted)}
+  .step .dot{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700;
+             background:var(--bg-raise);color:var(--fg-2);border:1px solid var(--line)}
+  .step.done .dot{background:var(--ok);color:#fff;border-color:var(--ok)}
+  .step.active{background:var(--bg-card);color:var(--fg-strong);font-weight:600;box-shadow:var(--sh-sm);border:1px solid var(--line)}
+  .step.active .dot{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .bar{width:64px;height:2px;background:var(--line);border-radius:2px}
+  .bar.done{background:var(--ok)}
+
+  .body{display:grid;grid-template-columns:360px 1fr;gap:22px;padding:16px 24px 20px}
+  /* 左：文件队列 */
+  .qhead{display:flex;align-items:center;justify-content:space-between;font-size:13px;color:var(--fg-2);margin-bottom:12px}
+  .qhead .data{font-variant-numeric:tabular-nums} .qhead .data b{color:var(--fg-strong);font-weight:600}
+  .qhead a{color:var(--brand-ink);text-decoration:none;font-weight:600}
+  .drop{border:1.5px dashed var(--line-input);border-radius:var(--r-card);background:var(--bg-card);
+        padding:22px;text-align:center;color:var(--fg-muted);font-size:13px;margin-bottom:14px}
+  .drop b{color:var(--brand-ink);font-weight:600}
+  .qrow{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:var(--r-ctl);background:var(--bg-card);
+        border:1px solid var(--line);margin-bottom:8px;box-shadow:var(--sh-sm)}
+  .thumb{width:38px;height:38px;border-radius:8px;flex:none;background:linear-gradient(135deg,#c7d2fe,#a5b4fc)}
+  .qrow .nm{font-size:13px;color:var(--fg)} .qrow .meta{font-size:11px;color:var(--fg-muted);font-variant-numeric:tabular-nums}
+  .qrow .st{margin-left:auto;font-size:11px;padding:3px 9px;border-radius:var(--r-pill);background:var(--bg-raise);color:var(--fg-2)}
+  .qrow .st.ok{background:var(--ok-bg);color:var(--ok)} .qrow .st.run{background:var(--warn-bg);color:var(--warn)}
+
+  /* 右：设置面板 */
+  .panel{display:flex;flex-direction:column;gap:16px}
+  .card{background:var(--bg-card);border-radius:var(--r-card);padding:18px 20px;box-shadow:var(--sh-md);border:1px solid var(--line)}
+  [data-theme="dark"] .card{background:linear-gradient(180deg,var(--card-grad) 0%,var(--bg-card) 46%)}
+  .card.hero{box-shadow:var(--sh-md), 0 0 0 1px var(--hero-ring)}
+  .chead{display:flex;align-items:center;gap:9px;margin-bottom:15px}
+  .chead .ic{color:var(--brand-ink);display:grid;place-items:center}
+  .ctitle{font-size:15px;font-weight:600;color:var(--fg-strong)}
+  .chint{font-size:11px;color:var(--fg-muted);margin-left:auto}
+  .field{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+  .field:last-child{margin-bottom:0}
+  .lab{font-size:13px;color:var(--fg-2);width:70px;flex:none}
+  .seg{display:flex;background:var(--bg-sunken);border-radius:var(--r-ctl);padding:3px;gap:2px;flex:1}
+  .seg span{flex:1;text-align:center;padding:8px 0;font-size:13px;border-radius:8px;color:var(--fg-2);cursor:pointer}
+  .seg span.on{background:var(--brand);color:#fff;font-weight:600;box-shadow:0 1px 3px rgba(0,0,0,.18)}
+  .seg span:not(.on):hover{color:var(--fg);background:var(--bg-raise)}
+  .slider{flex:1;height:6px;border-radius:var(--r-pill);background:var(--bg-sunken);position:relative}
+  .slider .fill{position:absolute;left:0;top:0;height:100%;width:80%;border-radius:var(--r-pill);background:linear-gradient(90deg,var(--brand),var(--brand-hover))}
+  .slider .knob{position:absolute;left:80%;top:50%;transform:translate(-50%,-50%);width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+  .num{font-variant-numeric:tabular-nums;font-size:15px;font-weight:600;color:var(--fg-strong);min-width:46px;text-align:right}
+  .num small{font-size:11px;color:var(--fg-muted);font-weight:400;margin-left:2px}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .mini{font-size:12px;color:var(--fg-2)}
+  .inp{background:var(--field-bg);border:1px solid transparent;border-radius:var(--r-ctl);padding:9px 12px;color:var(--fg);font-size:13px;width:100%;font-variant-numeric:tabular-nums}
+  .inp:hover{background:var(--bg-sunken)} .inp:focus{background:var(--bg-card);border-color:var(--brand-ink);outline:none}
+  .sw{width:40px;height:23px;border-radius:var(--r-pill);background:var(--brand);position:relative;flex:none;cursor:pointer}
+  .sw::after{content:"";position:absolute;right:3px;top:3px;width:17px;height:17px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.2)}
+  .sw.off{background:var(--field-bg);border:1px solid var(--line-input)} .sw.off::after{left:3px;right:auto;background:var(--fg-2)}
+  /* 预设 chips：可选、带图标、选中态 */
+  .presets{display:flex;flex-wrap:wrap;gap:10px}
+  .chip{display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:var(--r-ctl);background:var(--bg-card);
+        border:1px solid var(--line);box-shadow:var(--sh-sm);cursor:pointer;font-size:13px;color:var(--fg)}
+  .chip .ci{color:var(--brand-ink);display:grid;place-items:center}
+  .chip .cm{font-size:11px;color:var(--fg-muted);display:block}
+  .chip.on{border-color:var(--brand);background:var(--brand-soft);box-shadow:0 0 0 1px var(--brand)}
+  .chip.on .ci{color:var(--brand-ink)}
+  .acc{background:var(--bg-card);border:1px solid var(--line);border-radius:var(--r-card);box-shadow:var(--sh-sm)}
+  .acc-h{display:flex;align-items:center;gap:10px;padding:15px 20px;cursor:pointer}
+  .acc-h .ctitle{font-size:14px;font-weight:600;color:var(--fg)}
+  .acc-h .chev{margin-left:auto;color:var(--fg-muted)}
+  .acc-h .cnt{font-size:11px;color:var(--fg-muted);background:var(--bg-raise);padding:3px 9px;border-radius:var(--r-pill)}
+  .cta{display:flex;align-items:center;gap:12px}
+  .ghost{padding:12px 18px;border-radius:var(--r-ctl);background:var(--bg-card);border:1px solid var(--line-input);color:var(--fg-2);font-size:14px;cursor:pointer}
+  .ghost:hover{color:var(--fg);border-color:var(--line-hover)}
+  .primary{margin-left:auto;padding:12px 32px;border-radius:var(--r-ctl);border:none;cursor:pointer;
+           background:linear-gradient(180deg,var(--brand-hover),var(--brand));color:#fff;font-size:15px;font-weight:600;
+           box-shadow:0 6px 16px color-mix(in srgb,var(--brand) 40%,transparent)}
+  .primary:hover{background:var(--brand-hover)}
+  /* 底栏 */
+  .foot{display:flex;align-items:center;gap:14px;padding:14px 24px;border-top:1px solid var(--line-subtle);background:var(--bg-card);font-size:13px;color:var(--fg-2)}
+  .foot .chk{display:flex;align-items:center;gap:7px} .foot .chk i{width:16px;height:16px;border-radius:5px;border:1px solid var(--line-input);display:inline-block}
+  .foot .sep{width:1px;height:18px;background:var(--line)}
+  .foot .btn{padding:8px 14px;border-radius:var(--r-ctl);border:1px solid var(--line-input);background:var(--bg-card);color:var(--fg-2);cursor:pointer}
+  .foot .next{margin-left:auto;padding:10px 24px;border-radius:var(--r-ctl);border:none;background:linear-gradient(180deg,var(--brand-hover),var(--brand));color:#fff;font-weight:600;cursor:pointer;box-shadow:0 4px 12px color-mix(in srgb,var(--brand) 38%,transparent)}
+  .note{padding:0 24px 22px;font-size:12px;color:var(--fg-muted);line-height:1.75}
+  .note b{color:var(--fg-2)} .note .k{color:var(--brand-ink)}
+</style>
+</head>
+<body>
+  <div class="switch"><button id="bl" class="on" onclick="setT('light')">浅色（主）</button><button id="bd" onclick="setT('dark')">深色</button></div>
+
+<div class="win">
+  <div class="topbar">
+    <div class="logo"><img src="../wireframes/nkart-icon.png" alt="Nkart"></div>
+    <div><div class="title"><span class="wm-n">N</span>kart<span class="wm-sub">图片批量处理器</span></div>
+      <div class="subtitle">批量压缩 · 格式转换 · 长图分割</div></div>
+    <div class="pill">Pillow 12.3 · ffmpeg 就绪 · 已节省 <b>63%</b></div>
+  </div>
+
+  <div class="steps">
+    <div class="step done"><span class="dot">✓</span>添加文件</div><div class="bar done"></div>
+    <div class="step active"><span class="dot">2</span>设置参数</div><div class="bar"></div>
+    <div class="step"><span class="dot">3</span>处理与导出</div>
+  </div>
+
+  <div class="body">
+    <div>
+      <div class="qhead"><span class="data"><b>15</b> 张 · <b>160.02</b> MB</span><a href="#">改图 ›</a></div>
+      <div class="drop">把图片拖到这里，或点击下方 <b>添加文件</b></div>
+      <div class="qrow"><div class="thumb"></div><div><div class="nm">a.png</div><div class="meta">PNG · 5.46 KB → 1.9 KB</div></div><div class="st ok">−65%</div></div>
+      <div class="qrow"><div class="thumb"></div><div><div class="nm">b.jpg</div><div class="meta">JPEG · 40.77 KB → 22.1 KB</div></div><div class="st ok">−46%</div></div>
+      <div class="qrow"><div class="thumb"></div><div><div class="nm">长截图.png</div><div class="meta">长图 · 1080×8000</div></div><div class="st run">处理中</div></div>
+      <div class="qrow"><div class="thumb"></div><div><div class="nm">report.pdf</div><div class="meta">PDF · 3 页</div></div><div class="st">等待</div></div>
+    </div>
+
+    <div class="panel">
+      <div class="card hero">
+        <div class="chead"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="M4 15l4-4 5 5"/><path d="M14 13l2-2 4 4"/></svg></span>
+          <span class="ctitle">压缩输出</span><span class="chint">决定成品格式与画质</span></div>
+        <div class="field"><span class="lab">格式</span><div class="seg"><span class="on">PNG 无损</span><span>JPEG</span><span>WebP</span></div></div>
+        <div class="field"><span class="lab">质量</span><div class="slider"><div class="fill"></div><div class="knob"></div></div><span class="num">80<small>%</small></span></div>
+      </div>
+
+      <div class="card">
+        <div class="chead"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></span>
+          <span class="ctitle">尺寸与画质</span><span class="chint">不改则按原尺寸</span></div>
+        <div class="field"><span class="lab">保持比例</span><div class="sw"></div><span class="mini">锁定长宽比，避免拉伸</span></div>
+        <div class="field"><span class="lab">指定分辨率</span><div class="row2" style="flex:1"><input class="inp" value="宽 自动"><input class="inp" value="高 自动"></div></div>
+      </div>
+
+      <div class="card">
+        <div class="chead"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 7h7l-5.5 4 2 7L12 16l-6.5 4 2-7L2 9h7z"/></svg></span>
+          <span class="ctitle">快速预设</span><span class="chint">一键套用常用组合</span></div>
+        <div class="presets">
+          <div class="chip on"><span class="ci"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16v12H4z"/><path d="M8 20h8"/></svg></span><div><span>微信上传</span><span class="cm">JPEG · ≤1MB · 质量80</span></div></div>
+          <div class="chip"><span class="ci"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/></svg></span><div><span>网页</span><span class="cm">WebP · ≤0.5MB · 质量82</span></div></div>
+          <div class="chip"><span class="ci"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 9V4h12v5"/><rect x="4" y="9" width="16" height="8" rx="1"/><path d="M8 17h8v3H8z"/></svg></span><div><span>打印归档</span><span class="cm">PNG · 不压体积 · 质量95</span></div></div>
+          <div class="chip"><span class="ci"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l7 4v10l-7 4-7-4V7z"/></svg></span><div><span>最高画质</span><span class="cm">PNG 无损 · 保留透明</span></div></div>
+        </div>
+      </div>
+
+      <div class="acc"><div class="acc-h">
+        <span class="ic" style="color:var(--fg-muted)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 4v10l-7 4-7-4V7z"/></svg></span>
+        <span class="ctitle">高级设置</span><span class="cnt">EXIF · 目标体积 · 长图分割</span>
+        <span class="chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></div></div>
+
+      <div class="cta"><button class="ghost">上一步</button><button class="primary">开始处理</button></div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <span class="chk"><i></i>输出到原目录</span><span class="sep"></span>
+    <span class="chk"><i></i>重名自动加序号，不覆盖原图</span><span class="sep"></span>
+    <button class="btn">浏览…</button><button class="btn">打开输出文件夹</button>
+    <button class="next">下一步 →</button>
+  </div>
+
+  <div class="note"><b>批量页高级感（承接 12-18 基准线并补全整页）：</b>
+    步骤条从纯文字 tab 升级为<span class="k">带完成✓/当前实心/连接线的进度条</span>；
+    文件队列加<span class="k">缩略图 + 节省%状态胶囊</span>；预设从底部素白卡改为<span class="k">可选 chip（带图标+选中 brand 环）</span>；
+    主 CTA「开始处理」用<span class="k">渐变实心 + 柔影</span>，全页仅此一处实心 brand；底栏动作分组、间距令牌化。
+    令牌全部取自 tokens_light.py / DESIGN.md，与编辑页同一套设计语言。点「深色」看同结构深色版。</div>
+</div>
+<script>
+  function setT(t){document.documentElement.setAttribute('data-theme',t);
+    document.getElementById('bl').classList.toggle('on',t==='light');
+    document.getElementById('bd').classList.toggle('on',t==='dark');}
+  var q=new URLSearchParams(location.search).get('t'); if(q==='dark') setT('dark');
+</script>
+</body>
+</html>

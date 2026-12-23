@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><style>
+:root{
+ --l-canvas:#f4f5f8;--l-bg-card:#fff;--l-bg-sunken:#eceef3;--l-brand:#4553d6;--l-fg:#242a35;--l-line:#e3e6ec;--l-line-input:#c9cfd9;
+ --d-canvas:#0b0d12;--d-bg-card:#14171e;--d-bg-sunken:#0d1016;--d-brand:#4f5fd6;--d-fg:#dfe5ef;--d-line:#232936;--d-line-input:#5a6478;
+}
+*{box-sizing:border-box}body{margin:0;padding:24px;background:#1b1f27;font-family:"Microsoft YaHei UI","Segoe UI",sans-serif;color:#e8ecf3}
+h1{font-size:18px;margin:0 0 2px}.sub{font-size:12px;color:#9aa6c0;margin-bottom:18px}
+.blk{margin-bottom:16px}.cap-lbl{font-size:12px;margin:0 0 6px;color:#c9d2e6;font-weight:600}
+.cap-lbl .b{color:#ff9a94}.cap-lbl .a{color:#7ee89a}
+.stage{border-radius:14px;padding:22px 18px;position:relative}
+.stage.light{background:var(--l-canvas)}.stage.dark{background:var(--d-canvas)}
+.cap{display:inline-flex;align-items:center;gap:4px;padding:8px 10px;border-radius:999px}
+.stage.light .cap{background:var(--l-bg-card);border:1px solid var(--l-line);box-shadow:0 6px 20px #1a22461f}
+.stage.dark .cap{background:var(--d-bg-card);border:1px solid var(--d-line);box-shadow:0 8px 24px #00000066}
+.btn{height:32px;border-radius:8px;padding:0 12px;font-size:13px;background:transparent;border:none;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap}
+.stage.light .btn{color:var(--l-fg)}.stage.dark .btn{color:var(--d-fg)}
+.btn.icon{width:32px;padding:0;font-size:16px}.stage.light .btn.icon{color:var(--l-brand)}.stage.dark .btn.icon{color:#97a5ff}
+.sep{width:1px;height:20px;margin:0 4px}.stage.light .sep{background:var(--l-line)}.stage.dark .sep{background:var(--d-line)}
+.slider{display:flex;align-items:center;gap:8px;padding:0 4px}.track{position:relative;width:120px;height:4px;border-radius:2px}
+.stage.light .track{background:var(--l-line-input)}.stage.dark .track{background:var(--d-line-input)}
+.fill{position:absolute;left:0;top:0;height:4px;border-radius:2px}.stage.light .fill{background:var(--l-brand)}.stage.dark .fill{background:var(--d-brand)}
+.knob{position:absolute;top:50%;transform:translate(-50%,-50%);width:16px;height:16px;border-radius:50%;border:none}.stage.light .knob{background:var(--l-brand)}.stage.dark .knob{background:var(--d-brand)}
+/* 改前复刻 */
+.before .cap{gap:6px}.stage.light.before .cap{background:var(--l-bg-sunken)}.stage.dark.before .cap{background:var(--d-bg-sunken)}
+.before .btn{height:30px;padding:5px 10px;align-items:flex-start;overflow:hidden}
+.before .chip{background:var(--l-bg-card);border:1px solid var(--l-line)}.stage.dark.before .chip{background:var(--d-bg-card);border:1px solid var(--d-line)}
+.before .chip span{transform:translateY(3px)}
+.before .arrow{color:var(--l-brand)}.stage.dark.before .arrow{color:#97a5ff}
+.before .sliderwrap{background:var(--l-bg-card);border:1px solid var(--l-line);border-radius:8px;padding:6px 10px;display:flex;align-items:center}
+.stage.dark.before .sliderwrap{background:var(--d-bg-card);border:1px solid var(--d-line)}
+.before .sep{width:1px;height:22px;background:var(--l-line-input);margin:0 2px}.stage.dark.before .sep{background:var(--d-line-input)}
+</style></head><body>
+<h1>悬浮条整改 · 改前 / 改后 对照</h1>
+<div class="sub">改后核心：白底方块按钮 → 扁平 ghost 钮（默认透明，仅 hover/press 上色）；滑杆去白面板，轨道+实心圆点直接坐胶囊上；统一 32px 高、文字垂直居中、全钮 hover。一处改法解掉 6 条反馈。</div>
+
+<div class="blk"><div class="cap-lbl"><span class="b">改前</span> · 浅色（白方块 / 底截字 / 滑杆白面板 / 仅±有hover）</div>
+<div class="stage light before"><div class="cap"><span class="btn arrow">‹</span><span class="btn arrow">›</span><span class="btn arrow">−</span><span class="sliderwrap"><span style="width:96px;height:4px;background:var(--l-line-input);border-radius:2px;position:relative"><span style="position:absolute;left:0;height:4px;width:46px;background:var(--l-brand);border-radius:2px"></span><span style="position:absolute;left:46px;top:50%;transform:translate(-50%,-50%);width:14px;height:14px;border-radius:50%;background:#fff;border:1px solid var(--l-line-input)"></span></span></span><span class="btn arrow">+</span><span class="sep"></span><span class="btn chip"><span>适应窗口</span></span><span class="btn chip"><span>1:1</span></span><span class="btn chip"><span>旋转</span></span><span class="btn chip"><span>转格式 ▾</span></span><span class="btn chip"><span>压缩</span></span><span class="btn chip"><span>打印</span></span><span class="btn chip"><span>图片信息</span></span><span class="btn chip"><span>⋯</span></span><span class="btn chip"><span>批量处理…</span></span></div></div></div>
+
+<div class="blk"><div class="cap-lbl"><span class="a">改后</span> · 浅色（单层胶囊 + 扁平钮，干净统一）</div>
+<div class="stage light after"><div class="cap"><span class="btn icon">‹</span><span class="btn icon">›</span><span class="btn icon">−</span><span class="slider"><span class="track"><span class="fill" style="width:46px"></span><span class="knob" style="left:46px"></span></span></span><span class="btn icon">+</span><span class="sep"></span><span class="btn">适应窗口</span><span class="btn">1:1</span><span class="btn">旋转</span><span class="btn">转格式 ▾</span><span class="btn">压缩</span><span class="btn">打印</span><span class="btn">图片信息</span><span class="btn icon">⋯</span><span class="btn">批量处理…</span></div></div></div>
+
+<div class="blk"><div class="cap-lbl"><span class="b">改前</span> · 深色</div>
+<div class="stage dark before"><div class="cap"><span class="btn arrow">‹</span><span class="btn arrow">›</span><span class="btn arrow">−</span><span class="sliderwrap"><span style="width:96px;height:4px;background:var(--d-line-input);border-radius:2px;position:relative"><span style="position:absolute;left:0;height:4px;width:46px;background:var(--d-brand);border-radius:2px"></span><span style="position:absolute;left:46px;top:50%;transform:translate(-50%,-50%);width:14px;height:14px;border-radius:50%;background:var(--d-bg-card);border:1px solid var(--d-line-input)"></span></span></span><span class="btn arrow">+</span><span class="sep"></span><span class="btn chip"><span>适应窗口</span></span><span class="btn chip"><span>1:1</span></span><span class="btn chip"><span>旋转</span></span><span class="btn chip"><span>转格式 ▾</span></span><span class="btn chip"><span>压缩</span></span><span class="btn chip"><span>打印</span></span><span class="btn chip"><span>图片信息</span></span><span class="btn chip"><span>⋯</span></span><span class="btn chip"><span>批量处理…</span></span></div></div></div>
+
+<div class="blk"><div class="cap-lbl"><span class="a">改后</span> · 深色</div>
+<div class="stage dark after"><div class="cap"><span class="btn icon">‹</span><span class="btn icon">›</span><span class="btn icon">−</span><span class="slider"><span class="track"><span class="fill" style="width:46px"></span><span class="knob" style="left:46px"></span></span></span><span class="btn icon">+</span><span class="sep"></span><span class="btn">适应窗口</span><span class="btn">1:1</span><span class="btn">旋转</span><span class="btn">转格式 ▾</span><span class="btn">压缩</span><span class="btn">打印</span><span class="btn">图片信息</span><span class="btn icon">⋯</span><span class="btn">批量处理…</span></div></div></div>
+</body></html>

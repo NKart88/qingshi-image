@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh"><head><meta charset="utf-8">
+<style>
+:root{
+  /* LIGHT tokens */
+  --l-bg:#eef0f4; --l-card:#ffffff; --l-raise:#f4f6f9; --l-field:#f4f5f7;
+  --l-brand:#4553d6; --l-brand-soft:#eef0fd; --l-sel:#e7ecfc;
+  --l-fg1:#14161c; --l-fg:#242a35; --l-fg2:#4f5869; --l-muted:#6b7488;
+  --l-line:#e3e6ec; --l-line-in:#c9cfd9; --l-groove:#dfe3ec;
+  /* DARK tokens */
+  --d-bg:#0b0e15; --d-card:#14171e; --d-raise:#161a22; --d-field:#1a1f28;
+  --d-brand:#4f5fd6; --d-brand-soft:#97a5ff; --d-sel:#26306a;
+  --d-fg1:#f2f5fa; --d-fg:#dfe5ef; --d-fg2:#aab3c5; --d-muted:#8b93a7;
+  --d-line:#232936; --d-line-in:#5a6478; --d-groove:#232936;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Segoe UI","Microsoft YaHei",sans-serif;background:#c9ccd4;padding:28px;color:#222}
+h1{font-size:20px;margin-bottom:4px;color:#14161c}
+.lead{font-size:13px;color:#4f5869;margin-bottom:22px}
+.cols{display:flex;gap:26px;align-items:flex-start;flex-wrap:wrap}
+.col{width:340px}
+.colhead{font-size:13px;font-weight:700;margin-bottom:10px;color:#14161c;display:flex;align-items:center;gap:8px}
+.tag{font-size:11px;font-weight:700;padding:2px 8px;border-radius:6px}
+.tag.before{background:#f3d0d0;color:#7a2020}
+.tag.after{background:#cfe6cf;color:#1c5a1c}
+/* card shells */
+.card{border-radius:16px;padding:18px;box-shadow:0 10px 30px rgba(20,22,30,.14)}
+.card.light{background:var(--l-card);border:1px solid var(--l-line)}
+.card.dark{background:var(--d-card);border:1px solid var(--d-line)}
+/* panel header */
+.phead{display:flex;align-items:center;justify-content:space-between;margin-bottom:4px}
+.ptitle{font-size:15px;font-weight:650}
+.light .ptitle{color:var(--l-fg1)} .dark .ptitle{color:var(--d-fg1)}
+.info{width:16px;height:16px;border-radius:50%;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;cursor:help}
+.light .info{background:var(--l-raise);color:var(--l-muted)} .dark .info{background:var(--d-raise);color:var(--d-muted)}
+.reset{font-size:12px;font-weight:600;border:none;background:transparent;cursor:pointer;padding:4px 8px;border-radius:8px}
+.light .reset{color:var(--l-brand)} .light .reset:hover{background:var(--l-brand-soft)}
+.dark .reset{color:var(--d-brand-soft)} .dark .reset:hover{background:var(--d-sel)}
+/* group label */
+.grp{font-size:11px;font-weight:700;letter-spacing:.5px;margin:14px 0 8px;text-transform:none}
+.light .grp{color:var(--l-muted)} .dark .grp{color:var(--d-muted)}
+.grp:first-of-type{margin-top:12px}
+/* slider row */
+.srow{display:grid;grid-template-columns:52px 1fr 40px;align-items:center;gap:12px;margin:11px 0}
+.slab{font-size:13px} .light .slab{color:var(--l-fg)} .dark .slab{color:var(--d-fg)}
+.sval{font-size:12px;text-align:right;font-variant-numeric:tabular-nums}
+.light .sval{color:var(--l-fg2)} .dark .sval{color:var(--d-fg2)}
+.sval.pos{font-weight:600} .light .sval.pos{color:var(--l-brand)} .dark .sval.pos{color:var(--d-brand-soft)}
+.track{position:relative;height:16px;display:flex;align-items:center;cursor:pointer}
+.groove{position:absolute;left:0;right:0;height:4px;border-radius:2px}
+.light .groove{background:var(--l-groove)} .dark .groove{background:var(--d-groove)}
+.fill{position:absolute;height:4px;border-radius:2px}
+.light .fill{background:var(--l-brand)} .dark .fill{background:var(--d-brand)}
+.handle{position:absolute;width:16px;height:16px;border-radius:50%;top:0;box-shadow:0 1px 3px rgba(0,0,0,.28)}
+.light .handle{background:var(--l-brand);border:2px solid #fff}
+.dark .handle{background:var(--d-brand);border:2px solid var(--d-card)}
+.track:hover .handle{transform:scale(1.12)}
+/* before reproduction */
+.before-img{width:100%;border-radius:14px;border:1px solid var(--l-line);display:block}
+.note{font-size:12px;color:#7a2020;background:#fbeaea;border:1px solid #f3d0d0;border-radius:8px;padding:8px 10px;margin-top:10px;line-height:1.5}
+.foot{font-size:12px;margin-top:10px;line-height:1.5}
+.light .foot{color:var(--l-muted)} .dark .foot{color:var(--d-muted)}
+</style></head>
+<body>
+<h1>调色面板 · 重做方案</h1>
+<div class="lead">左＝现状（1.4.0 实拍）；中/右＝新方案浅色 / 深色。滑杆改「细槽 + 品牌色已填充段 + 圆手柄 + 右侧数值」，参数分 3 组，说明收进标题 ⓘ 与右上角「重置」。</div>
+<div class="cols">
+
+  <div class="col">
+    <div class="colhead"><span class="tag before">现状</span>问题：无分组·无数值·槽粗脏·按钮笨重</div>
+    <img class="before-img" src="before-adjust.png" alt="现状">
+    <div class="note">① 8 行平铺无分组；② 拖到哪全凭感觉（无数值）；③ 深灰粗槽 + 满饱和蓝钮脏成一团；④ 操作说明塞进标题；⑤ 底部两行灰字像注释；「全部归零」大按钮笨重。</div>
+  </div>
+
+  <div class="col">
+    <div class="colhead"><span class="tag after">新方案</span>浅色主题</div>
+    <div class="card light">
+      <div class="phead">
+        <div style="display:flex;align-items:center;gap:7px"><span class="ptitle">调色</span><span class="info" title="范围 −100 ~ 100；双击滑杆归零；拖动实时预览，松手记一步撤销。">i</span></div>
+        <button class="reset">重置全部</button>
+      </div>
+
+      <div class="grp">影调</div>
+      <div class="srow"><span class="slab">亮度</span><div class="track"><div class="groove"></div><div class="fill" style="left:50%;width:9%"></div><div class="handle" style="left:calc(50% + 9% - 8px)"></div></div><span class="sval pos">+18</span></div>
+      <div class="srow"><span class="slab">对比度</span><div class="track"><div class="groove"></div><div class="fill" style="left:43%;width:7%"></div><div class="handle" style="left:calc(43% - 8px)"></div></div><span class="sval pos">−14</span></div>
+      <div class="srow"><span class="slab">高光</span><div class="track"><div class="groove"></div><div class="fill" style="left:50%;width:0%"></div><div class="handle" style="left:calc(50% - 8px)"></div></div><span class="sval">0</span></div>
+      <div class="srow"><span class="slab">阴影</span><div class="track"><div class="groove"></div><div class="fill" style="left:50%;width:12%"></div><div class="handle" style="left:calc(50% + 12% - 8px)"></div></div><span class="sval pos">+24</span></div>
+
+      <div class="grp">色彩</div>
+      <div class="srow"><span class="slab">饱和度</span><div class="track"><div class="groove"></div><div class="fill" style="left:50%;width:6%"></div><div class="handle" style="left:calc(50% + 6% - 8px)"></div></div><span class="sval pos">+12</span></div>
+      <div class="srow"><span class="slab">色温</span><div class="track"><div class="groove"></div><div class="fill" style="left:46%;width:4%"></div><div class="handle" style="left:calc(46% - 8px)"></div></div><span class="sval pos">−8</span></div>
+      <div class="srow"><span class="slab">色调</span><div class="track"><div class="groove"></div><div class="fill" style="left:50%;width:0%"></div><div class="handle" style="left:calc(50% - 8px)"></div></div><span class="sval">0</span></div>
+
+      <div class="grp">细节</div>
+      <div class="srow"><span class="slab">锐度</span><div class="track"><div class="groove"></div><div class="fill" style="left:50%;width:8%"></div><div class="handle" style="left:calc(50% + 8% - 8px)"></div></div><span class="sval pos">+16</span></div>
+
+      <div class="foot">拖动实时预览，松手记一步撤销。</div>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="colhead"><span class="tag after">新方案</span>深色主题</div>
+    <div class="card dark">
+      <div class="phead">
+        <div style="display:flex;align-items:center;gap:7px"><span class="ptitle">调色</span><span class="info" title="范围 −100 ~ 100；双击滑杆归零；拖动实时预览，松手记一步撤销。">i</span></div>
+        <button class="reset">重置全部</button>
+      </div>
+
+      <div class="grp">影调</div>
+      <div class="srow"><span class="slab">亮度</span><div class="track"><div class="groove"></div><div class="fill" style="left:50%;width:9%"></div><div class="handle" style="left:calc(50% + 9% - 8px)"></div></div><span class="sval pos">+18</span></div>
+      <div class="srow"><span class="slab">对比度</span><div class="track"><div class="groove"></div><div class="fill" style="left:43%;width:7%"></div><div class="handle" style="left:calc(43% - 8px)"></div></div><span class="sval pos">−14</span></div>
+      <div class="srow"><span class="slab">高光</span><div class="track"><div class="groove"></div><div class="fill" style="left:50%;width:0%"></div><div class="handle" style="left:calc(50% - 8px)"></div></div><span class="sval">0</span></div>
+      <div class="srow"><span class="slab">阴影</span><div class="track"><div class="groove"></div><div class="fill" style="left:50%;width:12%"></div><div class="handle" style="left:calc(50% + 12% - 8px)"></div></div><span class="sval pos">+24</span></div>
+
+      <div class="grp">色彩</div>
+      <div class="srow"><span class="slab">饱和度</span><div class="track"><div class="groove"></div><div class="fill" style="left:50%;width:6%"></div><div class="handle" style="left:calc(50% + 6% - 8px)"></div></div><span class="sval pos">+12</span></div>
+      <div class="srow"><span class="slab">色温</span><div class="track"><div class="groove"></div><div class="fill" style="left:46%;width:4%"></div><div class="handle" style="left:calc(46% - 8px)"></div></div><span class="sval pos">−8</span></div>
+      <div class="srow"><span class="slab">色调</span><div class="track"><div class="groove"></div><div class="fill" style="left:50%;width:0%"></div><div class="handle" style="left:calc(50% - 8px)"></div></div><span class="sval">0</span></div>
+
+      <div class="grp">细节</div>
+      <div class="srow"><span class="slab">锐度</span><div class="track"><div class="groove"></div><div class="fill" style="left:50%;width:8%"></div><div class="handle" style="left:calc(50% + 8% - 8px)"></div></div><span class="sval pos">+16</span></div>
+
+      <div class="foot">拖动实时预览，松手记一步撤销。</div>
+    </div>
+  </div>
+
+</div>
+</body></html>

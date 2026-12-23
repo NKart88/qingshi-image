@@ -1,0 +1,13 @@
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+window 746 984 min 726 props_card PySide6.QtCore.QRect(472, 0, 274, 944) tools 132
+row 0 panel_w 250 card_w 274 max_child_right 262 worst ('QLineEdit', 'capsule', '480', 189, 262, 74) win_right 745
+row 1 panel_w 250 card_w 274 max_child_right 261 worst ('QFrame', 'groupCard', '', 12, 261, 250) win_right 745
+row 2 panel_w 250 card_w 274 max_child_right 261 worst ('QPushButton', 'link', '重置全部', 202, 261, 60) win_right 745
+row 3 panel_w 250 card_w 274 max_child_right 261 worst ('QFrame', 'groupCard', '', 12, 261, 250) win_right 745
+row 4 panel_w 250 card_w 274 max_child_right 261 worst ('QFrame', 'groupCard', '', 12, 261, 250) win_right 745
+row 5 panel_w 250 card_w 274 max_child_right 261 worst ('QFrame', 'groupCard', '', 12, 261, 250) win_right 745
+row 6 panel_w 250 card_w 274 max_child_right 261 worst ('QFrame', 'groupCard', '', 12, 261, 250) win_right 745
+row 7 panel_w 250 card_w 274 max_child_right 261 worst ('QFrame', 'groupCard', '', 12, 261, 250) win_right 745
+BAD: []

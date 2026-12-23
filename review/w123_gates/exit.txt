@@ -1,0 +1,6 @@
+﻿test exit=0
+test_gui exit=0
+w2 exit=0
+w14 exit=0
+tokens exit=0
+build_theme exit=0

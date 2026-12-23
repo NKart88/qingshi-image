@@ -1,0 +1,30 @@
+QFontDatabase: Cannot find font directory C:/Users/82389/AppData/Roaming/Python/Python314/site-packages/PySide6/lib/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w237_text_probe.py:39: DeprecationWarning: Function: 'QMouseEvent.QMouseEvent(QEvent.Type type, const QPointF &localPos, Qt.MouseButton button, QFlags<Qt.MouseButton> buttons, QFlags<Qt.KeyboardModifier> modifiers, const QPointingDevice *device)' is marked as deprecated, please check the documentation for more information.
+  ev = QMouseEvent(QEvent.Type.MouseButtonPress, wpt, L, L, NM)
+C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w237_text_probe.py:41: DeprecationWarning: Function: 'QMouseEvent.QMouseEvent(QEvent.Type type, const QPointF &localPos, Qt.MouseButton button, QFlags<Qt.MouseButton> buttons, QFlags<Qt.KeyboardModifier> modifiers, const QPointingDevice *device)' is marked as deprecated, please check the documentation for more information.
+  ev = QMouseEvent(QEvent.Type.MouseButtonRelease, wpt, L, Qt.MouseButton.NoButton, NM)
+C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w237_text_probe.py:48: DeprecationWarning: Function: 'QMouseEvent.QMouseEvent(QEvent.Type type, const QPointF &localPos, Qt.MouseButton button, QFlags<Qt.MouseButton> buttons, QFlags<Qt.KeyboardModifier> modifiers, const QPointingDevice *device)' is marked as deprecated, please check the documentation for more information.
+  ev = QMouseEvent(QEvent.Type.MouseButtonPress, wpt, L, L, NM)
+C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w237_text_probe.py:50: DeprecationWarning: Function: 'QMouseEvent.QMouseEvent(QEvent.Type type, const QPointF &localPos, Qt.MouseButton button, QFlags<Qt.MouseButton> buttons, QFlags<Qt.KeyboardModifier> modifiers, const QPointingDevice *device)' is marked as deprecated, please check the documentation for more information.
+  ev = QMouseEvent(QEvent.Type.MouseButtonRelease, wpt, L, Qt.MouseButton.NoButton, NM)
+C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w237_text_probe.py:52: DeprecationWarning: Function: 'QMouseEvent.QMouseEvent(QEvent.Type type, const QPointF &localPos, Qt.MouseButton button, QFlags<Qt.MouseButton> buttons, QFlags<Qt.KeyboardModifier> modifiers, const QPointingDevice *device)' is marked as deprecated, please check the documentation for more information.
+  ev = QMouseEvent(QEvent.Type.MouseButtonDblClick, wpt, L, L, NM)
+C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w237_text_probe.py:54: DeprecationWarning: Function: 'QMouseEvent.QMouseEvent(QEvent.Type type, const QPointF &localPos, Qt.MouseButton button, QFlags<Qt.MouseButton> buttons, QFlags<Qt.KeyboardModifier> modifiers, const QPointingDevice *device)' is marked as deprecated, please check the documentation for more information.
+  ev = QMouseEvent(QEvent.Type.MouseButtonRelease, wpt, L, Qt.MouseButton.NoButton, NM)
+C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w237_text_probe.py:67: DeprecationWarning: Function: 'QMouseEvent.QMouseEvent(QEvent.Type type, const QPointF &localPos, Qt.MouseButton button, QFlags<Qt.MouseButton> buttons, QFlags<Qt.KeyboardModifier> modifiers, const QPointingDevice *device)' is marked as deprecated, please check the documentation for more information.
+  ev = QMouseEvent(QEvent.Type.MouseButtonPress, wpt2, L, L, NM)
+C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w237_text_probe.py:69: DeprecationWarning: Function: 'QMouseEvent.QMouseEvent(QEvent.Type type, const QPointF &localPos, Qt.MouseButton button, QFlags<Qt.MouseButton> buttons, QFlags<Qt.KeyboardModifier> modifiers, const QPointingDevice *device)' is marked as deprecated, please check the documentation for more information.
+  ev = QMouseEvent(QEvent.Type.MouseButtonRelease, wpt2, L, Qt.MouseButton.NoButton, NM)
+C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w237_text_probe.py:71: DeprecationWarning: Function: 'QMouseEvent.QMouseEvent(QEvent.Type type, const QPointF &localPos, Qt.MouseButton button, QFlags<Qt.MouseButton> buttons, QFlags<Qt.KeyboardModifier> modifiers, const QPointingDevice *device)' is marked as deprecated, please check the documentation for more information.
+  ev = QMouseEvent(QEvent.Type.MouseButtonDblClick, wpt2, L, L, NM)
+C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w237_text_probe.py:73: DeprecationWarning: Function: 'QMouseEvent.QMouseEvent(QEvent.Type type, const QPointF &localPos, Qt.MouseButton button, QFlags<Qt.MouseButton> buttons, QFlags<Qt.KeyboardModifier> modifiers, const QPointingDevice *device)' is marked as deprecated, please check the documentation for more information.
+  ev = QMouseEvent(QEvent.Type.MouseButtonRelease, wpt2, L, Qt.MouseButton.NoButton, NM)
+SINGLE_CLICK text_ops=1 history=['文字']
+DOUBLE_CLICK text_ops=2 history=['文字', '文字']
+DOUBLE_CLICK_PLACES_TWO=False
+FRESH_DOUBLE_CLICK text_ops=2 history_len=2
+FRESH_DOUBLE_PLACES_TWO=True

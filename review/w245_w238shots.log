@@ -1,0 +1,17 @@
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+[w238-批量空态-浅.png] 1280x860 79803 bytes OK
+[w238-批量队列-浅.png] 1280x860 81629 bytes OK
+[w238-看图-浅.png] 1280x860 56147 bytes OK
+[w238-编辑-chip-浅.png] 1280x860 68957 bytes OK
+[w238-文字就地输入-浅.png] 1280x860 77396 bytes OK
+[w238-批量空态-深.png] 1280x860 84903 bytes OK
+[w238-批量队列-深.png] 1280x860 83973 bytes OK
+[w238-看图-深.png] 1280x860 58078 bytes OK
+[w238-编辑-chip-深.png] 1280x860 69156 bytes OK
+[w238-文字就地输入-深.png] 1280x860 77523 bytes OK
+W238SHOTS PASS 10/10

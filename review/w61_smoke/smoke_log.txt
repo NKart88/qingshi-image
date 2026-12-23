@@ -1,0 +1,135 @@
+=== W61 exe smoke 2026-12-14 20:33:37 ===
+--- static asserts ---
+PASS exe 存在 6220862 bytes mtime=2026-12-14 20:33:05
+PASS numpy 在 exe 侧 _internal\numpy（pyd×13）
+PASS README.txt 在 dist 根
+pre-log C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist\NkartImageEditor\logs\nkart.log: None(不存在)
+pre-log C:\Users\82389\AppData\Local\Nkart\logs\nkart.log: 900335 chars
+launched pid=23776
+PASS 主窗口 pid=23776
+shot stage1_main.png
+PASS 队列空（尚未添加）
+--- xiu4 log ---
+PASS 修④ 新启动记录 @C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\dist\NkartImageEditor\logs\nkart.log: 2026-12-14 20:33:40 INFO 启动 Nkart 图像编辑器 v1.2.0 frozen=True py=3.14.6
+--- add 3 files ---
+queued 红土会安 (1).png
+queued 图片节点 17 - 副本 (1).png
+queued 六分琦楠 (2).png
+shot stage2_queue3.png
+PASS 队列已加载
+PASS 队列含 红土会安 (1)
+PASS 队列含 图片节点 17 - 副本 (1)
+PASS 队列含 六分琦楠 (2)
+--- stage3 settings ---
+PASS 格式 = JPEG XL
+PASS 已勾「压到指定大小」
+PASS 目标体积 = 5.0 MB
+PASS 已勾「最高画质（不降画质）」
+shot stage3_settings.png
+--- stage4 batch (3 big PNG -> JXL 5MB max_quality) ---
+  bar t+0s = 4 (iface_range_value, n_out=0)
+  bar t+3s = 7 (iface_range_value, n_out=0)
+  bar t+5s = 4 (iface_range_value, n_out=0)
+  bar t+6s = 7 (iface_range_value, n_out=0)
+  bar t+8s = 4 (iface_range_value, n_out=0)
+shot stage4_progress.png
+  bar t+12s = 7 (iface_range_value, n_out=0)
+  bar t+14s = 1 (iface_range_value, n_out=0)
+  bar t+16s = 10 (iface_range_value, n_out=0)
+  bar t+17s = 4 (iface_range_value, n_out=0)
+  bar t+19s = 7 (iface_range_value, n_out=0)
+  bar t+20s = 4 (iface_range_value, n_out=0)
+  win[t+20s] cls=MainWindow title=Nkart 图像编辑器
+    btn: 最小化
+    btn: 最大化
+    btn: 关闭
+    btn: 查看 / 编辑
+    btn: 开始处理
+    btn: 暂停
+    btn: 取消
+    btn: 选择预设 ▾
+    btn: 浏览…
+    btn: 打开输出文件夹
+    btn: 添加文件
+    btn: 添加文件夹
+    btn: 清空
+    btn: 移除选中
+    btn: 任务详情
+    btn: 导出汇总
+    btn: 查看大图
+    btn: 编辑
+    btn: 一键修复
+    btn: 详情
+    btn: 收起 ▲
+  bar t+24s = 10 (iface_range_value, n_out=0)
+  bar t+26s = 1 (iface_range_value, n_out=0)
+  bar t+28s = 10 (iface_range_value, n_out=0)
+  bar t+29s = 1 (iface_range_value, n_out=0)
+  bar t+31s = 10 (iface_range_value, n_out=0)
+  bar t+32s = 1 (iface_range_value, n_out=0)
+  bar t+34s = 16 (iface_range_value, n_out=0)
+first output at t+40s: 六分琦楠 (2)_converted(4).jxl
+  bar t+40s = 50 (iface_range_value, n_out=1)
+  win[t+41s] cls=MainWindow title=Nkart 图像编辑器
+    btn: 最小化
+    btn: 最大化
+    btn: 关闭
+    btn: 查看 / 编辑
+    btn: 开始处理
+    btn: 暂停
+    btn: 取消
+    btn: 选择预设 ▾
+    btn: 浏览…
+    btn: 打开输出文件夹
+    btn: 添加文件
+    btn: 添加文件夹
+    btn: 清空
+    btn: 移除选中
+    btn: 任务详情
+    btn: 导出汇总
+    btn: 查看大图
+    btn: 编辑
+    btn: 一键修复
+    btn: 详情
+    btn: 收起 ▲
+  bar t+43s = 66 (iface_range_value, n_out=2)
+  bar t+44s = 100 (iface_range_value, n_out=3)
+batch done at t+48s, 3 outputs
+--- xiu1 progress bar ---
+phase1(首个产物前) 采样 18 个，取值 [1, 4, 7, 10, 16]
+PASS 修① 处理期进度条在动（phase1 取值 [1, 4, 7, 10, 16]，不再恒 0）
+批末条值 [100, 100, 100]
+PASS 修① 批末停表定格 100（连续 3 次）
+PASS 状态栏: 成功 3 张
+--- xiu3 task detail ---
+选行(UIA): 红土会安 (1).png
+detail dialog after expand:
+任务详情 - Nkart 图像编辑器
+系统
+系统
+关闭
+红土会安 (1).png
+状态：完成
+Show Details...
+Close
+@@@
+任务详情 - Nkart 图像编辑器
+系统
+系统
+关闭
+红土会安 (1).png
+状态：完成
+Hide Details...
+Close
+已压到目标内（4154875 ≤ 5000000）：4433×1900，质量 100；⚠ 已缩小像素：12244×5248 → 4433×1900；ℹ 已按「最高画质」执行，覆盖原「平衡」策略（画质锁定 100，超标只缩小像素）；已改名 红土会安 (1)_converted(4).jxl，避免覆盖同名文件
+shot stage5_detail.png
+PASS 修③ message 含覆盖说明「覆盖原「平衡」策略」
+--- outputs ---
+PASS 六分琦楠 (2)_converted(4).jxl  4217111 bytes (4.02 MB)  magic=ok  ≤5MB
+PASS 图片节点 17 - 副本 (1)_converted(4).jxl  4232132 bytes (4.04 MB)  magic=ok  ≤5MB
+PASS 红土会安 (1)_converted(4).jxl  4154875 bytes (3.96 MB)  magic=ok  ≤5MB
+shot stage6_final.png
+--- close ---
+PASS 干净退出 rc=0
+
+RESULT: ALL PASS

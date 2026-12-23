@@ -1,0 +1,2 @@
+FAILS=0 SKIPS=0
+all green

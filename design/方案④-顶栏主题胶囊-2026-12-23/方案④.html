@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>方案④ 顶栏主题胶囊 + 悬浮条编辑/批量（#W240）</title>
+<style>
+:root{
+  --bg-base:#eef0f4; --bg-sunken:#eceef3; --bg-card:#ffffff; --bg-raise:#f4f6f9;
+  --bg-canvas-hi:#f7f8fb; --bg-sel:#e7ecfc; --field-bg:#f4f5f7;
+  --fg-strong:#14161c; --fg:#242a35; --fg-2:#4f5869; --fg-muted:#6b7488; --fg-disabled:#aab1be;
+  --brand:#4553d6; --brand-hover:#4d5ade; --brand-pressed:#3a48bd; --brand-ink:#3a48c2; --brand-soft:#eef0fd;
+  --line:#e3e6ec; --line-subtle:#edeff2; --line-input:#c9cfd9; --line-hover:#aab2c0;
+  --sh-sm:0 1px 2px rgba(16,24,40,.05);
+  --sh-md:0 1px 2px rgba(16,24,40,.04),0 6px 18px rgba(16,24,40,.109);
+  --sh-lg:0 2px 6px rgba(16,24,40,.06),0 16px 34px rgba(16,24,40,.14);
+  --warn:#c2410c; --warn-soft:#fff3ea; --ok:#0f8a5f; --ok-soft:#e9f7f1;
+}
+.board[data-theme="dark"]{
+  --bg-base:#0e1016; --bg-sunken:#0d1016; --bg-card:#14171e; --bg-raise:#161a22;
+  --bg-canvas-hi:#12161f; --bg-sel:#26306a; --field-bg:#1a1f28;
+  --fg-strong:#f2f5fa; --fg:#dfe5ef; --fg-2:#aab3c5; --fg-muted:#8b93a7; --fg-disabled:#667085;
+  --brand:#4f5fd6; --brand-hover:#5a6ae0; --brand-pressed:#4553c4; --brand-ink:#97a5ff; --brand-soft:#1a2246;
+  --line:#232936; --line-subtle:#1e232c; --line-input:#5a6478; --line-hover:#6b7689;
+  --sh-sm:0 6px 16px rgba(0,0,0,.28); --sh-md:0 10px 22px rgba(0,0,0,.30); --sh-lg:0 16px 34px rgba(0,0,0,.40);
+  --warn:#ff9f6b; --warn-soft:#2b1c12; --ok:#5ad6a6; --ok-soft:#10261e;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#dfe3ea;font:14px/1.55 "Segoe UI","Microsoft YaHei",system-ui,sans-serif;color:#242a35;width:1636px}
+.board{display:none;width:1636px}
+.board:first-of-type{display:block}
+body:has(.board:target) .board:not(:target){display:none}
+.board:target{display:block}
+.cap{height:46px;display:flex;align-items:center;gap:12px;padding:0 18px;background:#1b1f2a;color:#e8ebf2;font-size:14px;font-weight:600;letter-spacing:.2px}
+.cap .tag{font-size:11.5px;font-weight:700;padding:3px 10px;border-radius:999px;background:#4553d6;color:#fff}
+.cap .sub{font-weight:400;font-size:12.5px;color:#9aa3b5}
+
+/* ===== 窗口 ===== */
+.win{width:1636px;background:var(--bg-base);border-top:1px solid var(--line)}
+/* 顶栏 */
+.tp{height:44px;background:var(--bg-card);border-bottom:1px solid var(--line);display:flex;align-items:center;padding:0 0 0 16px;gap:10px;font-size:13px}
+.tp .app{display:flex;align-items:center;gap:8px;font-weight:600;color:var(--fg-strong);font-size:13.5px}
+.tp .app .logo{width:18px;height:18px;border-radius:5px;background:linear-gradient(135deg,var(--brand-hover),var(--brand));display:grid;place-items:center;color:#fff;font-size:11px;font-weight:800}
+.tp .fn{color:var(--fg-2);margin-left:14px}
+.tp .grow{flex:1}
+.tp .theme-cap{display:flex;align-items:center;background:var(--bg-sunken);border-radius:999px;padding:3px;gap:2px;height:32px;border:1px solid var(--line)}
+.tp .theme-cap span{height:24px;min-width:34px;padding:0 9px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;gap:4px;font-size:13px;color:var(--fg-2)}
+.tp .theme-cap span.on{background:var(--brand);color:#fff;font-weight:700;box-shadow:var(--sh-sm)}
+.tp .theme-cap .lab{font-size:11.5px;color:var(--fg-muted);padding-left:8px;min-width:0}
+.tp .vsep{width:1px;height:20px;background:var(--line);margin:0 4px}
+.tp .about{height:32px;padding:0 12px;display:grid;place-items:center;font-size:13px;color:var(--fg-2);border-radius:8px}
+.tp .wctl{display:flex;height:100%;margin-left:2px}
+.tp .wctl span{width:42px;display:grid;place-items:center;color:var(--fg-2);font-size:13px}
+.chip{height:20px;padding:0 8px;border-radius:999px;background:var(--warn-soft);color:var(--warn);font-size:11px;font-weight:600;display:inline-flex;align-items:center;gap:4px}
+.chip i{width:6px;height:6px;border-radius:50%;background:currentColor}
+.chip.ok{background:var(--ok-soft);color:var(--ok)}
+
+/* ===== 主体 ===== */
+.stage{position:relative;display:flex;height:600px}
+/* 左工具列（编辑态） */
+.toolcol{width:52px;background:var(--bg-card);border-right:1px solid var(--line);display:flex;flex-direction:column;align-items:center;padding-top:8px;gap:4px}
+.toolcol .tb{width:36px;height:36px;border-radius:9px;display:grid;place-items:center;color:var(--fg-2)}
+.toolcol .tb.on{background:var(--brand-soft);color:var(--brand-ink)}
+.toolcol .tb svg{width:18px;height:18px}
+/* 画布 */
+.canvas{flex:1;position:relative;background:radial-gradient(760px 380px at 50% 42%,var(--bg-canvas-hi),var(--bg-base) 78%);display:grid;place-items:center;overflow:hidden}
+.ph{width:520px;height:330px;border-radius:12px;background:linear-gradient(135deg,#8fa3c8,#5b6f96 55%,#39405e);box-shadow:var(--sh-lg);position:relative;display:grid;place-items:center}
+.board[data-theme="dark"] .ph{background:linear-gradient(135deg,#3d4666,#262c44 55%,#171b2c)}
+.ph .sky{position:absolute;inset:0;border-radius:12px;background:linear-gradient(180deg,rgba(255,255,255,.20),rgba(255,255,255,0) 46%)}
+.ph .glyph{position:relative;color:rgba(255,255,255,.85);font-size:15px;font-weight:600;letter-spacing:1px;text-shadow:0 1px 4px rgba(0,0,0,.3)}
+/* 右参数面板（编辑态） */
+.panel{width:264px;background:var(--bg-card);border-left:1px solid var(--line);padding:14px 16px}
+.panel .pt{font-size:13px;font-weight:600;color:var(--fg-strong);display:flex;align-items:center;justify-content:space-between}
+.panel .pt .rst{font-size:11.5px;color:var(--brand-ink);font-weight:600}
+.panel .grp{margin-top:14px}
+.panel .lb{display:flex;justify-content:space-between;font-size:12px;color:var(--fg-2);margin-bottom:7px}
+.panel .lb b{color:var(--fg);font-weight:600;font-variant-numeric:tabular-nums}
+.panel .sl{height:4px;border-radius:2px;background:var(--line-input);position:relative}
+.panel .sl em{position:absolute;left:0;top:0;height:4px;border-radius:2px;background:var(--brand)}
+.panel .sl i{position:absolute;top:50%;transform:translate(-50%,-50%);width:14px;height:14px;border-radius:50%;background:var(--brand);border:2px solid var(--bg-card);box-shadow:var(--sh-sm)}
+.panel .sel{margin-top:16px;height:32px;border-radius:8px;background:var(--field-bg);border:1px solid var(--line-input);display:flex;align-items:center;justify-content:space-between;padding:0 10px;font-size:12.5px;color:var(--fg)}
+.panel .btn-w{margin-top:14px;height:32px;border-radius:8px;border:1px solid var(--line);display:grid;place-items:center;font-size:12.5px;color:var(--fg)}
+
+/* 悬浮条 */
+.dock{position:absolute;left:50%;transform:translateX(-50%);bottom:16px;height:48px;background:var(--bg-card);border-radius:24px;border:1px solid var(--line);box-shadow:var(--sh-md);display:flex;align-items:center;gap:2px;padding:0 8px;white-space:nowrap;z-index:5}
+.dock .db{height:32px;min-width:32px;padding:0 10px;border-radius:8px;display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--fg)}
+.dock .db.ico{width:32px;padding:0;justify-content:center;font-size:15px}
+.dock .db svg{width:15px;height:15px}
+.dock .ds{width:1px;height:20px;background:var(--line);margin:0 6px}
+.dock .slider{width:96px;height:4px;border-radius:2px;background:var(--line-input);position:relative;margin:0 6px}
+.dock .slider em{position:absolute;left:0;top:0;width:56px;height:4px;border-radius:2px;background:var(--brand)}
+.dock .slider i{position:absolute;left:56px;top:50%;transform:translate(-50%,-50%);width:16px;height:16px;border-radius:50%;background:var(--brand);border:2px solid var(--bg-card);box-shadow:var(--sh-sm)}
+.dock .go{height:32px;padding:0 16px;border-radius:8px;background:linear-gradient(180deg,var(--brand-hover),var(--brand));color:#fff;font-weight:600;font-size:13px;display:inline-flex;align-items:center;gap:6px;box-shadow:0 6px 14px rgba(69,83,214,.28);margin-left:2px}
+.dock .go svg{width:14px;height:14px}
+.dock .batch{height:32px;padding:0 12px;border-radius:8px;border:1px solid var(--line);color:var(--fg);font-size:13px;display:inline-flex;align-items:center;gap:6px;background:transparent;margin-left:2px}
+.dock .batch svg{width:14px;height:14px}
+
+/* 胶片条 */
+.film{height:76px;background:var(--bg-card);border-top:1px solid var(--line);display:flex;align-items:center;gap:10px;padding:0 14px}
+.film.compact{height:64px}
+.film .th{width:84px;height:52px;border-radius:7px;flex:none;box-shadow:var(--sh-sm);position:relative;overflow:hidden}
+.film .th.sel{outline:2px solid var(--brand);outline-offset:1px}
+.film .th::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.18),rgba(0,0,0,.10))}
+.film .t1{background:linear-gradient(135deg,#8fa3c8,#4a5a80)}
+.film .t2{background:linear-gradient(135deg,#c8a98f,#80594a)}
+.film .t3{background:linear-gradient(135deg,#8fc8a9,#4a8060)}
+.film .t4{background:linear-gradient(135deg,#c88fae,#804a6a)}
+.film .t5{background:linear-gradient(135deg,#a88fc8,#5f4a80)}
+.film .t6{background:linear-gradient(135deg,#c8c38f,#807a4a)}
+.film .t7{background:linear-gradient(135deg,#8fbcc8,#4a7080)}
+.film .t8{background:linear-gradient(135deg,#b0b6c2,#596070)}
+.film .cnt{margin-left:auto;font-size:12px;color:var(--fg-muted);font-variant-numeric:tabular-nums}
+
+/* 底栏（编辑态） */
+.ebar{height:52px;background:var(--bg-card);border-top:1px solid var(--line);display:flex;align-items:center;padding:0 16px;gap:10px}
+.ebar .st{font-size:12.5px;color:var(--fg-2)}
+.ebar .grow{flex:1}
+.ebar .ghost{height:32px;padding:0 14px;border-radius:8px;border:1px solid var(--line);display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--fg)}
+.ebar .txt{height:32px;padding:0 14px;border-radius:8px;display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--fg-2);cursor:default}
+.ebar .done{height:32px;padding:0 20px;border-radius:8px;background:linear-gradient(180deg,var(--brand-hover),var(--brand));color:#fff;font-weight:600;font-size:13px;display:inline-flex;align-items:center;gap:6px;box-shadow:0 6px 14px rgba(69,83,214,.28)}
+.ebar .done svg{width:14px;height:14px}
+
+/* 标注 */
+.anno{display:flex;gap:14px;padding:12px 18px 16px;background:var(--bg-base);border-top:1px dashed var(--line);font-size:12.5px;color:var(--fg-2);line-height:1.7}
+.anno b{color:var(--fg-strong)}
+.anno .k{background:var(--brand-soft);color:var(--brand-ink);padding:1px 6px;border-radius:5px;font-weight:600;font-size:11.5px}
+.anno .x{color:var(--warn);font-weight:600}
+</style>
+</head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="ic-pen" viewBox="0 0 24 24"><path d="M14.5 5.5l4 4L8 20H4v-4L14.5 5.5zM13 7l4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="ic-batch" viewBox="0 0 24 24"><rect x="4" y="7" width="12" height="12" rx="2.4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 4h9a3 3 0 0 1 3 3v9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="ic-check" viewBox="0 0 24 24"><path d="M5 12.5l5 5L19 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="ic-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 11v5M12 8.2v.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="ic-text" viewBox="0 0 24 24"><path d="M5 6h14M12 6v13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="ic-slider" viewBox="0 0 24 24"><path d="M4 8h10M18 8h2M4 16h4M12 16h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="16" cy="8" r="2.2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="10" cy="16" r="2.2" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+  <symbol id="ic-crop" viewBox="0 0 24 24"><path d="M7 3v14h14M3 7h14v14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="ic-rot" viewBox="0 0 24 24"><path d="M5 12a7 7 0 1 1 2 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M4 8v4h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="ic-brush" viewBox="0 0 24 24"><path d="M6 18c4 0 3-9 9-9 2 0 3 1 3 3 0 4-5 4-7 4-2 0-3 2-5 2z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+  <symbol id="ic-shape" viewBox="0 0 24 24"><rect x="4" y="5" width="9" height="9" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="16" cy="16" r="4.5" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+  <symbol id="ic-arrow" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<!-- ============ 1 看图态 浅 ============ -->
+<section class="board" data-theme="light" id="view-light">
+  <div class="cap"><span class="tag">方案④</span>看图态 · 浅色 <span class="sub">顶栏：主题切换胶囊（原分段槽位）｜悬浮条右端：批量 + 编辑（顺序A）</span></div>
+  <div class="win">
+    <div class="tp">
+      <span class="app"><span class="logo">图</span>图工具</span>
+      <span class="fn">demo1.png</span>
+      <span class="grow"></span>
+      <span class="theme-cap"><span class="lab">主题</span><span class="on">☀</span><span>🌙</span></span>
+      <span class="vsep"></span>
+      <span class="about">关于</span>
+      <span class="wctl"><span>—</span><span>▢</span><span>✕</span></span>
+    </div>
+    <div class="stage">
+      <div class="canvas">
+        <div class="ph"><span class="sky"></span><span class="glyph">demo1.png · 1600×1067</span></div>
+        <div class="dock">
+          <span class="db ico">‹</span><span class="db ico">›</span>
+          <span class="ds"></span>
+          <span class="db ico">−</span><span class="slider"><em></em><i></i></span><span class="db ico">+</span>
+          <span class="ds"></span>
+          <span class="db">适应窗口</span><span class="db">1:1</span>
+          <span class="ds"></span>
+          <span class="db"><svg><use href="#ic-info"/></svg>图片信息</span>
+          <span class="db"><svg><use href="#ic-text"/></svg>提取文字</span>
+          <span class="db ico">⋯</span>
+          <span class="ds"></span>
+          <span class="batch"><svg><use href="#ic-batch"/></svg>批量</span>
+          <span class="go"><svg><use href="#ic-pen"/></svg>编辑</span>
+        </div>
+      </div>
+      </div>
+      <div class="film">
+        <span class="th t1 sel"></span><span class="th t2"></span><span class="th t3"></span><span class="th t4"></span>
+        <span class="th t5"></span><span class="th t6"></span><span class="th t7"></span><span class="th t8"></span>
+        <span class="cnt">1 / 8</span>
+      </div>
+    </div>
+  <div class="anno"><span><b>看图态信号：</b>顶栏无状态钮 → 当前态由<span class="k">悬浮条「编辑」实心 CTA</span>承担；主题胶囊 ☀ 常亮（当前浅色）。<b>编辑态信号见编辑态两图。</b></span></div>
+</section>
+
+<!-- ============ 2 看图态 深 ============ -->
+<section class="board" data-theme="dark" id="view-dark">
+  <div class="cap"><span class="tag">方案④</span>看图态 · 深色 <span class="sub">同结构，令牌切深；主题胶囊 🌙 常亮</span></div>
+  <div class="win">
+    <div class="tp">
+      <span class="app"><span class="logo">图</span>图工具</span>
+      <span class="fn">demo1.png</span>
+      <span class="grow"></span>
+      <span class="theme-cap"><span class="lab">主题</span><span>☀</span><span class="on">🌙</span></span>
+      <span class="vsep"></span>
+      <span class="about">关于</span>
+      <span class="wctl"><span>—</span><span>▢</span><span>✕</span></span>
+    </div>
+    <div class="stage">
+      <div class="canvas">
+        <div class="ph"><span class="sky"></span><span class="glyph">demo1.png · 1600×1067</span></div>
+        <div class="dock">
+          <span class="db ico">‹</span><span class="db ico">›</span>
+          <span class="ds"></span>
+          <span class="db ico">−</span><span class="slider"><em></em><i></i></span><span class="db ico">+</span>
+          <span class="ds"></span>
+          <span class="db">适应窗口</span><span class="db">1:1</span>
+          <span class="ds"></span>
+          <span class="db"><svg><use href="#ic-info"/></svg>图片信息</span>
+          <span class="db"><svg><use href="#ic-text"/></svg>提取文字</span>
+          <span class="db ico">⋯</span>
+          <span class="ds"></span>
+          <span class="batch"><svg><use href="#ic-batch"/></svg>批量</span>
+          <span class="go"><svg><use href="#ic-pen"/></svg>编辑</span>
+        </div>
+      </div>
+      </div>
+      <div class="film">
+        <span class="th t1 sel"></span><span class="th t2"></span><span class="th t3"></span><span class="th t4"></span>
+        <span class="th t5"></span><span class="th t6"></span><span class="th t7"></span><span class="th t8"></span>
+        <span class="cnt">1 / 8</span>
+      </div>
+    </div>
+  <div class="anno"><span><b>深色同构：</b>主题胶囊 🌙 选中态 brand 实底；悬浮条卡片、胶片条、按钮全部走深色令牌。</span></div>
+</section>
+
+<!-- ============ 3 编辑态 浅 ============ -->
+<section class="board" data-theme="light" id="edit-light">
+  <div class="cap"><span class="tag">方案④</span>编辑态 · 浅色 <span class="sub">三信号全留：激活钮「完成」+ 未保存 chip + 工具列/参数面板展开</span></div>
+  <div class="win">
+    <div class="tp">
+      <span class="app"><span class="logo">图</span>图工具</span>
+      <span class="fn">demo1.png</span><span class="chip"><i></i>未保存</span>
+      <span class="grow"></span>
+      <span class="theme-cap"><span class="lab">主题</span><span class="on">☀</span><span>🌙</span></span>
+      <span class="vsep"></span>
+      <span class="about">关于</span>
+      <span class="wctl"><span>—</span><span>▢</span><span>✕</span></span>
+    </div>
+    <div class="stage">
+      <div class="toolcol">
+        <span class="tb on"><svg><use href="#ic-slider"/></svg></span>
+        <span class="tb"><svg><use href="#ic-crop"/></svg></span>
+        <span class="tb"><svg><use href="#ic-rot"/></svg></span>
+        <span class="tb"><svg><use href="#ic-brush"/></svg></span>
+        <span class="tb"><svg><use href="#ic-text"/></svg></span>
+        <span class="tb"><svg><use href="#ic-shape"/></svg></span>
+      </div>
+      <div class="canvas">
+        <div class="ph"><span class="sky"></span><span class="glyph">demo1.png · 调色中</span></div>
+        <div class="dock">
+          <span class="db ico">‹</span><span class="db ico">›</span>
+          <span class="ds"></span>
+          <span class="db ico">−</span><span class="slider"><em></em><i></i></span><span class="db ico">+</span>
+          <span class="ds"></span>
+          <span class="db">适应窗口</span><span class="db">1:1</span>
+          <span class="ds"></span>
+          <span class="db"><svg><use href="#ic-info"/></svg>图片信息</span>
+          <span class="db"><svg><use href="#ic-text"/></svg>提取文字</span>
+          <span class="db ico">⋯</span>
+          <span class="ds"></span>
+          <span class="batch"><svg><use href="#ic-batch"/></svg>批量</span>
+          <span class="go"><svg><use href="#ic-check"/></svg>完成</span>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="pt">调色 <span class="rst">重置</span></div>
+        <div class="grp"><div class="lb"><span>亮度</span><b>+12</b></div><div class="sl"><em style="width:62%"></em><i style="left:62%"></i></div></div>
+        <div class="grp"><div class="lb"><span>对比度</span><b>+6</b></div><div class="sl"><em style="width:56%"></em><i style="left:56%"></i></div></div>
+        <div class="grp"><div class="lb"><span>饱和度</span><b>0</b></div><div class="sl"><em style="width:50%"></em><i style="left:50%"></i></div></div>
+        <div class="sel">色调曲线：默认 <span>▾</span></div>
+        <div class="btn-w">应用到全部选中</div>
+      </div>
+    </div>
+    <div class="film compact">
+      <span class="th t1 sel"></span><span class="th t2"></span><span class="th t3"></span><span class="th t4"></span>
+      <span class="th t5"></span><span class="th t6"></span><span class="th t7"></span><span class="th t8"></span>
+      <span class="cnt">1 / 8 · 紧凑 64</span>
+    </div>
+    <div class="ebar">
+      <span class="st">编辑中 · 未保存</span>
+      <span class="grow"></span>
+      <span class="txt">取消</span>
+      <span class="ghost">另存为…</span>
+      <span class="done"><svg><use href="#ic-check"/></svg>完成</span>
+    </div>
+  </div>
+  <div class="anno">
+    <span><b>编辑态三信号（全留，分工不重叠）：</b>①<span class="k">悬浮条「完成」实心</span>=动作+最强"编辑中"指示（替代原分段槽选中态）；②<span class="k">chip 未保存</span>=保存状态（仅有改动时出现，不单独承担定位）；③<span class="k">工具列+参数面板展开</span>=空间信号（不依赖按钮，最稳定）。<b>只留其一不够：</b>无改动时 chip 不显示，仅靠 chip 会"隐身"；面板可被收起，仅靠面板会丢信号——故激活钮+面板常驻互为兜底。</span>
+    <span style="flex:none;width:430px"><b>编辑态悬浮条：</b>与看图态同一条，浏览钮保留（F/W/0/+− 仍作用画布），仅右端换 <span class="k">[批量][完成]</span>；「完成」与底栏完成同 handler 镜像，S4 拦截（<b>保存并批量/放弃并批量</b>）继续兜底切批量路径。</span>
+  </div>
+</section>
+
+<!-- ============ 4 编辑态 深 ============ -->
+<section class="board" data-theme="dark" id="edit-dark">
+  <div class="cap"><span class="tag">方案④</span>编辑态 · 深色 <span class="sub">同结构，令牌切深；chip、完成实心钮、参数面板全套深色</span></div>
+  <div class="win">
+    <div class="tp">
+      <span class="app"><span class="logo">图</span>图工具</span>
+      <span class="fn">demo1.png</span><span class="chip"><i></i>未保存</span>
+      <span class="grow"></span>
+      <span class="theme-cap"><span class="lab">主题</span><span>☀</span><span class="on">🌙</span></span>
+      <span class="vsep"></span>
+      <span class="about">关于</span>
+      <span class="wctl"><span>—</span><span>▢</span><span>✕</span></span>
+    </div>
+    <div class="stage">
+      <div class="toolcol">
+        <span class="tb on"><svg><use href="#ic-slider"/></svg></span>
+        <span class="tb"><svg><use href="#ic-crop"/></svg></span>
+        <span class="tb"><svg><use href="#ic-rot"/></svg></span>
+        <span class="tb"><svg><use href="#ic-brush"/></svg></span>
+        <span class="tb"><svg><use href="#ic-text"/></svg></span>
+        <span class="tb"><svg><use href="#ic-shape"/></svg></span>
+      </div>
+      <div class="canvas">
+        <div class="ph"><span class="sky"></span><span class="glyph">demo1.png · 调色中</span></div>
+        <div class="dock">
+          <span class="db ico">‹</span><span class="db ico">›</span>
+          <span class="ds"></span>
+          <span class="db ico">−</span><span class="slider"><em></em><i></i></span><span class="db ico">+</span>
+          <span class="ds"></span>
+          <span class="db">适应窗口</span><span class="db">1:1</span>
+          <span class="ds"></span>
+          <span class="db"><svg><use href="#ic-info"/></svg>图片信息</span>
+          <span class="db"><svg><use href="#ic-text"/></svg>提取文字</span>
+          <span class="db ico">⋯</span>
+          <span class="ds"></span>
+          <span class="batch"><svg><use href="#ic-batch"/></svg>批量</span>
+          <span class="go"><svg><use href="#ic-check"/></svg>完成</span>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="pt">调色 <span class="rst">重置</span></div>
+        <div class="grp"><div class="lb"><span>亮度</span><b>+12</b></div><div class="sl"><em style="width:62%"></em><i style="left:62%"></i></div></div>
+        <div class="grp"><div class="lb"><span>对比度</span><b>+6</b></div><div class="sl"><em style="width:56%"></em><i style="left:56%"></i></div></div>
+        <div class="grp"><div class="lb"><span>饱和度</span><b>0</b></div><div class="sl"><em style="width:50%"></em><i style="left:50%"></i></div></div>
+        <div class="sel">色调曲线：默认 <span>▾</span></div>
+        <div class="btn-w">应用到全部选中</div>
+      </div>
+    </div>
+    <div class="film compact">
+      <span class="th t1 sel"></span><span class="th t2"></span><span class="th t3"></span><span class="th t4"></span>
+      <span class="th t5"></span><span class="th t6"></span><span class="th t7"></span><span class="th t8"></span>
+      <span class="cnt">1 / 8 · 紧凑 64</span>
+    </div>
+    <div class="ebar">
+      <span class="st">编辑中 · 未保存</span>
+      <span class="grow"></span>
+      <span class="txt">取消</span>
+      <span class="ghost">另存为…</span>
+      <span class="done"><svg><use href="#ic-check"/></svg>完成</span>
+    </div>
+  </div>
+  <div class="anno"><span><b>深色编辑态：</b>三信号与浅色完全同构，令牌切换即可，无独立逻辑。</span></div>
+</section>
+</body>
+</html>

@@ -1,0 +1,14 @@
+count 23
+['generic', 'amazon_main_2000', 'amazon_main_1600', 'taobao_sq_800', 'taobao_sq_1440', 'taobao_34_750x1000', 'taobao_34_1440x1920', 'tmall_main_800', 'jd_main_800', 'jd_main_1000', 'pdd_main_800', 'pdd_sq_1440', 'pdd_34_750x1000', 'pdd_white_480', 'pdd_act_750x352', 'ks_sq_800', 'ks_34_750x1000', 'xhs_sq_800', 'xhs_34_750x1000', 'doudian_sq_1500', 'doudian_34_750x1000', 'doudian_34_guide_600x800', 'doudian_detail_1290']
+['通用', '亚马逊', '淘宝', '天猫', '京东', '拼多多', '快手小店', '小红书', '抖店', '自定义']
+validate errors: 0
+通用 1 ['generic']
+亚马逊 2 ['amazon_main_2000', 'amazon_main_1600']
+淘宝 4 ['taobao_sq_800', 'taobao_sq_1440', 'taobao_34_750x1000', 'taobao_34_1440x1920']
+天猫 1 ['tmall_main_800']
+京东 2 ['jd_main_800', 'jd_main_1000']
+拼多多 5 ['pdd_main_800', 'pdd_sq_1440', 'pdd_34_750x1000', 'pdd_white_480', 'pdd_act_750x352']
+快手小店 2 ['ks_sq_800', 'ks_34_750x1000']
+小红书 2 ['xhs_sq_800', 'xhs_34_750x1000']
+抖店 4 ['doudian_sq_1500', 'doudian_34_750x1000', 'doudian_34_guide_600x800', 'doudian_detail_1290']
+自定义 0 []

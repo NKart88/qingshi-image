@@ -1,0 +1,25 @@
+[PASS] T1a 胶片条底板圆角 QSS
+    old='' (want '', red=True)  new=('filmStrip', True) (green=True)
+[PASS] T1b 滚动条隐藏策略
+    old=<ScrollBarPolicy.ScrollBarAsNeeded: 0> (want <ScrollBarPolicy.ScrollBarAsNeeded: 0>, red=True)  new=<ScrollBarPolicy.ScrollBarAlwaysOff: 1> (green=True)
+[PASS] T1c 滚动区高度（旧 cell+12 / 新 cell+4）
+    old=138 (want 138, red=True)  new=130 (green=True)
+[PASS] T1d 档位 chip 高度（全局 min-height:30 撑高）
+    old=32 (want 32, red=True)  new=22 (green=True)
+    (M 档 cell=126px, old scroll=138, new scroll=130, old chip=32, new chip=22)
+[PASS] T2a 预览边缘像素 alpha（旧 0=真机透黑 / 新 >200）
+    old=0 (want 0, red=True)  new=250 (green=True)
+[PASS] T2b 预览边缘像素亮度（黑 / 浅色卡面）
+    old=(0, 0, 0) (want (0, 0, 0), red=True)  new=(255, 255, 255) (green=True)
+    new preview size=140x140 (old 156x156, 圆角外留白 4px=黑框来源)
+[PASS] T3a 缩略图生成源边长（DPR2）
+    old=(False, 280) (want (False, 280), red=True)  new=420 (green=True)
+[PASS] T3b 缓存键红线（sha1(path+mtime+size)，不含尺寸）
+    old='8411c97d586927afd0361039eca99d8c06fbfc88' (want '8411c97d586927afd0361039eca99d8c06fbfc88', red=True)  new='8411c97d586927afd0361039eca99d8c06fbfc88' (green=True)
+    new: 1.0→280 1.5→315 2.0→420
+[PASS] T4a 翻页圆钮尺寸（旧 42x30 扁椭圆 / 新 42x42 正圆）
+    old=(42, 30) (want (42, 30), red=True)  new=(42, 42) (green=True)
+[PASS] T4b 翻页圆钮底色（旧白 / 新浅灰）
+    old=(255, 255, 255) (want (255, 255, 255), red=True)  new=(236, 238, 242) (green=True)
+
+FAILS=0

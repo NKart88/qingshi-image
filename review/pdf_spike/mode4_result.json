@@ -1,0 +1,1114 @@
+[
+  {
+    "样本": "a_text_layer",
+    "口径": "mode4a",
+    "fit": true,
+    "subset": false,
+    "subset错误": "",
+    "bytes": 24795967,
+    "耗时s": 1.78,
+    "校验": {
+      "旧文全部消失": true,
+      "新文全部存在": true
+    },
+    "编辑明细": [
+      {
+        "old": "1,234.56",
+        "new": "9,876.54",
+        "命中": 1,
+        "字体策略": "system",
+        "原字体": "MicrosoftYaHei",
+        "插入名": "F4",
+        "原字号": 11.0,
+        "缩放": 1.0,
+        "新字号": 11.0,
+        "新文宽": 44.0,
+        "原框宽": 44.0,
+        "超宽": false,
+        "位置": [
+          445.0,
+          275.0
+        ]
+      },
+      {
+        "old": "1,234.56",
+        "new": "9,876.54",
+        "命中": 1,
+        "字体策略": "system",
+        "原字体": "MicrosoftYaHei",
+        "插入名": "F4",
+        "原字号": 13.0,
+        "缩放": 1.0,
+        "新字号": 13.0,
+        "新文宽": 52.0,
+        "原框宽": 51.9,
+        "超宽": false,
+        "位置": [
+          105.0,
+          354.0
+        ]
+      },
+      {
+        "old": "1,234.56",
+        "new": "9,876.54",
+        "命中": 1,
+        "字体策略": "system",
+        "原字体": "Helvetica",
+        "插入名": "F4",
+        "原字号": 10.0,
+        "缩放": 0.973,
+        "新字号": 9.73,
+        "新文宽": 38.9,
+        "原框宽": 38.9,
+        "超宽": true,
+        "位置": [
+          256.9,
+          414.0
+        ]
+      },
+      {
+        "old": "2026-01-15",
+        "new": "2026-12-21",
+        "命中": 1,
+        "字体策略": "system",
+        "原字体": "MicrosoftYaHei",
+        "插入名": "F4",
+        "原字号": 12.0,
+        "缩放": 1.0,
+        "新字号": 12.0,
+        "新文宽": 66.7,
+        "原框宽": 66.6,
+        "超宽": false,
+        "位置": [
+          130.0,
+          162.0
+        ]
+      },
+      {
+        "old": "帐号",
+        "new": "账号",
+        "命中": 1,
+        "字体策略": "system",
+        "原字体": "MicrosoftYaHei",
+        "插入名": "F4",
+        "原字号": 12.0,
+        "缩放": 1.0,
+        "新字号": 12.0,
+        "新文宽": 24.0,
+        "原框宽": 24.0,
+        "超宽": false,
+        "位置": [
+          64.0,
+          188.0
+        ]
+      },
+      {
+        "old": "示例科技有限公司",
+        "new": "示例科技集团股份有限公司",
+        "命中": 1,
+        "字体策略": "system",
+        "原字体": "MicrosoftYaHei",
+        "插入名": "F4",
+        "原字号": 12.0,
+        "缩放": 0.667,
+        "新字号": 8.0,
+        "新文宽": 96.0,
+        "原框宽": 96.0,
+        "超宽": true,
+        "位置": [
+          130.0,
+          110.0
+        ]
+      }
+    ],
+    "字体_改前": [
+      {
+        "basefont": "Microsoft YaHei Regular",
+        "ext": "ttf",
+        "type": "Type0",
+        "bytes": 19583608
+      },
+      {
+        "basefont": "Helvetica",
+        "ext": "n/a",
+        "type": "Type1",
+        "bytes": 0
+      }
+    ],
+    "字体_改后": [
+      {
+        "basefont": "Microsoft YaHei Regular",
+        "ext": "ttf",
+        "type": "Type0",
+        "bytes": 19583608
+      },
+      {
+        "basefont": "Helvetica",
+        "ext": "n/a",
+        "type": "Type1",
+        "bytes": 0
+      },
+      {
+        "basefont": "Microsoft YaHei Regular",
+        "ext": "ttf",
+        "type": "Type0",
+        "bytes": 19583608
+      }
+    ]
+  },
+  {
+    "样本": "a_text_layer",
+    "口径": "mode4b",
+    "fit": true,
+    "subset": true,
+    "subset错误": "",
+    "bytes": 100813,
+    "耗时s": 1.05,
+    "校验": {
+      "旧文全部消失": true,
+      "新文全部存在": true
+    },
+    "编辑明细": [
+      {
+        "old": "1,234.56",
+        "new": "9,876.54",
+        "命中": 1,
+        "字体策略": "system",
+        "原字体": "MicrosoftYaHei",
+        "插入名": "F4",
+        "原字号": 11.0,
+        "缩放": 1.0,
+        "新字号": 11.0,
+        "新文宽": 44.0,
+        "原框宽": 44.0,
+        "超宽": false,
+        "位置": [
+          445.0,
+          275.0
+        ]
+      },
+      {
+        "old": "1,234.56",
+        "new": "9,876.54",
+        "命中": 1,
+        "字体策略": "system",
+        "原字体": "MicrosoftYaHei",
+        "插入名": "F4",
+        "原字号": 13.0,
+        "缩放": 1.0,
+        "新字号": 13.0,
+        "新文宽": 52.0,
+        "原框宽": 51.9,
+        "超宽": false,
+        "位置": [
+          105.0,
+          354.0
+        ]
+      },
+      {
+        "old": "1,234.56",
+        "new": "9,876.54",
+        "命中": 1,
+        "字体策略": "system",
+        "原字体": "Helvetica",
+        "插入名": "F4",
+        "原字号": 10.0,
+        "缩放": 0.973,
+        "新字号": 9.73,
+        "新文宽": 38.9,
+        "原框宽": 38.9,
+        "超宽": true,
+        "位置": [
+          256.9,
+          414.0
+        ]
+      },
+      {
+        "old": "2026-01-15",
+        "new": "2026-12-21",
+        "命中": 1,
+        "字体策略": "system",
+        "原字体": "MicrosoftYaHei",
+        "插入名": "F4",
+        "原字号": 12.0,
+        "缩放": 1.0,
+        "新字号": 12.0,
+        "新文宽": 66.7,
+        "原框宽": 66.6,
+        "超宽": false,
+        "位置": [
+          130.0,
+          162.0
+        ]
+      },
+      {
+        "old": "帐号",
+        "new": "账号",
+        "命中": 1,
+        "字体策略": "system",
+        "原字体": "MicrosoftYaHei",
+        "插入名": "F4",
+        "原字号": 12.0,
+        "缩放": 1.0,
+        "新字号": 12.0,
+        "新文宽": 24.0,
+        "原框宽": 24.0,
+        "超宽": false,
+        "位置": [
+          64.0,
+          188.0
+        ]
+      },
+      {
+        "old": "示例科技有限公司",
+        "new": "示例科技集团股份有限公司",
+        "命中": 1,
+        "字体策略": "system",
+        "原字体": "MicrosoftYaHei",
+        "插入名": "F4",
+        "原字号": 12.0,
+        "缩放": 0.667,
+        "新字号": 8.0,
+        "新文宽": 96.0,
+        "原框宽": 96.0,
+        "超宽": true,
+        "位置": [
+          130.0,
+          110.0
+        ]
+      }
+    ],
+    "字体_改前": [
+      {
+        "basefont": "Microsoft YaHei Regular",
+        "ext": "ttf",
+        "type": "Type0",
+        "bytes": 19583608
+      },
+      {
+        "basefont": "Helvetica",
+        "ext": "n/a",
+        "type": "Type1",
+        "bytes": 0
+      }
+    ],
+    "字体_改后": [
+      {
+        "basefont": "DHDKHS+Microsoft YaHei Regular",
+        "ext": "ttf",
+        "type": "Type0",
+        "bytes": 241630
+      },
+      {
+        "basefont": "Helvetica",
+        "ext": "n/a",
+        "type": "Type1",
+        "bytes": 0
+      },
+      {
+        "basefont": "DHDKHS+Microsoft YaHei Regular",
+        "ext": "ttf",
+        "type": "Type0",
+        "bytes": 241630
+      }
+    ]
+  },
+  {
+    "样本": "b_subset_design",
+    "口径": "mode4a",
+    "fit": true,
+    "subset": false,
+    "subset错误": "",
+    "bytes": 12460372,
+    "耗时s": 0.92,
+    "校验": {
+      "旧文全部消失": false,
+      "新文全部存在": true
+    },
+    "编辑明细": [
+      {
+        "old": "1,234.56",
+        "new": "9,876.54",
+        "命中": 1,
+        "字体策略": "system",
+        "原字体": "Microsoft YaHei Regular",
+        "插入名": "F4",
+        "原字号": 13.0,
+        "缩放": 1.0,
+        "新字号": 13.0,
+        "新文宽": 52.0,
+        "原框宽": 51.9,
+        "超宽": false,
+        "位置": [
+          430.0,
+          288.0
+        ]
+      },
+      {
+        "old": "1,234.56",
+        "new": "9,876.54",
+        "命中": 1,
+        "字体策略": "embedded",
+        "原字体": "Microsoft YaHei Regular",
+        "插入名": "F4",
+        "原字号": 11.0,
+        "缩放": 1.0,
+        "新字号": 11.0,
+        "新文宽": 44.0,
+        "原框宽": 44.0,
+        "超宽": false,
+        "位置": [
+          183.0,
+          466.0
+        ]
+      },
+      {
+        "old": "2026-01-15",
+        "new": "2026-12-21",
+        "命中": 1,
+        "字体策略": "embedded",
+        "原字体": "Microsoft YaHei Regular",
+        "插入名": "F4",
+        "原字号": 13.0,
+        "缩放": 1.0,
+        "新字号": 13.0,
+        "新文宽": 72.2,
+        "原框宽": 72.2,
+        "超宽": false,
+        "位置": [
+          288.4,
+          182.0
+        ]
+      },
+      {
+        "old": "2026-01-15",
+        "new": "2026-12-21",
+        "命中": 1,
+        "字体策略": "embedded",
+        "原字体": "Microsoft YaHei Regular",
+        "插入名": "F4",
+        "原字号": 11.0,
+        "缩放": 1.0,
+        "新字号": 11.0,
+        "新文宽": 61.1,
+        "原框宽": 61.1,
+        "超宽": false,
+        "位置": [
+          231.7,
+          466.0
+        ]
+      },
+      {
+        "old": "中文正文",
+        "new": "中文正文已改写",
+        "命中": 1,
+        "字体策略": "embedded",
+        "原字体": "Microsoft YaHei Regular",
+        "插入名": "F4",
+        "原字号": 11.0,
+        "缩放": 0.6,
+        "新字号": 6.6,
+        "新文宽": 46.2,
+        "原框宽": 44.0,
+        "超宽": true,
+        "位置": [
+          84.0,
+          444.0
+        ]
+      }
+    ],
+    "字体_改前": [
+      {
+        "basefont": "TBSOJF+Microsoft YaHei Regular",
+        "ext": "ttf",
+        "type": "Type0",
+        "bytes": 227646
+      }
+    ],
+    "字体_改后": [
+      {
+        "basefont": "TBSOJF+Microsoft YaHei Regular",
+        "ext": "ttf",
+        "type": "Type0",
+        "bytes": 227646
+      },
+      {
+        "basefont": "Microsoft YaHei Regular",
+        "ext": "ttf",
+        "type": "Type0",
+        "bytes": 19583608
+      }
+    ]
+  },
+  {
+    "样本": "b_subset_design",
+    "口径": "mode4b",
+    "fit": true,
+    "subset": true,
+    "subset错误": "",
+    "bytes": 98319,
+    "耗时s": 0.34,
+    "校验": {
+      "旧文全部消失": false,
+      "新文全部存在": true
+    },
+    "编辑明细": [
+      {
+        "old": "1,234.56",
+        "new": "9,876.54",
+        "命中": 1,
+        "字体策略": "system",
+        "原字体": "Microsoft YaHei Regular",
+        "插入名": "F4",
+        "原字号": 13.0,
+        "缩放": 1.0,
+        "新字号": 13.0,
+        "新文宽": 52.0,
+        "原框宽": 51.9,
+        "超宽": false,
+        "位置": [
+          430.0,
+          288.0
+        ]
+      },
+      {
+        "old": "1,234.56",
+        "new": "9,876.54",
+        "命中": 1,
+        "字体策略": "embedded",
+        "原字体": "Microsoft YaHei Regular",
+        "插入名": "F4",
+        "原字号": 11.0,
+        "缩放": 1.0,
+        "新字号": 11.0,
+        "新文宽": 44.0,
+        "原框宽": 44.0,
+        "超宽": false,
+        "位置": [
+          183.0,
+          466.0
+        ]
+      },
+      {
+        "old": "2026-01-15",
+        "new": "2026-12-21",
+        "命中": 1,
+        "字体策略": "embedded",
+        "原字体": "Microsoft YaHei Regular",
+        "插入名": "F4",
+        "原字号": 13.0,
+        "缩放": 1.0,
+        "新字号": 13.0,
+        "新文宽": 72.2,
+        "原框宽": 72.2,
+        "超宽": false,
+        "位置": [
+          288.4,
+          182.0
+        ]
+      },
+      {
+        "old": "2026-01-15",
+        "new": "2026-12-21",
+        "命中": 1,
+        "字体策略": "embedded",
+        "原字体": "Microsoft YaHei Regular",
+        "插入名": "F4",
+        "原字号": 11.0,
+        "缩放": 1.0,
+        "新字号": 11.0,
+        "新文宽": 61.1,
+        "原框宽": 61.1,
+        "超宽": false,
+        "位置": [
+          231.7,
+          466.0
+        ]
+      },
+      {
+        "old": "中文正文",
+        "new": "中文正文已改写",
+        "命中": 1,
+        "字体策略": "embedded",
+        "原字体": "Microsoft YaHei Regular",
+        "插入名": "F4",
+        "原字号": 11.0,
+        "缩放": 0.6,
+        "新字号": 6.6,
+        "新文宽": 46.2,
+        "原框宽": 44.0,
+        "超宽": true,
+        "位置": [
+          84.0,
+          444.0
+        ]
+      }
+    ],
+    "字体_改前": [
+      {
+        "basefont": "TBSOJF+Microsoft YaHei Regular",
+        "ext": "ttf",
+        "type": "Type0",
+        "bytes": 227646
+      }
+    ],
+    "字体_改后": [
+      {
+        "basefont": "TBSOJF+Microsoft YaHei Regular",
+        "ext": "ttf",
+        "type": "Type0",
+        "bytes": 226718
+      },
+      {
+        "basefont": "QCVYIX+Microsoft YaHei Regular",
+        "ext": "ttf",
+        "type": "Type0",
+        "bytes": 192088
+      }
+    ]
+  },
+  {
+    "样本": "d_real_w3c_dummy",
+    "口径": "mode4a",
+    "fit": true,
+    "subset": false,
+    "subset错误": "",
+    "bytes": 12412067,
+    "耗时s": 0.93,
+    "校验": {
+      "旧文全部消失": true,
+      "新文全部存在": true
+    },
+    "编辑明细": [
+      {
+        "old": "Dummy",
+        "new": "Sample",
+        "命中": 1,
+        "字体策略": "system",
+        "原字体": "Arial-BoldMT",
+        "插入名": "F4",
+        "原字号": 16.1,
+        "缩放": 1.0,
+        "新字号": 16.1,
+        "新文宽": 57.0,
+        "原框宽": 59.1,
+        "超宽": false,
+        "位置": [
+          56.8,
+          83.9
+        ]
+      }
+    ],
+    "字体_改前": [
+      {
+        "basefont": "BAAAAA+Arial-BoldMT",
+        "ext": "ttf",
+        "type": "TrueType",
+        "bytes": 23164
+      }
+    ],
+    "字体_改后": [
+      {
+        "basefont": "BAAAAA+Arial-BoldMT",
+        "ext": "ttf",
+        "type": "TrueType",
+        "bytes": 23164
+      },
+      {
+        "basefont": "Microsoft YaHei Regular",
+        "ext": "ttf",
+        "type": "Type0",
+        "bytes": 19583608
+      }
+    ]
+  },
+  {
+    "样本": "d_real_w3c_dummy",
+    "口径": "mode4b",
+    "fit": true,
+    "subset": true,
+    "subset错误": "",
+    "bytes": 47304,
+    "耗时s": 0.24,
+    "校验": {
+      "旧文全部消失": true,
+      "新文全部存在": true
+    },
+    "编辑明细": [
+      {
+        "old": "Dummy",
+        "new": "Sample",
+        "命中": 1,
+        "字体策略": "system",
+        "原字体": "Arial-BoldMT",
+        "插入名": "F4",
+        "原字号": 16.1,
+        "缩放": 1.0,
+        "新字号": 16.1,
+        "新文宽": 57.0,
+        "原框宽": 59.1,
+        "超宽": false,
+        "位置": [
+          56.8,
+          83.9
+        ]
+      }
+    ],
+    "字体_改前": [
+      {
+        "basefont": "BAAAAA+Arial-BoldMT",
+        "ext": "ttf",
+        "type": "TrueType",
+        "bytes": 23164
+      }
+    ],
+    "字体_改后": [
+      {
+        "basefont": "BAAAAA+Arial-BoldMT",
+        "ext": "ttf",
+        "type": "TrueType",
+        "bytes": 17221
+      },
+      {
+        "basefont": "FRYCIF+Microsoft YaHei Regular",
+        "ext": "ttf",
+        "type": "Type0",
+        "bytes": 189404
+      }
+    ]
+  },
+  {
+    "样本": "d_real_arxiv_1706.03762",
+    "口径": "mode4a",
+    "fit": true,
+    "subset": false,
+    "subset错误": "",
+    "bytes": 1874099,
+    "耗时s": 0.16,
+    "校验": {
+      "旧文全部消失": true,
+      "新文全部存在": true
+    },
+    "编辑明细": [
+      {
+        "old": "2017",
+        "new": "2026",
+        "命中": 1,
+        "字体策略": "embedded",
+        "原字体": "AECCXO+NimbusRomNo9L-Regu",
+        "插入名": "F84",
+        "原字号": 8.97,
+        "缩放": 1.0,
+        "新字号": 8.97,
+        "新文宽": 17.9,
+        "原框宽": 17.9,
+        "超宽": false,
+        "位置": [
+          350.3,
+          739.9
+        ]
+      },
+      {
+        "old": "Attention",
+        "new": "Transformer",
+        "命中": 1,
+        "字体策略": "embedded",
+        "原字体": "RCUMTF+NimbusRomNo9L-Medi",
+        "插入名": "F87",
+        "原字号": 17.22,
+        "缩放": 0.73,
+        "新字号": 12.57,
+        "新文宽": 69.8,
+        "原框宽": 69.8,
+        "超宽": true,
+        "位置": [
+          211.5,
+          162.0
+        ]
+      },
+      {
+        "old": "Attention",
+        "new": "Transformer",
+        "命中": 1,
+        "字体策略": "embedded",
+        "原字体": "AECCXO+NimbusRomNo9L-Regu",
+        "插入名": "F84",
+        "原字号": 10.06,
+        "缩放": 0.707,
+        "新字号": 7.12,
+        "新文宽": 35.6,
+        "原框宽": 35.6,
+        "超宽": true,
+        "位置": [
+          432.6,
+          442.8
+        ]
+      },
+      {
+        "old": "Attention",
+        "new": "Transformer",
+        "命中": 1,
+        "字体策略": "embedded",
+        "原字体": "AECCXO+NimbusRomNo9L-Regu",
+        "插入名": "F84",
+        "原字号": 9.86,
+        "缩放": 0.693,
+        "新字号": 6.84,
+        "新文宽": 34.2,
+        "原框宽": 34.2,
+        "超宽": true,
+        "位置": [
+          143.9,
+          464.6
+        ]
+      },
+      {
+        "old": "Attention",
+        "new": "Transformer",
+        "命中": 1,
+        "字体策略": "embedded",
+        "原字体": "AECCXO+NimbusRomNo9L-Regu",
+        "插入名": "F84",
+        "原字号": 8.88,
+        "缩放": 0.694,
+        "新字号": 6.16,
+        "新文宽": 30.8,
+        "原框宽": 30.8,
+        "超宽": true,
+        "位置": [
+          282.7,
+          605.9
+        ]
+      },
+      {
+        "old": "Attention",
+        "new": "Transformer",
+        "命中": 1,
+        "字体策略": "embedded",
+        "原字体": "AECCXO+NimbusRomNo9L-Regu",
+        "插入名": "F84",
+        "原字号": 8.88,
+        "缩放": 0.693,
+        "新字号": 6.15,
+        "新文宽": 30.8,
+        "原框宽": 30.8,
+        "超宽": true,
+        "位置": [
+          306.2,
+          625.8
+        ]
+      },
+      {
+        "old": "Attention",
+        "new": "Transformer",
+        "命中": 1,
+        "字体策略": "embedded",
+        "原字体": "AECCXO+NimbusRomNo9L-Regu",
+        "插入名": "F84",
+        "原字号": 9.02,
+        "缩放": 0.704,
+        "新字号": 6.35,
+        "新文宽": 31.7,
+        "原框宽": 31.7,
+        "超宽": true,
+        "位置": [
+          108.0,
+          635.7
+        ]
+      }
+    ],
+    "字体_改前": [
+      {
+        "basefont": "HPHIWG+CMSY7",
+        "ext": "pfa",
+        "type": "Type1",
+        "bytes": 8495
+      },
+      {
+        "basefont": "XEXHSJ+SFTT1000",
+        "ext": "pfa",
+        "type": "Type1",
+        "bytes": 28319
+      },
+      {
+        "basefont": "EHCAGL+CMSY6",
+        "ext": "pfa",
+        "type": "Type1",
+        "bytes": 8101
+      },
+      {
+        "basefont": "AECCXO+NimbusRomNo9L-Regu",
+        "ext": "pfa",
+        "type": "Type1",
+        "bytes": 20730
+      },
+      {
+        "basefont": "RCUMTF+NimbusRomNo9L-Medi",
+        "ext": "pfa",
+        "type": "Type1",
+        "bytes": 16007
+      },
+      {
+        "basefont": "Times-Roman",
+        "ext": "n/a",
+        "type": "Type1",
+        "bytes": 0
+      }
+    ],
+    "字体_改后": [
+      {
+        "basefont": "AECCXO+NimbusRomNo9L-Regu",
+        "ext": "pfa",
+        "type": "Type1",
+        "bytes": 20730
+      },
+      {
+        "basefont": "RCUMTF+NimbusRomNo9L-Medi",
+        "ext": "pfa",
+        "type": "Type1",
+        "bytes": 16007
+      },
+      {
+        "basefont": "HPHIWG+CMSY7",
+        "ext": "pfa",
+        "type": "Type1",
+        "bytes": 8495
+      },
+      {
+        "basefont": "XEXHSJ+SFTT1000",
+        "ext": "pfa",
+        "type": "Type1",
+        "bytes": 28319
+      },
+      {
+        "basefont": "EHCAGL+CMSY6",
+        "ext": "pfa",
+        "type": "Type1",
+        "bytes": 8101
+      },
+      {
+        "basefont": "Times-Roman",
+        "ext": "n/a",
+        "type": "Type1",
+        "bytes": 0
+      }
+    ]
+  },
+  {
+    "样本": "d_real_arxiv_1706.03762",
+    "口径": "mode4b",
+    "fit": true,
+    "subset": true,
+    "subset错误": "",
+    "bytes": 1776024,
+    "耗时s": 0.21,
+    "校验": {
+      "旧文全部消失": true,
+      "新文全部存在": true
+    },
+    "编辑明细": [
+      {
+        "old": "2017",
+        "new": "2026",
+        "命中": 1,
+        "字体策略": "embedded",
+        "原字体": "AECCXO+NimbusRomNo9L-Regu",
+        "插入名": "F84",
+        "原字号": 8.97,
+        "缩放": 1.0,
+        "新字号": 8.97,
+        "新文宽": 17.9,
+        "原框宽": 17.9,
+        "超宽": false,
+        "位置": [
+          350.3,
+          739.9
+        ]
+      },
+      {
+        "old": "Attention",
+        "new": "Transformer",
+        "命中": 1,
+        "字体策略": "embedded",
+        "原字体": "RCUMTF+NimbusRomNo9L-Medi",
+        "插入名": "F87",
+        "原字号": 17.22,
+        "缩放": 0.73,
+        "新字号": 12.57,
+        "新文宽": 69.8,
+        "原框宽": 69.8,
+        "超宽": true,
+        "位置": [
+          211.5,
+          162.0
+        ]
+      },
+      {
+        "old": "Attention",
+        "new": "Transformer",
+        "命中": 1,
+        "字体策略": "embedded",
+        "原字体": "AECCXO+NimbusRomNo9L-Regu",
+        "插入名": "F84",
+        "原字号": 10.06,
+        "缩放": 0.707,
+        "新字号": 7.12,
+        "新文宽": 35.6,
+        "原框宽": 35.6,
+        "超宽": true,
+        "位置": [
+          432.6,
+          442.8
+        ]
+      },
+      {
+        "old": "Attention",
+        "new": "Transformer",
+        "命中": 1,
+        "字体策略": "embedded",
+        "原字体": "AECCXO+NimbusRomNo9L-Regu",
+        "插入名": "F84",
+        "原字号": 9.86,
+        "缩放": 0.693,
+        "新字号": 6.84,
+        "新文宽": 34.2,
+        "原框宽": 34.2,
+        "超宽": true,
+        "位置": [
+          143.9,
+          464.6
+        ]
+      },
+      {
+        "old": "Attention",
+        "new": "Transformer",
+        "命中": 1,
+        "字体策略": "embedded",
+        "原字体": "AECCXO+NimbusRomNo9L-Regu",
+        "插入名": "F84",
+        "原字号": 8.88,
+        "缩放": 0.694,
+        "新字号": 6.16,
+        "新文宽": 30.8,
+        "原框宽": 30.8,
+        "超宽": true,
+        "位置": [
+          282.7,
+          605.9
+        ]
+      },
+      {
+        "old": "Attention",
+        "new": "Transformer",
+        "命中": 1,
+        "字体策略": "embedded",
+        "原字体": "AECCXO+NimbusRomNo9L-Regu",
+        "插入名": "F84",
+        "原字号": 8.88,
+        "缩放": 0.693,
+        "新字号": 6.15,
+        "新文宽": 30.8,
+        "原框宽": 30.8,
+        "超宽": true,
+        "位置": [
+          306.2,
+          625.8
+        ]
+      },
+      {
+        "old": "Attention",
+        "new": "Transformer",
+        "命中": 1,
+        "字体策略": "embedded",
+        "原字体": "AECCXO+NimbusRomNo9L-Regu",
+        "插入名": "F84",
+        "原字号": 9.02,
+        "缩放": 0.704,
+        "新字号": 6.35,
+        "新文宽": 31.7,
+        "原框宽": 31.7,
+        "超宽": true,
+        "位置": [
+          108.0,
+          635.7
+        ]
+      }
+    ],
+    "字体_改前": [
+      {
+        "basefont": "HPHIWG+CMSY7",
+        "ext": "pfa",
+        "type": "Type1",
+        "bytes": 8495
+      },
+      {
+        "basefont": "XEXHSJ+SFTT1000",
+        "ext": "pfa",
+        "type": "Type1",
+        "bytes": 28319
+      },
+      {
+        "basefont": "EHCAGL+CMSY6",
+        "ext": "pfa",
+        "type": "Type1",
+        "bytes": 8101
+      },
+      {
+        "basefont": "AECCXO+NimbusRomNo9L-Regu",
+        "ext": "pfa",
+        "type": "Type1",
+        "bytes": 20730
+      },
+      {
+        "basefont": "RCUMTF+NimbusRomNo9L-Medi",
+        "ext": "pfa",
+        "type": "Type1",
+        "bytes": 16007
+      },
+      {
+        "basefont": "Times-Roman",
+        "ext": "n/a",
+        "type": "Type1",
+        "bytes": 0
+      }
+    ],
+    "字体_改后": [
+      {
+        "basefont": "AECCXO+NimbusRomNo9L-Regu",
+        "ext": "pfa",
+        "type": "Type1",
+        "bytes": 20730
+      },
+      {
+        "basefont": "RCUMTF+NimbusRomNo9L-Medi",
+        "ext": "pfa",
+        "type": "Type1",
+        "bytes": 16007
+      },
+      {
+        "basefont": "HPHIWG+CMSY7",
+        "ext": "pfa",
+        "type": "Type1",
+        "bytes": 8495
+      },
+      {
+        "basefont": "XEXHSJ+SFTT1000",
+        "ext": "pfa",
+        "type": "Type1",
+        "bytes": 28319
+      },
+      {
+        "basefont": "EHCAGL+CMSY6",
+        "ext": "pfa",
+        "type": "Type1",
+        "bytes": 8101
+      },
+      {
+        "basefont": "Times-Roman",
+        "ext": "n/a",
+        "type": "Type1",
+        "bytes": 0
+      }
+    ]
+  }
+]

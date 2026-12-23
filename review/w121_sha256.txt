@@ -1,0 +1,4 @@
+﻿W121 1.3.1 双 sha (2026-12-19)
+exe  dist\NkartImageEditor\NkartImageEditor.exe = 3bd82aa2c366b3bae4f520fe47afca5d91d77f7f4029200501b28ee5447be317
+setup dist\NkartSetup.exe = 90a8ce5f16d8f16a0b47b7e607ed49c2bd8ec0cc6ba6bc348396f4ebf199c9fa (48418780 B)
+旧包 dist_bak_20261218_7（1.3.0）

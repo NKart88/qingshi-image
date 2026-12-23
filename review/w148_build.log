@@ -1,0 +1,10 @@
+﻿python.exe : 212 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.11
+所在位置 行:1 字符: 237
++ ... NG='utf-8'; & C:\Python314\python.exe -m PyInstaller image_tool.spec  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (212 INFO: PyIns... hooks: 2026.11:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+213 INFO: Python: 3.14.6
+258 INFO: Platform: Windows-11-10.0.26300-SP0
+258 INFO: Python environment: C:\Python314

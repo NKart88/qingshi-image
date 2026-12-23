@@ -1,0 +1,125 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><style>
+:root{
+ --l-canvas:#f4f5f8;--l-card:#fff;--l-track:#eceef3;--l-brand:#4553d6;--l-brand-ink:#3a48c2;--l-brand-soft:#eef0fd;--l-sel:#e7ecfd;
+ --l-fg:#242a35;--l-fg-strong:#14161c;--l-fg-muted:#6b7488;--l-line:#e3e6ec;--l-line-input:#c9cfd9;
+ --d-canvas:#0b0d12;--d-card:#14171e;--d-track:#0d1016;--d-brand:#4f5fd6;--d-brand-ink:#97a5ff;--d-brand-soft:#1b2030;--d-sel:#232a3a;
+ --d-fg:#dfe5ef;--d-fg-strong:#f2f5fa;--d-fg-muted:#8a93a8;--d-line:#232936;--d-line-input:#5a6478;
+}
+*{box-sizing:border-box}body{margin:0;padding:22px;background:#1b1f27;font-family:"Microsoft YaHei UI","Segoe UI",sans-serif;color:#e8ecf3}
+h1{font-size:18px;margin:0 0 2px}.sub{font-size:12px;color:#9aa6c0;margin-bottom:16px;max-width:1120px;line-height:1.55}
+h2{font-size:14px;margin:22px 0 8px;color:#cdd6ea;border-left:3px solid #4553d6;padding-left:8px}
+.row{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+.cell{flex:1;min-width:300px}
+.cap-lbl{font-size:12px;margin:0 0 6px;color:#c9d2e6;font-weight:600}
+.cap-lbl .b{color:#ff9a94}.cap-lbl .a{color:#7ee89a}
+.stage{border-radius:12px;padding:16px 14px;display:flex;align-items:center;gap:14px}
+.stage.light{background:var(--l-canvas)}.stage.dark{background:var(--d-canvas)}
+.spacer{flex:1}
+/* ===== 分段控件 统一模板 ===== */
+.seg{display:inline-flex;align-items:center;padding:3px;border-radius:9px}
+.seg .tab{height:28px;padding:0 14px;border-radius:6px;font-size:13px;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;cursor:default}
+/* 统一后：槽底 + 实心brand选中 */
+.seg.new.light{background:var(--l-track)}
+.seg.new.dark{background:var(--d-track)}
+.seg.new .tab{background:transparent;font-weight:500}
+.seg.new.light .tab{color:var(--l-fg-muted)}
+.seg.new.dark .tab{color:var(--d-fg-muted)}
+.seg.new .tab.on{font-weight:600;color:#fff}
+.seg.new.light .tab.on{background:var(--l-brand)}
+.seg.new.dark .tab.on{background:var(--d-brand)}
+/* 改前复刻：看图|编辑 = 硬描边框 + 浅洗选中 */
+.seg.old-view.light{background:var(--l-card);border:1px solid var(--l-brand);border-radius:9px;padding:3px}
+.seg.old-view.light .tab{color:var(--l-fg)}
+.seg.old-view.light .tab.on{background:var(--l-brand-soft);color:var(--l-brand-ink);font-weight:700}
+/* 改前复刻：主题钮 = 白浮起 + 实心选中（保留，但外框与看图不一致） */
+.seg.old-theme.light{background:var(--l-card);border-radius:999px;padding:4px;box-shadow:0 2px 6px #1a224626}
+.seg.old-theme.light .tab{border-radius:999px;color:var(--l-fg)}
+.seg.old-theme.light .tab.on{background:var(--l-brand);color:#fff;font-weight:700}
+/* 简单|高级 现状=下拉 */
+.combo{display:inline-flex;align-items:center;gap:8px;height:30px;padding:0 10px;border-radius:8px;background:var(--l-card);border:1px solid var(--l-line-input);color:var(--l-fg);font-size:13px}
+.combo .ar{color:var(--l-fg-muted)}
+.vdiv{width:1px;height:22px;background:var(--l-line)}
+.stage.dark .vdiv{background:var(--d-line)}
+.wctl{display:inline-flex;gap:2px}.wctl .w{width:30px;height:26px;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;color:var(--l-fg-muted);font-size:14px}
+.stage.dark .wctl .w{color:var(--d-fg-muted)}
+.title{font-size:13px}.stage.light .title{color:var(--l-fg-muted)}.stage.dark .title{color:var(--d-fg-muted)}
+/* 规范卡 */
+.spec{background:#232a36;border-radius:12px;padding:16px 18px;font-size:13px;line-height:1.7;color:#d6deee;max-width:1120px}
+.spec b{color:#fff}.spec .k{color:#7ee89a}.spec .x{color:#ff9a94}.spec .c{color:#9db4ff}
+table{border-collapse:collapse;width:100%;max-width:1120px;font-size:12px;margin-top:6px}
+th,td{border:1px solid #333c4c;padding:6px 9px;text-align:left}th{background:#232a36;color:#cdd6ea}td code{color:#9db4ff;font-family:Consolas,monospace}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:middle;margin-right:5px;border:1px solid #444}
+</style></head><body>
+<h1>顶栏分段控件 统一规范</h1>
+<div class="sub">用户 18:29：「统一到这里，并且修改 统一风格与字体」。把主题切换钮（浅色｜深色）迁入顶栏，与 看图｜编辑、简单｜高级 做成<b>同一套分段控件</b>。当前两处选中态不一致（看图=浅洗底蓝字+硬描边框；主题钮=实心蓝底白字+白浮起框）。本稿统一为<b>一个口径</b>。</div>
+
+<h2>① 统一口径（推荐）</h2>
+<div class="spec">
+<b>选中态 = 实心 @brand 底 + 白字</b>（采用用户 18:28 圈选的那版，非看图的浅洗底）。<br>
+<b>外框 = 去掉硬描边</b>，改「槽底 track」：浅主题 <span class="c">@bg-sunken #eceef3</span> / 深主题 <span class="c">@bg-sunken #0d1016</span>，无 border、无阴影。<br>
+<b>取舍理由</b>：<span class="x">现状</span>看图用「硬描边框 + 浅洗内段」是框中框两层视觉，与全软件扁平单层方向（#W145/#W155）冲突，且浅洗选中态对比弱、和 hover 抢色；<span class="k">统一后</span>用「浅灰槽底 + 实心 brand 浮起段」——只有一层结构、选中态最清晰、与全软件唯一主操作（保存实心brand）同一语言，也是 Quark/iOS 分段标准。用户已用圈选实心版表态，故取实心。<br>
+<b>字体</b>：与全软件一致（Microsoft YaHei UI / 思源黑体，见 DESIGN.md）；选中 <span class="k">600</span>、未选 <span class="k">500</span>，字号统一 <span class="k">13px</span>，不再出现看图当前的 700 粗。<br>
+<b>尺寸</b>：控件高 <span class="k">34px</span>（含 track padding 3）、段高 <span class="k">28px</span>、段 padding <span class="k">0 14</span>、外圆角 <span class="k">9</span>、段圆角 <span class="k">6</span>、段间 gap 0（靠 padding 分隔）。
+</div>
+
+<h2>② 看图｜编辑 — before / after（浅 · 深）</h2>
+<div class="row">
+<div class="cell"><div class="cap-lbl"><span class="b">改前</span> 硬描边框 + 浅洗选中 + 700粗</div>
+<div class="stage light"><span class="title">会安芽庄13.jpg</span><span class="spacer"></span><span class="seg old-view light"><span class="tab on">看图</span><span class="tab">编辑</span></span></div></div>
+<div class="cell"><div class="cap-lbl"><span class="a">改后</span> 槽底 + 实心brand选中 + 600</div>
+<div class="stage light"><span class="title">会安芽庄13.jpg</span><span class="spacer"></span><span class="seg new light"><span class="tab on">看图</span><span class="tab">编辑</span></span></div></div>
+</div>
+<div class="row">
+<div class="cell"><div class="cap-lbl"><span class="b">改前</span> 深色</div>
+<div class="stage dark"><span class="title">会安芽庄13.jpg</span><span class="spacer"></span><span class="seg new dark"><span class="tab on">看图</span><span class="tab">编辑</span></span><span style="font-size:11px;color:#8a93a8">（深主题看图当前已是浅洗底，同样并入实心）</span></div></div>
+<div class="cell"><div class="cap-lbl"><span class="a">改后</span> 深色</div>
+<div class="stage dark"><span class="title">会安芽庄13.jpg</span><span class="spacer"></span><span class="seg new dark"><span class="tab on">看图</span><span class="tab">编辑</span></span></div></div>
+</div>
+
+<h2>③ 浅色｜深色 主题钮 — 迁入顶栏 before / after（浅 · 深）</h2>
+<div class="row">
+<div class="cell"><div class="cap-lbl"><span class="b">改前</span> 批量页独立 + 白浮起圆角框（胶囊）</div>
+<div class="stage light"><span class="spacer"></span><span class="seg old-theme light"><span class="tab on">浅色（主）</span><span class="tab">深色</span></span></div></div>
+<div class="cell"><div class="cap-lbl"><span class="a">改后</span> 顶栏内 + 与看图同款槽底实心</div>
+<div class="stage light"><span class="spacer"></span><span class="seg new light"><span class="tab on">浅色</span><span class="tab">深色</span></span></div></div>
+</div>
+<div class="row">
+<div class="cell"><div class="cap-lbl"><span class="a">改后</span> 深色主题下（选中段仍实心brand，槽底更深）</div>
+<div class="stage dark"><span class="spacer"></span><span class="seg new dark"><span class="tab on">浅色</span><span class="tab">深色</span></span></div></div>
+<div class="cell"><div class="cap-lbl">说明</div>
+<div class="spec" style="padding:10px 12px;font-size:12px;line-height:1.6">主题钮去掉「（主）」字样（顶栏空间紧、且"主"含义已由默认选中表达）；选中态与看图完全同款，不再用胶囊大圆角（统一为 r=9 外 / 6 段）。</div></div>
+</div>
+
+<h2>④ 简单模式｜高级模式（批量页 cmb_mode）— before / after</h2>
+<div class="row">
+<div class="cell"><div class="cap-lbl"><span class="b">改前</span> 下拉框（与分段控件不同形态）</div>
+<div class="stage light"><span class="combo">简单模式<span class="ar">▾</span></span></div></div>
+<div class="cell"><div class="cap-lbl"><span class="a">改后</span> 仅 2 选项 → 升级为同款分段控件（推荐）</div>
+<div class="stage light"><span class="seg new light"><span class="tab on">简单模式</span><span class="tab">高级模式</span></span></div></div>
+</div>
+<div class="spec" style="padding:10px 12px;font-size:12px">若批量页空间放不下分段宽度，则保留下拉但套同一字号/字重/高度/圆角；<b>只要形态是"二选一即时切换"就用分段</b>，下拉留给 3+ 选项。</div>
+
+<h2>⑤ 顶栏布局（#W145 三组化 + 主题钮落位）</h2>
+<div class="row">
+<div class="cell" style="flex:2"><div class="cap-lbl"><span class="a">改后整条顶栏</span> 视图组 | 主题组 | 窗口组</div>
+<div class="stage light" style="height:44px;padding:0 12px"><span class="title">会安芽庄13.jpg</span><span class="spacer"></span><span class="seg new light"><span class="tab on">看图</span><span class="tab">编辑</span></span><span class="vdiv"></span><span class="seg new light"><span class="tab on">浅色</span><span class="tab">深色</span></span><span class="vdiv"></span><span class="wctl"><span class="w">—</span><span class="w">▢</span><span class="w">✕</span></span></div>
+<div class="stage dark" style="height:44px;padding:0 12px;margin-top:8px"><span class="title">会安芽庄13.jpg</span><span class="spacer"></span><span class="seg new dark"><span class="tab on">看图</span><span class="tab">编辑</span></span><span class="vdiv"></span><span class="seg new dark"><span class="tab">浅色</span><span class="tab on">深色</span></span><span class="vdiv"></span><span class="wctl"><span class="w">—</span><span class="w">▢</span><span class="w">✕</span></span></div></div>
+</div>
+<div class="spec" style="padding:10px 12px;font-size:12px">落位口径：<b>主题钮放 看图｜编辑 右边</b>，两者同属"视图/模式"语义相邻；组间 @sp-8(16) + 1px @line 发丝竖线；窗口控件最右单独成组。理由：主题=全局视图开关，紧邻看图/编辑最自然；放最左会远离视线焦点且与标题抢位。</div>
+
+<h2>⑥ QSS 数值表（Coder 直抄）</h2>
+<table>
+<tr><th>属性</th><th>浅主题</th><th>深主题</th></tr>
+<tr><td>控件容器 background（track）</td><td><span class="sw" style="background:#eceef3"></span><code>#eceef3 @bg-sunken</code></td><td><span class="sw" style="background:#0d1016"></span><code>#0d1016 @bg-sunken</code></td></tr>
+<tr><td>容器 border</td><td colspan="2"><code>none</code>（去硬描边）· 去阴影</td></tr>
+<tr><td>容器 padding / radius</td><td colspan="2"><code>3px</code> / <code>border-radius:9px</code></td></tr>
+<tr><td>段 height / padding / radius</td><td colspan="2"><code>28px</code> / <code>0 14px</code> / <code>border-radius:6px</code></td></tr>
+<tr><td>段 font-size / 未选字重 / 选中字重</td><td colspan="2"><code>13px</code> / <code>500</code> / <code>600</code></td></tr>
+<tr><td>段 未选 color</td><td><span class="sw" style="background:#6b7488"></span><code>#6b7488 @fg-muted</code></td><td><span class="sw" style="background:#8a93a8"></span><code>#8a93a8 @fg-muted</code></td></tr>
+<tr><td>段 选中 background</td><td><span class="sw" style="background:#4553d6"></span><code>#4553d6 @brand</code></td><td><span class="sw" style="background:#4f5fd6"></span><code>#4f5fd6 @brand</code></td></tr>
+<tr><td>段 选中 color</td><td colspan="2"><code>#fff</code>（深主题同样白字，brand 已够深）</td></tr>
+<tr><td>段 hover（未选）</td><td><span class="sw" style="background:#e7ecfd"></span><code>#e7ecfd @bg-sel</code> 字→@fg</td><td><span class="sw" style="background:#232a3a"></span><code>#232a3a @bg-sel</code> 字→@fg</td></tr>
+<tr><td>顶栏组间</td><td colspan="2"><code>@sp-8=16</code> + <code>1px @line 竖线(高20)</code>；组内 <code>@sp-4=8</code></td></tr>
+</table>
+<div class="spec" style="margin-top:10px;padding:10px 12px;font-size:12px">⚠️ Qt 实现：分段控件用一组 <code>QPushButton</code> + <code>setCheckable(True)</code> + <code>QButtonGroup</code> 互斥，选中态走 <code>:checked</code> 伪态（QSS 支持），<b>不要</b>再用 border 画外框；槽底 track 用父 QWidget 的 background 或 QSS 容器选择器。动效遵循 #W143：状态色 QSS 瞬切，不加 transition。</div>
+</body></html>

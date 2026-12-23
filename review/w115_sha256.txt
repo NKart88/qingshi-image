@@ -1,0 +1,6 @@
+HEAD=3dd4924edd00cb0469eb2bbd5af660679c101f37
+EXE=dist\NkartImageEditor\NkartImageEditor.exe
+EXE_SHA256=ffe03da69609c71dcbe5ecfac28f3d9600bf365e0319c151eac597c6e4dd81cd
+SETUP=dist\NkartSetup.exe
+SETUP_SHA256=31eb33cabe2f2a2baff6d9c70de14e1edab31362808d26bfecb034dfeb46a827
+BUILD=build_w113_src (git archive of HEAD) 2026-12-18 final W113 1.3.0

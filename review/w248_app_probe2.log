@@ -1,0 +1,4 @@
+type <class 'bytes'> len 479818
+head b'c\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x15\x00\x00'
+marshal -> <class 'code'> <module>
+toc entry: (26744, 179464, 479818, 1, 's')

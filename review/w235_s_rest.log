@@ -1,0 +1,82 @@
+==================== 03 stage03 ====================
+[03] btn='预设（3）▾' hint='已选 3 个预设（多平台导出，文件名带预设后缀）'
+[03] menu at win-rel (386,-29) logical, k=2.00, menu 1320x2114 px
+[03-平台规格预设-菜单展开-深色.png] 3640x2048 287051 bytes OK
+[03b-平台规格预设-单选-深色.png] 3640x2048 334420 bytes OK
+[03] DONE 4.4s
+==================== 04 stage04 ====================
+[04] panel visible=True size=220x810 info={'width': 6000, 'height': 4000, 'frames': 1, 'pages': None}
+[04-看图页-超大图-胶片条-信息面板-深色.png] 3664x2072 393639 bytes OK
+[04] GIF info= {'width': 1200, 'height': 900, 'frames': 8, 'pages': None}
+[04b-看图页-GIF多帧-深色.png] 3664x2072 294943 bytes OK
+[04] PDF info= {'width': 0, 'height': 0, 'frames': 1, 'pages': 3}
+[04c-看图页-PDF多页-深色.png] 3664x2072 436407 bytes OK
+[04] DONE 5.6s
+==================== 05 stage05 ====================
+[05] undo enabled=True redo=False hist='已做 2 步 · 当前：调色' compare=True
+[05-编辑页调色-8滑杆-撤销栈-深色.png] 3664x2072 343597 bytes OK
+[05] DONE 4.0s
+==================== 06 stage06 ====================
+[06] hist='已做 18 步 · 当前：马赛克' undo=True img_size=PySide6.QtCore.QSize(1800, 1100)
+[06-马赛克打码-假证件-深色.png] 3664x2072 474337 bytes OK
+[06] DONE 6.4s
+==================== 07 stage07 ====================
+[07] OCR busy=False text=92 chars elapsed=23.7s
+[07] text head: 轻识 NK Image / 图片批量处理器 / 批量压缩·格式转换·提取文字 / 把图片拖进窗口，就能开始处理 / 支持JPG、PNG、WebP、BMP、PDF等格式 / 版本1.
+[07] dlg rel (1090,329) k=2.00 size 1320x1000
+[07-OCR提取文字-结果面板-深色.png] 3664x2072 287690 bytes OK
+[07] DONE 25.9s
+==================== 08 stage08 ====================
+[08] files: ['损坏示例-截断.jpg', '超大尺寸示例-20000x20000.png', '轻识好物-01-帆布托特包.jpg', '轻识好物-02-陶瓷马克杯.jpg', '轻识好物-03-无线头戴耳机.jpg', '轻识好物-04-保温随行杯.jpg', '轻识好物-05-轻便运动鞋.jpg', '轻识好物-06-桌面台灯.jpg', '轻识好物-07-落地绿植.jpg', '轻识好物-08-复古相机.jpg']
+qt.gui.imageio.jpeg: Corrupt JPEG data: premature end of data segment
+qt.gui.imageio: QImageIOHandler: Rejecting image as it exceeds the current allocation limit of 256 megabytes
+任务失败 src=C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\_w235_demo\batch\超大尺寸示例-20000x20000.png dst=C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\_w235_demo\_run_out\超大尺寸示例-20000x20000.jpg 阶段=-
+Traceback (most recent call last):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\app.py", line 358, in run
+    result = core.run_job(job=self.job, progress=prog,
+                          should_cancel=should_cancel)
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\core.py", line 3170, in run_job
+    result = compress_to_size(job, progress, should_cancel)
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\core.py", line 1550, in compress_to_size
+    raw_w, raw_h = read_size(job.src)      # 原始尺寸（构造 ffmpeg 裁剪滤镜要用）
+                   ~~~~~~~~~^^^^^^^^^
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\core.py", line 414, in read_size
+    with Image.open(path) as im:
+         ~~~~~~~~~~^^^^^^
+  File "C:\Users\82389\AppData\Roaming\Python\Python314\site-packages\PIL\Image.py", line 3689, in open
+    im = _open_core(fp, filename, prefix, formats)
+  File "C:\Users\82389\AppData\Roaming\Python\Python314\site-packages\PIL\Image.py", line 3678, in _open_core
+    _decompression_bomb_check(im.size)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\82389\AppData\Roaming\Python\Python314\site-packages\PIL\Image.py", line 3575, in _decompression_bomb_check
+    raise DecompressionBombError(msg)
+PIL.Image.DecompressionBombError: Image size (400000000 pixels) exceeds limit of 178956970 pixels, could be decompression bomb DOS attack.
+
+任务失败 src=C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\_w235_demo\batch\超大尺寸示例-20000x20000.png dst=C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\_w235_demo\_run_out\超大尺寸示例-20000x20000.jpg 阶段=-
+Traceback (most recent call last):
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\app.py", line 358, in run
+    result = core.run_job(job=self.job, progress=prog,
+                          should_cancel=should_cancel)
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\core.py", line 3170, in run_job
+    result = compress_to_size(job, progress, should_cancel)
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\core.py", line 1550, in compress_to_size
+    raw_w, raw_h = read_size(job.src)      # 原始尺寸（构造 ffmpeg 裁剪滤镜要用）
+                   ~~~~~~~~~^^^^^^^^^
+  File "C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\core.py", line 414, in read_size
+    with Image.open(path) as im:
+         ~~~~~~~~~~^^^^^^
+  File "C:\Users\82389\AppData\Roaming\Python\Python314\site-packages\PIL\Image.py", line 3689, in open
+    im = _open_core(fp, filename, prefix, formats)
+  File "C:\Users\82389\AppData\Roaming\Python\Python314\site-packages\PIL\Image.py", line 3678, in _open_core
+    _decompression_bomb_check(im.size)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\82389\AppData\Roaming\Python\Python314\site-packages\PIL\Image.py", line 3575, in _decompression_bomb_check
+    raise DecompressionBombError(msg)
+PIL.Image.DecompressionBombError: Image size (400000000 pixels) exceeds limit of 178956970 pixels, could be decompression bomb DOS attack.
+
+[08] batch 0.0s status: {'完成': 9, '失败': 1}
+[08] summary visible=False text='成功 9 张 · 源 673.95 KB → 585.47 KB（省 13%）'
+[08-结果回执-成功失败清单-深色.png] 3640x2048 229079 bytes OK
+[08] DONE 4.4s
+
+W235 SHOTS PASS (9/9)

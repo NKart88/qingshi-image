@@ -1,0 +1,11 @@
+==================== 02 stage02 ====================
+[02] win 1440x810 dpr 2.00
+[02] recording...
+[02] dropped -> rows=8
+[02] chip clicked
+[02] start clicked
+[02] batch settled at 6.40s
+[02] frames=68 ~3.4s rc=0 mp4=C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w235_shots\02-演示视频-16x9-无声.mp4 exists=True size=215231
+[02] DONE 15.6s
+
+W235 SHOTS PASS (1/1)

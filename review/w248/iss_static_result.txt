@@ -1,0 +1,140 @@
+FILE C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\installer.iss bytes=33630
+SECTIONS Files,Icons,InstallDelete,Languages,Registry,Run,Setup,Tasks,UninstallDelete,UninstallRun
+PASS  S0 #define AppVer "1.4.2"
+PASS  S0 VersionInfoVersion=1.4.2.0
+PASS  S0 VersionInfoProductVersion=1.4.2.0
+PASS  S0 OutputBaseFilename=QingshiSetup-1.4.2
+PASS  S0 iss 中不再含 1.4.1
+PASS  S1 [Tasks] 共 19 条（desktopicon + associmg + 17 个格式） :: tasks=19 assoc=17
+PASS  S1 17 个格式任务名与扩展一一对应 :: ['avif', 'bmp', 'dib', 'gif', 'ico', 'j2k', 'jp2', 'jpeg', 'jpg', 'jxl', 'pbm', 'pgm', 'png', 'ppm', 'tif', 'tiff', 'webp']
+PASS  S1 常见组 6 种 / 更多格式组 11 种 分组正确 :: common=关联图片格式（常见，可逐项勾选）： more=关联图片格式（更多格式）：
+PASS  S1 全部格式任务 + associmg 默认不勾（Flags: unchecked，opt-in） :: {'associmg': 'unchecked', 'assoc_png': 'unchecked', 'assoc_ico': 'unchecked'}
+PASS  S1 旧任务名 associmg 保留（老静默参数 /TASKS=associmg 仍可用）
+PASS  S2 [Registry] 87 条 HKCU 行（17×4 + Applications 2 + SupportedTypes 17） :: hkcu=87 all=87
+PASS  S2 87 条 HKCU 行全部带 ValueType: string（Inno 6.7.3 缺 ValueType 只建键不写值） :: missing=0 []
+PASS  S2 87 条 HKCU 行全部挂 Tasks 表达式 :: missing=0
+PASS  S2 Tasks 表达式无逗号列表（Inno 6.7.3 报 Invalid token ','） :: bad=0 []
+PASS  S2 Tasks 表达式全部是 `a or b` 形式且可解析 :: bad=0 []
+PASS  S2 Tasks 表达式里的任务名全部在 [Tasks] 中定义 :: bad=[]
+PASS  S2 每个格式 5 行（OpenWithProgids + ProgID + DefaultIcon + command + SupportedTypes） 且都挂 `assoc_<ext> or associmg`
+PASS  S2 Applications\QingshiImage.exe 两行挂全部 17 个格式 + associmg :: app_lines=2
+PASS  S3 [UninstallRun] 36 条（17 DelProgId + 17 DelOwP + DelApplications + 旧键兜底） :: n=36
+PASS  S3 卸载删除命令全部走 {#ClassesRoot}（冒烟不碰真实注册表） :: bad=0
+PASS  S3 RunOnceId 覆盖 17×2 + DelApplications 且不重复 :: missing=[] extra=[]
+PASS  S4 /TASKS="assoc_png,assoc_jpg" → 写 ProgID/OpenWithProgids/SupportedTypes 集合 :: progid=['jpg', 'png'] owp=['jpg', 'png'] stypes=['jpg', 'png'] app=True want=['jpg', 'png']
+PASS  S4 /TASKS="assoc_avif" → 写 ProgID/OpenWithProgids/SupportedTypes 集合 :: progid=['avif'] owp=['avif'] stypes=['avif'] app=True want=['avif']
+PASS  S4 /TASKS="associmg" → 写 ProgID/OpenWithProgids/SupportedTypes 集合 :: progid=['avif', 'bmp', 'dib', 'gif', 'ico', 'j2k', 'jp2', 'jpeg', 'jpg', 'jxl', 'pbm', 'pgm', 'png', 'ppm', 'tif', 'tiff', 'webp'] owp=['avif', 'bmp', 'dib', 'gif', 'ico', 'j2k', 'jp2', 'jpeg', 'jpg', 'jxl', 'pbm', 'pgm', 'png', 'ppm', 'tif', 'tiff', 'webp'] stypes=['avif', 'bmp', 'dib', 'gif', 'ico', 'j2k', 'jp2', 'jpeg', 'jpg', 'jxl', 'pbm', 'pgm', 'png', 'ppm', 'tif', 'tiff', 'webp'] app=True want=['avif', 'bmp', 'dib', 'gif', 'ico', 'j2k', 'jp2', 'jpeg', 'jpg', 'jxl', 'pbm', 'pgm', 'png', 'ppm', 'tif', 'tiff', 'webp']
+PASS  S4 /TASKS="" → 写 ProgID/OpenWithProgids/SupportedTypes 集合 :: progid=[] owp=[] stypes=[] app=False want=[]
+PASS  S4 /TASKS="assoc_png,assoc_jpg,assoc_tiff,assoc_ico" → 写 ProgID/OpenWithProgids/SupportedTypes 集合 :: progid=['ico', 'jpg', 'png', 'tiff'] owp=['ico', 'jpg', 'png', 'tiff'] stypes=['ico', 'jpg', 'png', 'tiff'] app=True want=['ico', 'jpg', 'png', 'tiff']
+
+---- [Tasks] 定义（名称 | 分组 | Flags | 描述）----
+  desktopicon    | 附加任务：                          | -          | 创建桌面快捷方式(&D)
+  associmg       | 附加任务：                          | unchecked  | 关联全部图片格式（17 种，仅当前用户）
+  assoc_png      | 关联图片格式（常见，可逐项勾选）：              | unchecked  | PNG 图像 (*.png)
+  assoc_jpg      | 关联图片格式（常见，可逐项勾选）：              | unchecked  | JPEG 图像 (*.jpg)
+  assoc_jpeg     | 关联图片格式（常见，可逐项勾选）：              | unchecked  | JPEG 图像 (*.jpeg)
+  assoc_webp     | 关联图片格式（常见，可逐项勾选）：              | unchecked  | WebP 图像 (*.webp)
+  assoc_gif      | 关联图片格式（常见，可逐项勾选）：              | unchecked  | GIF 图像 (*.gif)
+  assoc_bmp      | 关联图片格式（常见，可逐项勾选）：              | unchecked  | BMP 位图 (*.bmp)
+  assoc_avif     | 关联图片格式（更多格式）：                  | unchecked  | AVIF 图像 (*.avif)
+  assoc_tif      | 关联图片格式（更多格式）：                  | unchecked  | TIFF 图像 (*.tif)
+  assoc_tiff     | 关联图片格式（更多格式）：                  | unchecked  | TIFF 图像 (*.tiff)
+  assoc_jxl      | 关联图片格式（更多格式）：                  | unchecked  | JPEG XL 图像 (*.jxl)
+  assoc_jp2      | 关联图片格式（更多格式）：                  | unchecked  | JPEG 2000 图像 (*.jp2)
+  assoc_j2k      | 关联图片格式（更多格式）：                  | unchecked  | JPEG 2000 码流 (*.j2k)
+  assoc_ppm      | 关联图片格式（更多格式）：                  | unchecked  | PPM 位图 (*.ppm)
+  assoc_pgm      | 关联图片格式（更多格式）：                  | unchecked  | PGM 灰度图 (*.pgm)
+  assoc_pbm      | 关联图片格式（更多格式）：                  | unchecked  | PBM 位图 (*.pbm)
+  assoc_dib      | 关联图片格式（更多格式）：                  | unchecked  | DIB 位图 (*.dib)
+  assoc_ico      | 关联图片格式（更多格式）：                  | unchecked  | ICO 图标 (*.ico)
+
+---- [Registry] 87 条的 Tasks 表达式（Subkey | ValueName | Tasks）----
+  {#ClassesRoot}\.png\OpenWithProgids                        | NkartImageEditor.png       | assoc_png or associmg
+  {#ClassesRoot}\NkartImageEditor.png                        |                            | assoc_png or associmg
+  {#ClassesRoot}\NkartImageEditor.png\DefaultIcon            |                            | assoc_png or associmg
+  {#ClassesRoot}\NkartImageEditor.png\shell\open\command     |                            | assoc_png or associmg
+  {#ClassesRoot}\.jpg\OpenWithProgids                        | NkartImageEditor.jpg       | assoc_jpg or associmg
+  {#ClassesRoot}\NkartImageEditor.jpg                        |                            | assoc_jpg or associmg
+  {#ClassesRoot}\NkartImageEditor.jpg\DefaultIcon            |                            | assoc_jpg or associmg
+  {#ClassesRoot}\NkartImageEditor.jpg\shell\open\command     |                            | assoc_jpg or associmg
+  {#ClassesRoot}\.jpeg\OpenWithProgids                       | NkartImageEditor.jpeg      | assoc_jpeg or associmg
+  {#ClassesRoot}\NkartImageEditor.jpeg                       |                            | assoc_jpeg or associmg
+  {#ClassesRoot}\NkartImageEditor.jpeg\DefaultIcon           |                            | assoc_jpeg or associmg
+  {#ClassesRoot}\NkartImageEditor.jpeg\shell\open\command    |                            | assoc_jpeg or associmg
+  {#ClassesRoot}\.webp\OpenWithProgids                       | NkartImageEditor.webp      | assoc_webp or associmg
+  {#ClassesRoot}\NkartImageEditor.webp                       |                            | assoc_webp or associmg
+  {#ClassesRoot}\NkartImageEditor.webp\DefaultIcon           |                            | assoc_webp or associmg
+  {#ClassesRoot}\NkartImageEditor.webp\shell\open\command    |                            | assoc_webp or associmg
+  {#ClassesRoot}\.avif\OpenWithProgids                       | NkartImageEditor.avif      | assoc_avif or associmg
+  {#ClassesRoot}\NkartImageEditor.avif                       |                            | assoc_avif or associmg
+  {#ClassesRoot}\NkartImageEditor.avif\DefaultIcon           |                            | assoc_avif or associmg
+  {#ClassesRoot}\NkartImageEditor.avif\shell\open\command    |                            | assoc_avif or associmg
+  {#ClassesRoot}\.bmp\OpenWithProgids                        | NkartImageEditor.bmp       | assoc_bmp or associmg
+  {#ClassesRoot}\NkartImageEditor.bmp                        |                            | assoc_bmp or associmg
+  {#ClassesRoot}\NkartImageEditor.bmp\DefaultIcon            |                            | assoc_bmp or associmg
+  {#ClassesRoot}\NkartImageEditor.bmp\shell\open\command     |                            | assoc_bmp or associmg
+  {#ClassesRoot}\.tif\OpenWithProgids                        | NkartImageEditor.tif       | assoc_tif or associmg
+  {#ClassesRoot}\NkartImageEditor.tif                        |                            | assoc_tif or associmg
+  {#ClassesRoot}\NkartImageEditor.tif\DefaultIcon            |                            | assoc_tif or associmg
+  {#ClassesRoot}\NkartImageEditor.tif\shell\open\command     |                            | assoc_tif or associmg
+  {#ClassesRoot}\.tiff\OpenWithProgids                       | NkartImageEditor.tiff      | assoc_tiff or associmg
+  {#ClassesRoot}\NkartImageEditor.tiff                       |                            | assoc_tiff or associmg
+  {#ClassesRoot}\NkartImageEditor.tiff\DefaultIcon           |                            | assoc_tiff or associmg
+  {#ClassesRoot}\NkartImageEditor.tiff\shell\open\command    |                            | assoc_tiff or associmg
+  {#ClassesRoot}\.gif\OpenWithProgids                        | NkartImageEditor.gif       | assoc_gif or associmg
+  {#ClassesRoot}\NkartImageEditor.gif                        |                            | assoc_gif or associmg
+  {#ClassesRoot}\NkartImageEditor.gif\DefaultIcon            |                            | assoc_gif or associmg
+  {#ClassesRoot}\NkartImageEditor.gif\shell\open\command     |                            | assoc_gif or associmg
+  {#ClassesRoot}\.jxl\OpenWithProgids                        | NkartImageEditor.jxl       | assoc_jxl or associmg
+  {#ClassesRoot}\NkartImageEditor.jxl                        |                            | assoc_jxl or associmg
+  {#ClassesRoot}\NkartImageEditor.jxl\DefaultIcon            |                            | assoc_jxl or associmg
+  {#ClassesRoot}\NkartImageEditor.jxl\shell\open\command     |                            | assoc_jxl or associmg
+  {#ClassesRoot}\.jp2\OpenWithProgids                        | NkartImageEditor.jp2       | assoc_jp2 or associmg
+  {#ClassesRoot}\NkartImageEditor.jp2                        |                            | assoc_jp2 or associmg
+  {#ClassesRoot}\NkartImageEditor.jp2\DefaultIcon            |                            | assoc_jp2 or associmg
+  {#ClassesRoot}\NkartImageEditor.jp2\shell\open\command     |                            | assoc_jp2 or associmg
+  {#ClassesRoot}\.j2k\OpenWithProgids                        | NkartImageEditor.j2k       | assoc_j2k or associmg
+  {#ClassesRoot}\NkartImageEditor.j2k                        |                            | assoc_j2k or associmg
+  {#ClassesRoot}\NkartImageEditor.j2k\DefaultIcon            |                            | assoc_j2k or associmg
+  {#ClassesRoot}\NkartImageEditor.j2k\shell\open\command     |                            | assoc_j2k or associmg
+  {#ClassesRoot}\.ppm\OpenWithProgids                        | NkartImageEditor.ppm       | assoc_ppm or associmg
+  {#ClassesRoot}\NkartImageEditor.ppm                        |                            | assoc_ppm or associmg
+  {#ClassesRoot}\NkartImageEditor.ppm\DefaultIcon            |                            | assoc_ppm or associmg
+  {#ClassesRoot}\NkartImageEditor.ppm\shell\open\command     |                            | assoc_ppm or associmg
+  {#ClassesRoot}\.pgm\OpenWithProgids                        | NkartImageEditor.pgm       | assoc_pgm or associmg
+  {#ClassesRoot}\NkartImageEditor.pgm                        |                            | assoc_pgm or associmg
+  {#ClassesRoot}\NkartImageEditor.pgm\DefaultIcon            |                            | assoc_pgm or associmg
+  {#ClassesRoot}\NkartImageEditor.pgm\shell\open\command     |                            | assoc_pgm or associmg
+  {#ClassesRoot}\.pbm\OpenWithProgids                        | NkartImageEditor.pbm       | assoc_pbm or associmg
+  {#ClassesRoot}\NkartImageEditor.pbm                        |                            | assoc_pbm or associmg
+  {#ClassesRoot}\NkartImageEditor.pbm\DefaultIcon            |                            | assoc_pbm or associmg
+  {#ClassesRoot}\NkartImageEditor.pbm\shell\open\command     |                            | assoc_pbm or associmg
+  {#ClassesRoot}\.dib\OpenWithProgids                        | NkartImageEditor.dib       | assoc_dib or associmg
+  {#ClassesRoot}\NkartImageEditor.dib                        |                            | assoc_dib or associmg
+  {#ClassesRoot}\NkartImageEditor.dib\DefaultIcon            |                            | assoc_dib or associmg
+  {#ClassesRoot}\NkartImageEditor.dib\shell\open\command     |                            | assoc_dib or associmg
+  {#ClassesRoot}\.ico\OpenWithProgids                        | NkartImageEditor.ico       | assoc_ico or associmg
+  {#ClassesRoot}\NkartImageEditor.ico                        |                            | assoc_ico or associmg
+  {#ClassesRoot}\NkartImageEditor.ico\DefaultIcon            |                            | assoc_ico or associmg
+  {#ClassesRoot}\NkartImageEditor.ico\shell\open\command     |                            | assoc_ico or associmg
+  {#ClassesRoot}\Applications\QingshiImage.exe               | FriendlyAppName            | assoc_png or assoc_jpg or assoc_jpeg or assoc_webp or assoc_gif or assoc_bmp or assoc_avif or assoc_tif or assoc_tiff or assoc_jxl or assoc_jp2 or assoc_j2k or assoc_ppm or assoc_pgm or assoc_pbm or assoc_dib or assoc_ico or associmg
+  {#ClassesRoot}\Applications\QingshiImage.exe\shell\open\co |                            | assoc_png or assoc_jpg or assoc_jpeg or assoc_webp or assoc_gif or assoc_bmp or assoc_avif or assoc_tif or assoc_tiff or assoc_jxl or assoc_jp2 or assoc_j2k or assoc_ppm or assoc_pgm or assoc_pbm or assoc_dib or assoc_ico or associmg
+  {#ClassesRoot}\Applications\QingshiImage.exe\SupportedType | .png                       | assoc_png or associmg
+  {#ClassesRoot}\Applications\QingshiImage.exe\SupportedType | .jpg                       | assoc_jpg or associmg
+  {#ClassesRoot}\Applications\QingshiImage.exe\SupportedType | .jpeg                      | assoc_jpeg or associmg
+  {#ClassesRoot}\Applications\QingshiImage.exe\SupportedType | .webp                      | assoc_webp or associmg
+  {#ClassesRoot}\Applications\QingshiImage.exe\SupportedType | .avif                      | assoc_avif or associmg
+  {#ClassesRoot}\Applications\QingshiImage.exe\SupportedType | .bmp                       | assoc_bmp or associmg
+  {#ClassesRoot}\Applications\QingshiImage.exe\SupportedType | .tif                       | assoc_tif or associmg
+  {#ClassesRoot}\Applications\QingshiImage.exe\SupportedType | .tiff                      | assoc_tiff or associmg
+  {#ClassesRoot}\Applications\QingshiImage.exe\SupportedType | .gif                       | assoc_gif or associmg
+  {#ClassesRoot}\Applications\QingshiImage.exe\SupportedType | .jxl                       | assoc_jxl or associmg
+  {#ClassesRoot}\Applications\QingshiImage.exe\SupportedType | .jp2                       | assoc_jp2 or associmg
+  {#ClassesRoot}\Applications\QingshiImage.exe\SupportedType | .j2k                       | assoc_j2k or associmg
+  {#ClassesRoot}\Applications\QingshiImage.exe\SupportedType | .ppm                       | assoc_ppm or associmg
+  {#ClassesRoot}\Applications\QingshiImage.exe\SupportedType | .pgm                       | assoc_pgm or associmg
+  {#ClassesRoot}\Applications\QingshiImage.exe\SupportedType | .pbm                       | assoc_pbm or associmg
+  {#ClassesRoot}\Applications\QingshiImage.exe\SupportedType | .dib                       | assoc_dib or associmg
+  {#ClassesRoot}\Applications\QingshiImage.exe\SupportedType | .ico                       | assoc_ico or associmg
+
+FAILS=0

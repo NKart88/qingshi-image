@@ -1,0 +1,22 @@
+W134-⑤ 看图画质回归测试（旧实现判红 / 新实现绿）
+[DPR=1] 1600x1200 → 画布 1000x750 (scale=0.625)
+  cur        lap=125.09 gx=25.522
+  old_direct lap=125.09 gx=25.522
+  old_cache  lap=101.51 gx=21.549
+  ref        lap=97.63 gx=21.047
+  PASS  新实现清晰度不低于 1.3.2 直接平滑绘制 (cur >= old*0.98)  (cur=125.09 old=125.09 ratio=1.000)
+  PASS  新实现不软于 LANCZOS 参考线 0.93  (cur=125.09 ref=97.63 ratio=1.281)
+  PASS  旧缓存实现判红（lap 明显低于旧版直接绘制）  (old_cache=101.51 old_direct=125.09 ratio=0.812)
+  PASS  1:1 画布输出与原图逐像素相等（fit→1:1 后）  (max_abs_diff=0)
+[DPR=1.5] 1600x1200 → 画布逻辑 500x400
+  cur        grab=750x600 dpr=1.50
+  old_direct grab=750x600 dpr=1.50
+  old_cache  grab=750x600 dpr=1.50
+  cur        lap=124.09 gx=24.734 size=750x600
+  old_direct lap=122.83 gx=24.775 size=750x600
+  old_cache  lap=61.23 gx=13.547 size=750x600
+  ref        lap=89.09 gx=19.518 size=750x562
+  PASS  DPR 下新实现不软于旧直接绘制 (cur >= old*0.98)  (cur=124.09 old=122.83)
+  PASS  DPR 下旧缓存实现判红（被拉伸发糊）  (old_cache=61.23 old=122.83)
+
+结果：FAILS=0 PASS

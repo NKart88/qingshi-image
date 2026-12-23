@@ -1,0 +1,27 @@
+W134 胶片条隐藏暂停 / 可视区 shimmer 回归（旧实现判红 / 新实现绿）
+T0 旧实现（1.3.4 之前 backup/viewer_w129_pre_134.py）无隐藏暂停/代际号
+  PASS  旧实现备份可读  bytes=96809
+  PASS  旧实现无 _pause_thumbs  
+  PASS  旧实现 FilmStrip 无 hideEvent  
+  PASS  旧实现无 _gen_box 代际号  
+  PASS  旧实现 shimmer 不是只看可视区（全量 update）  
+T1 显示→解码若干→隐藏：定时器停 / 队列清空 / 不再增长 / 池空闲
+    隐藏前已出图 0 / 40
+  PASS  hide 前出图数少（未解完）  n=0
+  PASS  hide 后 _paused=True  
+  PASS  hide 后 shimmer 定时器已停  
+  PASS  hide 后 pending 清空  pending=[]
+  PASS  hide 后 inflight 清空  inflight=[]
+  PASS  隐藏 0.8s 后已出图数不增长  0 -> 0
+  PASS  隐藏期间 shimmer 未被重新拉起  
+  PASS  隐藏后线程池无活跃线程  active=0
+T2 80 格目录、可视区只有几格：_tick_shimmer 只 update 可视区未出图格
+    总格数=80 可视区=4(0..3) update 次数=4
+  PASS  shimmer 仅重绘可视区  update=4 <= vis=4
+  PASS  手动调用后定时器仍未跑  
+T3 再次 show：恢复 _paused=False，继续解码直到出图
+  PASS  show 后 _paused=False  
+  PASS  show 后重新出图  done=4
+  PASS  代际号已递增  gen=3
+
+结果：PASS  FAILS=0

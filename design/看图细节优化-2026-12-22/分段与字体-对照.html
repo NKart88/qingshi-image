@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><title>看图细节优化 · 分段控件与字体对照</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#dfe3ea;font-family:"Segoe UI","Microsoft YaHei UI","Microsoft YaHei",sans-serif;color:#242a35;width:1400px;padding:24px 26px 28px}
+  h1{font-size:18px;margin-bottom:4px}
+  .sub{font-size:13px;color:#6b7488;margin-bottom:16px;line-height:1.6}
+  .sec{font-size:14px;font-weight:600;margin:18px 0 8px;color:#1c2434}
+  .sec span{font-weight:400;font-size:12px;color:#6b7488;margin-left:8px}
+  .pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+  .col{min-width:0;background:#fff;border-radius:12px;padding:12px;box-shadow:0 2px 6px rgba(16,24,40,.06),0 10px 24px rgba(16,24,40,.10)}
+  .cap{font-size:12px;color:#6b7488;margin-bottom:8px;display:flex;align-items:center;gap:8px}
+  .tag{font-size:11px;padding:1px 8px;border-radius:999px;font-weight:600}
+  .b .tag{background:#fff4d6;color:#9a6700}.a .tag{background:#eef0fd;color:#3a48c2}
+  .bar{display:flex;align-items:center;height:40px;padding:0 0 0 10px;border-radius:8px;background:#fff;border:1px solid #e3e6ec}
+  .bar.dark{background:#14171e;border-color:#232936}
+  .ttl{font-size:13px;color:#242a35;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-right:10px}
+  .bar.dark .ttl{color:#dfe5ef}
+  .win{display:flex;margin-left:16px}
+  .w{width:46px;height:32px;display:flex;align-items:center;justify-content:center;font-size:13px;color:#4f5869}
+  .bar.dark .w{color:#aab3c5}
+  .about{font-size:13px;color:#4f5869;height:34px;display:flex;align-items:center;padding:0 10px;border-radius:8px}
+  .bar.dark .about{color:#aab3c5}
+  .vsep{width:1px;height:20px;background:#e3e6ec;margin:0 8px}
+  .bar.dark .vsep{background:#232936}
+  /* before：旧的描边选中态 */
+  .seg-old{display:inline-flex;gap:4px;align-items:center}
+  .seg-old .t{height:26px;width:54px;border-radius:8px;border:1px solid transparent;display:flex;align-items:center;justify-content:center;font-size:12px;color:#4f5869;font-weight:400}
+  .seg-old .t.on{background:#eef0fd;border-color:#4553d6;color:#3a48c2;font-weight:600}
+  .bar.dark .seg-old .t{color:#aab3c5}
+  .bar.dark .seg-old .t.on{background:#1a2246;border-color:#4f5fd6;color:#97a5ff}
+  /* after：槽底 track + 实心 brand 选中 */
+  .seg{display:inline-flex;align-items:center;height:34px;padding:3px;border-radius:9px;background:#eceef3;gap:0}
+  .bar.dark .seg{background:#0d1016}
+  .seg .t{height:28px;width:54px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:13px;color:#6b7488;font-weight:400}
+  .bar.dark .seg .t{color:#8b93a7}
+  .seg .t.on{background:#4553d6;color:#fff;font-weight:600}
+  .bar.dark .seg .t.on{background:#4f5fd6;color:#fff}
+  /* 缩略图 S/M/L */
+  .strip{background:#fff;border:1px solid #e3e6ec;border-radius:10px;padding:10px 12px;display:flex;justify-content:flex-end}
+  .strip.dark{background:#14171e;border-color:#232936}
+  .foot{display:flex;align-items:center;gap:6px}
+  .foot .lbl{font-size:11px;color:#6b7488}
+  .strip.dark .foot .lbl{color:#8b93a7}
+  .sm{display:inline-flex;gap:4px}
+  .sm .t{width:26px;height:20px;border-radius:8px;border:1px solid transparent;font-size:11px;color:#4f5869;display:flex;align-items:center;justify-content:center}
+  .sm .t.on{background:#eef0fd;border-color:#4553d6;color:#3a48c2}
+  .strip.dark .sm .t{color:#aab3c5}
+  .strip.dark .sm .t.on{background:#1a2246;border-color:#4f5fd6;color:#97a5ff}
+  .foot.new .lbl{font-size:12px;color:#4f5869}
+  .strip.dark .foot.new .lbl{color:#aab3c5}
+  .seg.sm2{height:34px;padding:3px}
+  .seg.sm2 .t{width:34px;height:28px;border-radius:6px;font-size:13px;font-weight:400;color:#6b7488}
+  .strip.dark .seg.sm2 .t{color:#8b93a7}
+  .seg.sm2 .t.on{background:#4553d6;color:#fff;font-weight:600}
+  .strip.dark .seg.sm2 .t.on{background:#4f5fd6;color:#fff}
+  .note{background:#fff;border-radius:10px;padding:12px 16px;margin-top:16px;font-size:12px;line-height:1.85;color:#4f5869;box-shadow:0 2px 6px rgba(16,24,40,.06)}
+  .note b{color:#3a48c2}
+  table{border-collapse:collapse;width:100%;font-size:12px;margin-top:16px;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 2px 6px rgba(16,24,40,.06)}
+  th,td{padding:7px 10px;text-align:left;border-bottom:1px solid #edf0f4}
+  th{background:#f5f7fb;color:#4f5869;font-weight:600}
+  .mono{font-family:Consolas,monospace;font-size:11.5px;color:#3a48c2}
+</style></head><body>
+  <h1>看图页细节优化 · 分段控件统一 + 字体对照（#W183）</h1>
+  <div class="sub">改前 = 当前真机样式（12px/描边选中，与用户截图一致）；改后 = 12-21 18:35 已确认口径「浅灰槽底 @bg-sunken + 实心 @brand 白字 + 去描边 + 13px」。字体栈与 12-18/批量页 mock 一致：Segoe UI → Microsoft YaHei UI。</div>
+
+  <div class="sec">① 顶栏：看图｜编辑｜关于<span>高 40；右侧三组：模式分段 → 竖线 → 关于 → 窗口键</span></div>
+  <div class="pair">
+    <div class="col b"><div class="cap"><span class="tag">改前</span> 硬描边 + 浅洗底 + 蓝字；12px；关于单独 13px</div>
+      <div class="bar"><span class="ttl">图片节点 5 - 副本2_edited.jpg</span>
+        <span class="seg-old"><span class="t on">看图</span><span class="t">编辑</span></span>
+        <span class="about" style="margin-left:6px">关于</span>
+        <span class="win"><span class="w">─</span><span class="w">□</span><span class="w">✕</span></span>
+      </div>
+    </div>
+    <div class="col a"><div class="cap"><span class="tag">改后</span> 槽底 34 + 段 54×28 + 选中实心 brand 白字 13px/700</div>
+      <div class="bar"><span class="ttl">图片节点 5 - 副本2_edited.jpg</span>
+        <span class="seg"><span class="t on">看图</span><span class="t">编辑</span></span>
+        <span class="vsep"></span>
+        <span class="about">关于</span>
+        <span class="win"><span class="w">─</span><span class="w">□</span><span class="w">✕</span></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">② 顶栏 · 深色<span>同一套令牌切深：track @bg-sunken #0d1016 / 选中 @brand #4f5fd6</span></div>
+  <div class="col" style="background:#fff">
+    <div class="bar dark"><span class="ttl">图片节点 5 - 副本2_edited.jpg</span>
+      <span class="seg"><span class="t on">看图</span><span class="t">编辑</span></span>
+      <span class="vsep"></span>
+      <span class="about">关于</span>
+      <span class="win"><span class="w">─</span><span class="w">□</span><span class="w">✕</span></span>
+    </div>
+  </div>
+
+  <div class="sec">③ 缩略图 S｜M｜L<span>同一套分段语言；缩略图标签 11px @fg-muted → 12px @fg-2</span></div>
+  <div class="pair">
+    <div class="col b"><div class="cap"><span class="tag">改前</span> 26×20 小胶囊 + 11px + 描边选中</div>
+      <div class="strip"><div class="foot"><span class="lbl">缩略图</span><span class="sm"><span class="t">S</span><span class="t">M</span><span class="t on">L</span></span></div></div>
+      <div style="height:10px"></div>
+      <div class="strip dark"><div class="foot"><span class="lbl">缩略图</span><span class="sm"><span class="t">S</span><span class="t">M</span><span class="t on">L</span></span></div></div>
+    </div>
+    <div class="col a"><div class="cap"><span class="tag">改后</span> track 34 + 段 34×28 + 13px；选中实心 brand 白字</div>
+      <div class="strip"><div class="foot new"><span class="lbl">缩略图</span><span class="seg sm2"><span class="t">S</span><span class="t">M</span><span class="t on">L</span></span></div></div>
+      <div style="height:10px"></div>
+      <div class="strip dark"><div class="foot new"><span class="lbl">缩略图</span><span class="seg sm2"><span class="t">S</span><span class="t">M</span><span class="t on">L</span></span></div></div>
+    </div>
+  </div>
+
+  <div class="sec">④ 字体令牌（与 12-18 / 批量页定稿一致）</div>
+  <table>
+    <tr><th>项</th><th>改前（现状）</th><th>改后（定稿口径）</th><th>说明</th></tr>
+    <tr><td>字族顺序</td><td>Microsoft YaHei UI 优先（app.py:6487）</td><td class="mono">"Segoe UI", "Microsoft YaHei UI", "Microsoft YaHei"</td><td>拉丁/数字走 Segoe UI（与 mock 一致），中文回落雅黑；S/M/L、Ctrl O 立刻变清爽</td></tr>
+    <tr><td>分段字号 / 字重</td><td>12px；选中 600（合成）</td><td>13px；未选 400、选中 700（真字重）</td><td>雅黑无真 500/600，Qt 合成加粗发虚；浏览器 600 实际落 700</td></tr>
+    <tr><td>缩略图标签</td><td>11px @fg-muted</td><td>12px @fg-2</td><td>11px 只留给微文案；标签属功能说明</td></tr>
+    <tr><td>关于</td><td>13px @fg-2，高 32</td><td>13px/400 @fg-2，高 34，hover @bg-input-hover + @fg</td><td>与分段同一基线</td></tr>
+  </table>
+  <div class="note"><b>“字体虚”的根因判断（按可能性排序）：</b>① 字族顺序把微软雅黑放第一，拉丁与数字在小字号下发灰；② 大量 500/600 字重是 Qt 合成加粗（边缘糊），定稿 HTML 的 500/600 实际是 400/700 真字重；③ 11–12px 的浅灰小字本身对比弱；④ 若显示器缩放是 125%/150%，PassThrough 下的小数 DPR 会再叠一层软。先修 ①②③（本档范围）；④ 需切 100%/200% 对比验证，不直接改全局缩放策略。</div>
+</body></html>

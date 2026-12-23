@@ -1,0 +1,6 @@
+PYZ keys: ['PYZ.pyz']
+REPO root py: ['_fit_samples', '_pdft', '_shot', '_shot2', '_shot_w100', '_shot_w105', '_shot_w110', '_shot_w112', '_shot_w2', '_t_transform', '_w112_spacing_probe', '_w112_taskbar_shot', '_w112_tnum_probe', '_w14_scroll_probe', '_w14_shots', '_w25_ratio_probe', '_w29b_visual_check', '_w47_check', '_w50_smoke', 'app', 'batch', 'batch_queue', 'brand', 'checker', 'core', 'editor', 'editor_ui', 'fit', 'make_icon', 'presets', 'test', 'test_gui', 'title_frame', 'undo', 'version_info', 'viewer']
+IN PYZ: ['batch_queue', 'brand', 'checker', 'core', 'editor', 'editor_ui', 'fit', 'presets', 'title_frame', 'undo', 'viewer']
+IN CARCHIVE: ['app']
+NEITHER: ['_fit_samples', '_pdft', '_shot', '_shot2', '_shot_w100', '_shot_w105', '_shot_w110', '_shot_w112', '_shot_w2', '_t_transform', '_w112_spacing_probe', '_w112_taskbar_shot', '_w112_tnum_probe', '_w14_scroll_probe', '_w14_shots', '_w25_ratio_probe', '_w29b_visual_check', '_w47_check', '_w50_smoke', 'batch', 'make_icon', 'test', 'test_gui', 'version_info']
+design in pyz: ['design', 'design.interaction', 'design.theme_manager', 'design.theme_switch', 'design.tokens', 'design.tokens_light']

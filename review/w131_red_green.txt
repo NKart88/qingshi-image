@@ -1,0 +1,8 @@
+旧实现 窗内中部(物理1920,1096 → 旧算局部1600,981): 17（期望误判成缩放边框）
+旧实现 顶栏「编辑」中心(物理2812,270 → 旧算局部2492,155): 11（期望不是 HTCLIENT）
+新实现 screen_to_client(1920,1096,640,230,2.0) = (640, 433)
+新实现 screen_to_client(2812,270,640,230,2.0) = (1086, 20)
+新实现 hit_test_rect(编辑中心) = 1（期望 HTCLIENT）
+editor_ui.MediaWindow.nativeEvent 使用 client_point: True
+MediaWindow 空态补 btn_empty_batch: True
+结果：FAILS=0 PASS

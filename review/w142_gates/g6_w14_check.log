@@ -1,0 +1,57 @@
+﻿python.exe : QFontDatabase: Cannot find font directory C:/Users/82389/AppData/Roaming/Python/Python314/site-packages/Py
+Side6/lib/fonts.
+At C:\Users\82389\Documents\deepseek-harness\default-workspace\image-tool\review\w142_gates6.ps1:16 char:5
++     & python @ArgList *>&1 | Out-File -FilePath $out -Encoding utf8
++     ~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (QFontDatabase: ...ide6/lib/fonts.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontcon
+fig.
+This plugin does not support propagateSizeHints()
+--- A 预设选中态 ---
+  OK   A1 预设动作在菜单里
+  OK   A2 选中后 _preset_keys 正确 — ['amazon_main_2000']
+  OK   A3 按钮文案带数量 — 预设（1）▾
+  OK   A4 _preset_active 为真
+  OK   A5 提示行含尺寸与格式 — 亚马逊 · 主图 MAIN · 2000×2000 · JPEG · ≤9.54 MB
+  OK   A6 适配下拉被预设点亮
+  OK   A7 选中态非只靠底色（按钮有数量文案）
+  OK   A8 多选计数 — 预设（2）▾
+  OK   A9 通用项存在
+  OK   A10 通用与预设互斥（预设被清） — []
+  OK   A11 清空后按钮回默认文案 — 选择预设 ▾
+--- B 自定义预设 ---
+  OK   B1 保存后 _custom 有条目 — ['custom_测试预设']
+  OK   B2 回填数据 = 界面值 — 1234×567
+  OK   B3 参数解析一致
+  OK   B4 菜单里有它 — custom_测试预设
+  OK   B5 保存后自动选中 — ['custom_测试预设']
+  OK   B6 重选自定义预设 → 宽度回填 1234 — 1234
+--- D 失败汇总 ---
+  OK   D1 状态栏有汇总头 — 本批完成：成功 0 张 / 失败 3 张 / 跳过 0 张 —— cannot identify image file；磁盘空间不足
+  OK   D2 原因去重不省字
+  OK   D3 汇总后清零（不重复弹）
+--- E 防放大 ---
+  OK   E1 选是 → adapt
+  OK   E2 选否 → scale（仍然放大）
+  OK   E3 选取消 → cancel
+  OK   E4 计划层取消 → aborted 且无条目 — entries=[] aborted=True
+--- C 预设导出落点与批次收口 ---
+  OK   C1 预检无阻碍 — []
+  OK   C2 A1 落点=用户选的输出目录（默认原目录，不进 _输出\预设名） — C:\Users\82389\AppData\Local\Temp\w14chk_g4e6_88k\sample_converted.jpg
+  OK   C3 A2 与源同名冲突 → 改名 _converted，行没被跳过 — 完成 C:\Users\82389\AppData\Local\Temp\w14chk_g4e6_88k\sample_converted.jpg 已压到目标内（1603 ≤ 10000000）：400×300，质量 92
+  OK   C4 原图原封未动
+  OK   C5 产物真的生成了 — C:\Users\82389\AppData\Local\Temp\w14chk_g4e6_88k\sample_converted.jpg
+  OK   C6 批次收口：取消钮熄灭
+  OK   C7 批次收口：暂停钮熄灭
+  OK   C8 批次收口：开始钮复燃
+  OK   C9 没有误弹预检警告 — [('目标大于原图', '以下任务的目标尺寸大于原图，放大不会增加真实细节：\n\n• sample.png（amazon_main_2000）：原图 400×300，目标 2000×2000\n\n选「是」＝按原尺寸/适配尺寸输出（推荐，不放大）\n选「否」＝仍然放大（结果行标 ⚠ 放大输出）\n选「取消」＝这批先不跑')]
+  OK   C10 行数不丢 — 1->1
+--- F 1366×768 布局 ---
+  OK   F1 窗口 1366×768 — 1366×768
+  OK   F2 无横向滚动条
+  OK   F3 内容不超视口宽
+  OK   F4 截图已存 — C:\Users\82389\.dsh\bot\workspace\review\w115_src\3dd4924\_test\_w14_sidebar_1366x768.png
+
+W14 app 级断言：38 过 / 0 挂

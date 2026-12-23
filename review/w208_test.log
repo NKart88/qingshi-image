@@ -1,0 +1,80 @@
+  OK   GROUP_ORDER 新平台顺序 — ['通用', '亚马逊', '淘宝', '天猫', '京东', '拼多多', '快手小店', '小红书', '抖店', '自定义']
+  OK   淘宝组顺序：合规底线在前、高清建议在后 — ['taobao_sq_800', 'taobao_34_750x1000', 'taobao_sq_1440', 'taobao_34_1440x1920']
+  OK   淘宝 组 4 条 — ['taobao_sq_800', 'taobao_34_750x1000', 'taobao_sq_1440', 'taobao_34_1440x1920']
+  OK   天猫 组 1 条 — ['tmall_main_800']
+  OK   京东 组 2 条 — ['jd_main_800', 'jd_main_1000']
+  OK   拼多多 组 5 条 — ['pdd_main_800', 'pdd_sq_1440', 'pdd_34_750x1000', 'pdd_white_480', 'pdd_act_750x352']
+  OK   快手小店 组 2 条 — ['ks_sq_800', 'ks_34_750x1000']
+  OK   小红书 组 2 条 — ['xhs_sq_800', 'xhs_34_750x1000']
+  OK   新增预设合计 16 条 — 16
+  OK   既有组保留（亚马逊2/抖店4/通用1） — 亚马逊2 抖店4 通用1
+  OK   taobao_sq_800 带 source/updated — https://rule.taobao.com/（用户 2026-12-22 指令） 2026-12-22
+  OK   taobao_sq_800 说明含不放大语义 — 1:1 正方形主图合规底线 ≥800×800；默认不放大不拉伸，小于该尺寸的原图不会强行放大；建议白底、无牛皮癣无水印；单张体积建议 ≤3MB（非强制，未查到官方规定值）
+  OK   taobao_34_750x1000 带 source/updated — https://rule.taobao.com/（用户 2026-12-22 指令） 2026-12-22
+  OK   taobao_34_750x1000 说明含不放大语义 — 3:4 竖图底线 ≥750×1000；默认不放大不拉伸，小于该尺寸的原图不会强行放大；建议白底、无牛皮癣无水印；单张体积建议 ≤3MB（非强制，未查到官方规定值）
+  OK   taobao_sq_1440 带 source/updated — https://rule.taobao.com/（用户 2026-12-22 指令） 2026-12-22
+  OK   taobao_sq_1440 说明含不放大语义 — 1:1 正方形主图建议 ≥1440×1440（非硬门槛）；默认不放大不拉伸，小于该尺寸的原图不会强行放大；普通算法放大可能发虚，建议准备高清图；无损放大功能在路上；单张体积建议 ≤3MB（非强制，未查到官方规定值）
+  OK   taobao_34_1440x1920 带 source/updated — https://rule.taobao.com/（用户 2026-12-22 指令） 2026-12-22
+  OK   taobao_34_1440x1920 说明含不放大语义 — 3:4 竖图高清建议 ≥1440×1920（非硬门槛）；默认不放大不拉伸，小于该尺寸的原图不会强行放大；普通算法放大可能发虚，建议准备高清图；无损放大功能在路上；单张体积建议 ≤3MB（非强制，未查到官方规定值）
+  OK   tmall_main_800 带 source/updated — https://rule.tmall.com/（用户 2026-12-22 指令） 2026-12-22
+  OK   tmall_main_800 说明含不放大语义 — 天猫主图 1:1 正方形 ≥800×800；默认不放大不拉伸，小于该尺寸的原图不会强行放大；建议白底、无牛皮癣无水印
+  OK   jd_main_800 带 source/updated — https://help.jd.com/（用户 2026-12-22 指令） 2026-12-22
+  OK   jd_main_800 说明含不放大语义 — 京东主图 1:1 正方形 ≥800×800；默认不放大不拉伸，小于该尺寸的原图不会强行放大；建议白底、无牛皮癣无水印
+  OK   jd_main_1000 带 source/updated — https://help.jd.com/（用户 2026-12-22 指令） 2026-12-22
+  OK   jd_main_1000 说明含不放大语义 — 京东主图推荐 ≥1000×1000（可启用放大镜，非硬门槛）；默认不放大不拉伸，小于该尺寸的原图不会强行放大；普通算法放大可能发虚，建议准备高清图；无损放大功能在路上
+  OK   pdd_main_800 带 source/updated — https://mms.pinduoduo.com/（用户 2026-12-22 指令） 2026-12-22
+  OK   pdd_main_800 说明含不放大语义 — 拼多多主图 1:1 正方形 ≥800×800（官方底线，建议 1000+）；默认不放大不拉伸，小于该尺寸的原图不会强行放大；建议白底、无牛皮癣无水印
+  OK   pdd_sq_1440 带 source/updated — https://mms.pinduoduo.com/（用户 2026-12-22 指令） 2026-12-22
+  OK   pdd_sq_1440 说明含不放大语义 — 拼多多方图 1:1 ≥1440×1440（用户原文写作「16:16」，按 1:1 理解）；默认不放大不拉伸，小于该尺寸的原图不会强行放大；普通算法放大可能发虚，建议准备高清图；无损放大功能在路上
+  OK   pdd_34_750x1000 带 source/updated — https://mms.pinduoduo.com/（用户 2026-12-22 指令） 2026-12-22
+  OK   pdd_34_750x1000 说明含不放大语义 — 拼多多 3:4 长图 ≥750×1000；默认不放大不拉伸，小于该尺寸的原图不会强行放大；建议白底、无牛皮癣无水印
+  OK   pdd_white_480 带 source/updated — https://mms.pinduoduo.com/（用户 2026-12-22 指令） 2026-12-22
+  OK   pdd_white_480 说明含不放大语义 — 拼多多白底图官方硬门槛 480×480：纯白/无logo/无文字/无模特/无阴影/无拼接/商品居中撑满；不达标不进首页/分类页流量池；默认不放大不拉伸，小于该尺寸的原图不会强行放大
+  OK   pdd_act_750x352 带 source/updated — https://mms.pinduoduo.com/（用户 2026-12-22 指令） 2026-12-22
+  OK   pdd_act_750x352 说明含不放大语义 — 拼多多活动横图 750×352（百亿补贴/9.9特卖素材位）；默认不放大不拉伸，小于该尺寸的原图不会强行放大
+  OK   ks_sq_800 带 source/updated — https://school.kwaixiaodian.com/（用户 2026-12-22 指令） 2026-12-22
+  OK   ks_sq_800 说明含不放大语义 — 快手小店 1:1 主图 800×800、≤2MB；建议白底、主体占比≥70%；默认不放大不拉伸，小于该尺寸的原图不会强行放大
+  OK   ks_34_750x1000 带 source/updated — https://school.kwaixiaodian.com/（用户 2026-12-22 指令） 2026-12-22
+  OK   ks_34_750x1000 说明含不放大语义 — 快手小店 3:4 竖图推荐 750×1000（官方底线 ≥375×500）；默认不放大不拉伸，小于该尺寸的原图不会强行放大
+  OK   xhs_sq_800 带 source/updated — https://school.xiaohongshu.com/（用户 2026-12-22 指令） 2026-12-22
+  OK   xhs_sq_800 说明含不放大语义 — 小红书 1:1 主图 800×800、≤3MB；建议白底、无牛皮癣无水印；默认不放大不拉伸，小于该尺寸的原图不会强行放大
+  OK   xhs_34_750x1000 带 source/updated — https://school.xiaohongshu.com/（用户 2026-12-22 指令） 2026-12-22
+  OK   xhs_34_750x1000 说明含不放大语义 — 小红书 3:4 竖图 750×1000、≤3MB；建议白底、无牛皮癣无水印；默认不放大不拉伸，小于该尺寸的原图不会强行放大
+  OK   抖店 1:1 主图 tips 补信息流/实物正面图 — 仅 png/jpg/jpeg；必须 1:1；≥600×600、≤5MB；信息流建议 800+，部分类目首图需实物正面图且主图≥3张；无牛皮癣、无文字、无水印、无拼接、无变形拉伸
+  OK   taobao_sq_800 尺寸/比例 — 800×800 1:1
+  OK   taobao_sq_1440 尺寸/比例 — 1440×1440 1:1
+  OK   taobao_34_750x1000 尺寸/比例 — 750×1000 3:4
+  OK   taobao_34_1440x1920 尺寸/比例 — 1440×1920 3:4
+  OK   tmall_main_800 尺寸/比例 — 800×800 1:1
+  OK   jd_main_800 尺寸/比例 — 800×800 1:1
+  OK   jd_main_1000 尺寸/比例 — 1000×1000 1:1
+  OK   pdd_main_800 尺寸/比例 — 800×800 1:1
+  OK   pdd_sq_1440 尺寸/比例 — 1440×1440 1:1
+  OK   pdd_34_750x1000 尺寸/比例 — 750×1000 3:4
+  OK   pdd_white_480 尺寸/比例 — 480×480 1:1
+  OK   pdd_act_750x352 尺寸/比例 — 750×352 750:352
+  OK   ks_sq_800 尺寸/比例 — 800×800 1:1
+  OK   ks_34_750x1000 尺寸/比例 — 750×1000 3:4
+  OK   xhs_sq_800 尺寸/比例 — 800×800 1:1
+  OK   xhs_34_750x1000 尺寸/比例 — 750×1000 3:4
+  OK   拼多多白底 480 严格档 white_bg=True
+  OK   拼多多方图 tip 注明用户原文 16:16
+  OK   淘宝 1:1 合规 800 为硬门槛
+  OK   淘宝 1:1 建议 1440 非硬
+  OK   京东推荐 1000 非硬
+  OK   800 源图 × taobao_sq_1440 → 不放大（输出仍 800×800） — 800×800 enlarged=True
+  OK   800 源图 × taobao_34_1440x1920 → 不放大（输出仍 800×800） — 800×800 enlarged=True
+  OK   800 源图 × jd_main_1000 → 不放大（输出仍 800×800） — 800×800 enlarged=True
+  OK   800 源图 × pdd_sq_1440 → 不放大（输出仍 800×800） — 800×800 enlarged=True
+  OK   800 源图 × taobao_sq_800 → 原尺寸不标记放大 — 800×800 enlarged=False
+  OK   800 源图 × tmall_main_800 → 原尺寸不标记放大 — 800×800 enlarged=False
+  OK   800 源图 × jd_main_800 → 原尺寸不标记放大 — 800×800 enlarged=False
+  OK   800 源图 × pdd_main_800 → 原尺寸不标记放大 — 800×800 enlarged=False
+  OK   800 源图 × ks_sq_800 → 原尺寸不标记放大 — 800×800 enlarged=False
+  OK   800 源图 × xhs_sq_800 → 原尺寸不标记放大 — 800×800 enlarged=False
+W210 PRESET OK
+QFontDatabase: Cannot find font directory C:/Users/82389/AppData/Roaming/Python/Python314/site-packages/PySide6/lib/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+This plugin does not support propagateSizeHints()
+[W210] 预设菜单分组 + 800 源图不放大红线 OK
+W208 GUI OK

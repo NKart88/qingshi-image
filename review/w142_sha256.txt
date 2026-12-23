@@ -1,0 +1,13 @@
+﻿
+--- rev6 抢先包（用户 17:51 催单「现在就要」，dist_wip\ 独立产物，2026-12-21 17:59:19）---
+裁决：W147 spike 垫后（催单口径）；滑杆去白底/调色面板间距/品牌集未含（未写、无半成品，无需 stash）；品牌集与最终包随后（dist_final\）。
+commit：7ca4a11（W142 rev6 段，10 文件 +478/-83，风险note见 commit message）。
+包含：P0 缩放 / 悬浮条精修 / tooltip 深色气泡 / 空态方案B 三等宽卡 / 空态卡 hover 上浮。
+构建：PyInstaller（image_tool.spec --distpath dist_wip，PYI_EXIT=0，136s）→ ISCC 6.7.3（/DSourceDir=dist_wip\NkartImageEditor /Odist_wip，EXIT=0，88s，仅编译未运行安装器）。
+体积：EXE 6,382,527 B；_internal 285 文件 163,312,126 B（基线 163,311,015，+1,111 B）；SETUP 48,534,891 B（基线 48,529,076，+5,815 B；≤60MB 增量线内）。
+EXE dist_wip\NkartImageEditor\NkartImageEditor.exe  bytes=6382527  sha256=8cffc6a61b025e66de93e234f73ffd0b2273a64e40963755b4fb3fd0789d9f7d
+SETUP dist_wip\NkartSetup.exe  bytes=48534891  sha256=cce966c067bf072d7624e0fedeb80c1eaf7c3f2e5a184c2294901a26b67e68ef
+INTERNAL manifest_sha256=67659264a2b6a3716d891703a3eb0f4ff2e31575944bc2cbebcc7c24c76eb5e5（相对路径+逐文件sha排序后整体哈希，285 行）
+门禁：提交后复核 run 进行中（g1 test/g2 tokens/g3 build_theme 已 EXIT=0，g4-g6 跑着；同树此前六门禁全绿）。
+包内抽检：_internal\design\theme*.generated.qss 含 bg-tooltip 新令牌。
+门禁复核（提交 7ca4a11 后）：g1 test / g2 tokens / g3 build_theme / g4 test_gui / g5 w2_check / g6 w14_check 全 EXIT=0（ALL_GATES_DONE，日志 review\w142_gates\）——抢包门禁全绿。

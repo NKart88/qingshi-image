@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>B 顶栏与信息架构（#W222）</title>
+<style>
+:root{
+  --bg-base:#eef0f4; --bg-sunken:#eceef3; --bg-card:#ffffff; --bg-raise:#f4f6f9;
+  --bg-canvas-hi:#f7f8fb; --bg-sel:#e7ecfc; --field-bg:#f4f5f7;
+  --fg-strong:#14161c; --fg:#242a35; --fg-2:#4f5869; --fg-muted:#6b7488; --fg-disabled:#aab1be;
+  --brand:#4553d6; --brand-hover:#4d5ade; --brand-pressed:#3a48bd; --brand-ink:#3a48c2; --brand-soft:#eef0fd;
+  --line:#e3e6ec; --line-subtle:#edeff2; --line-input:#c9cfd9; --line-hover:#aab2c0;
+  --sh-sm:0 1px 2px rgba(16,24,40,.05);
+  --sh-md:0 1px 2px rgba(16,24,40,.04),0 6px 18px rgba(16,24,40,.109);
+  --sh-lg:0 2px 6px rgba(16,24,40,.06),0 16px 34px rgba(16,24,40,.14);
+  --warn:#c2410c; --warn-soft:#fff3ea; --ok:#0f8a5f; --ok-soft:#e9f7f1;
+}
+body.darkall .board, .board[data-theme="dark"]{
+  --bg-base:#0e1016; --bg-sunken:#0d1016; --bg-card:#14171e; --bg-raise:#161a22;
+  --bg-canvas-hi:#12161f; --bg-sel:#26306a; --field-bg:#1a1f28;
+  --fg-strong:#f2f5fa; --fg:#dfe5ef; --fg-2:#aab3c5; --fg-muted:#8b93a7; --fg-disabled:#667085;
+  --brand:#4f5fd6; --brand-hover:#5a6ae0; --brand-pressed:#4553c4; --brand-ink:#97a5ff; --brand-soft:#1a2246;
+  --line:#232936; --line-subtle:#1e232c; --line-input:#5a6478; --line-hover:#6b7689;
+  --sh-sm:0 6px 16px rgba(0,0,0,.28); --sh-md:0 10px 22px rgba(0,0,0,.30); --sh-lg:0 16px 34px rgba(0,0,0,.40);
+  --warn:#ff9f6b; --warn-soft:#2b1c12; --ok:#5ad6a6; --ok-soft:#10261e;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#dfe3ea;font:14px/1.55 "Segoe UI","Microsoft YaHei",system-ui,sans-serif;color:#242a35;
+  display:flex;flex-direction:column;align-items:center;gap:26px;padding:20px}
+.toolbar{width:1240px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.toolbar h1{font-size:15px;font-weight:600;margin-right:auto}
+.toolbar h1 small{font-weight:400;font-size:12px;color:#6b7488;margin-left:8px}
+.toolbar .jump{font-size:12px;color:#4f5869;text-decoration:none;padding:5px 10px;border:1px solid #c9cfd9;border-radius:999px}
+.toolbar label.chk{font-size:12px;color:#4f5869;display:flex;align-items:center;gap:5px;cursor:pointer}
+body.clean{padding:0;gap:0;background:#dfe3ea}
+body.clean .toolbar{display:none}
+body.clean .shot{display:none}
+body.clean .shot.on{display:block}
+.shot{width:1240px}
+.board{padding:28px 32px 26px;background:var(--bg-base);color:var(--fg)}
+.board h1{font-size:21px;font-weight:700;color:var(--fg-strong);letter-spacing:.2px}
+.board .lead{margin-top:6px;font-size:12.5px;color:var(--fg-2);line-height:1.7}
+.board .lead b{color:var(--brand-ink);font-weight:600}
+.scheme{background:var(--bg-card);border:1px solid var(--line);border-radius:14px;padding:14px 16px 12px;box-shadow:var(--sh-sm);margin-top:12px}
+.scheme.rec{border-color:var(--brand);box-shadow:0 0 0 2px var(--brand-soft),var(--sh-sm)}
+.scheme h2{font-size:14.5px;font-weight:600;color:var(--fg-strong);display:flex;align-items:center;gap:8px}
+.scheme h2 .no{width:20px;height:20px;border-radius:50%;background:var(--brand-soft);color:var(--brand-ink);font-size:11.5px;font-weight:700;display:grid;place-items:center}
+.scheme h2 .rb{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--brand-soft);color:var(--brand-ink)}
+.scheme h2 small{margin-left:auto;font-size:11.5px;color:var(--fg-muted);font-weight:400}
+.scheme .row{display:flex;align-items:center;gap:10px;margin-top:10px}
+.scheme .row .lab{width:78px;flex:none;font-size:12px;color:var(--fg-muted)}
+.ctx{flex:1;min-width:0;background:var(--bg-base);border:1px solid var(--line);border-radius:12px;padding:10px 10px 16px}
+.tp{height:40px;background:var(--bg-card);border:1px solid var(--line);border-radius:10px;display:flex;align-items:center;padding:0 0 0 14px;gap:8px;font-size:12.5px}
+.tp .fn{color:var(--fg-2)}
+.tp .grow{flex:1}
+.tp .vsep{width:1px;height:20px;background:var(--line);margin:0 2px}
+.tp .about{height:34px;padding:0 12px;display:grid;place-items:center;font-size:13px;color:var(--fg-2)}
+.tp .wctl{display:flex;height:100%;margin-left:2px}
+.tp .wctl span{width:40px;display:grid;place-items:center;color:var(--fg-2);font-size:13px}
+.btn{height:32px;padding:0 12px;border-radius:8px;display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--fg-2);background:transparent}
+.btn svg{width:14px;height:14px}
+.btn.line{border:1px solid var(--line);color:var(--fg)}
+.btn.tint{background:var(--brand-soft);color:var(--brand-ink);font-weight:600}
+.cap-btn{height:32px;padding:0 14px;border-radius:999px;display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;
+  background:linear-gradient(180deg,var(--brand-hover),var(--brand));color:#fff;box-shadow:0 4px 10px rgba(69,83,214,.28)}
+.cap-btn svg{width:14px;height:14px}
+.cap-btn.on{background:var(--brand-soft);color:var(--brand-ink);box-shadow:none;border:1px solid transparent}
+.cap-btn .dot{width:6px;height:6px;border-radius:50%;background:currentColor;opacity:.75}
+.seg{display:flex;align-items:center;background:var(--bg-sunken);border-radius:999px;padding:3px;gap:2px;height:34px}
+.seg span{height:28px;min-width:54px;padding:0 14px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;gap:4px;font-size:13px;font-weight:400;color:var(--fg-2)}
+.seg span.on{background:var(--brand);color:#fff;font-weight:700}
+.seg span.nav{color:var(--fg-2)}
+.seg span.nav em{font-style:normal;font-size:11px;opacity:.7}
+.chip{height:20px;padding:0 8px;border-radius:999px;background:var(--warn-soft);color:var(--warn);font-size:11px;font-weight:600;display:inline-flex;align-items:center;gap:4px}
+.chip i{width:6px;height:6px;border-radius:50%;background:currentColor}
+.chip.ok{background:var(--ok-soft);color:var(--ok)}
+.note{margin-top:10px;font-size:12px;color:var(--fg-2);line-height:1.65}
+.note b{color:var(--fg-strong);font-weight:600}
+.note .x{color:var(--warn);font-weight:600}
+.note .y{color:var(--ok);font-weight:600}
+.note .k{background:var(--brand-soft);color:var(--brand-ink);padding:1px 6px;border-radius:5px;font-weight:600;font-size:11.5px}
+
+/* 悬浮条小样 */
+.dockrow{margin-top:14px}
+.dockrow .dl{font-size:12.5px;color:var(--fg-2);margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.dockrow .dl b{color:var(--fg-strong);font-weight:600}
+.dockrow .dl .rb{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--brand-soft);color:var(--brand-ink)}
+.dockstage{background:radial-gradient(900px 300px at 50% 30%,var(--bg-canvas-hi),var(--bg-base) 80%);border:1px solid var(--line);border-radius:14px;padding:26px 20px 22px;display:flex;justify-content:center}
+.dock{height:48px;background:var(--bg-card);border-radius:24px;border:1px solid var(--line);box-shadow:var(--sh-md);display:flex;align-items:center;gap:2px;padding:0 8px;white-space:nowrap}
+.dock .db{height:32px;min-width:32px;padding:0 10px;border-radius:8px;display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--fg)}
+.dock .db.ico{width:32px;padding:0;justify-content:center;font-size:16px}
+.dock .ds{width:1px;height:20px;background:var(--line);margin:0 6px}
+.dock .slider{width:92px;height:4px;border-radius:2px;background:var(--line-input);position:relative;margin:0 6px}
+.dock .slider em{position:absolute;left:0;top:0;width:54px;height:4px;border-radius:2px;background:var(--brand)}
+.dock .slider i{position:absolute;left:54px;top:50%;transform:translate(-50%,-50%);width:16px;height:16px;border-radius:50%;background:var(--brand);border:2px solid var(--bg-card);box-shadow:var(--sh-sm)}
+.dock .go{height:32px;padding:0 16px;border-radius:8px;background:linear-gradient(180deg,var(--brand-hover),var(--brand));color:#fff;font-weight:600;font-size:13px;display:inline-flex;align-items:center;gap:6px;box-shadow:0 6px 14px rgba(69,83,214,.28);margin-left:2px}
+.dock .go svg,.dock .batch svg{width:14px;height:14px}
+.dock .batch{height:32px;padding:0 12px;border-radius:8px;border:1px solid var(--line);color:var(--fg);font-size:13px;display:inline-flex;align-items:center;gap:6px;background:transparent;margin-left:2px}
+.dock .batch:hover{background:var(--brand-soft);border-color:var(--brand-ink);color:var(--brand-ink)}
+
+/* 对比表 */
+.tbl{width:100%;border-collapse:collapse;background:var(--bg-card);border-radius:12px;overflow:hidden;font-size:12.5px;box-shadow:var(--sh-sm);margin-top:12px}
+.tbl th{background:var(--bg-sunken);text-align:left;padding:8px 12px;color:var(--fg-2);font-weight:600;font-size:12px}
+.tbl td{padding:8px 12px;border-top:1px solid var(--line-subtle);color:var(--fg);vertical-align:top;line-height:1.55}
+.tbl td:first-child{font-weight:600;color:var(--fg-strong);white-space:nowrap}
+.tbl td b{color:var(--brand-ink);font-weight:600}
+.tbl td .x{color:var(--warn);font-weight:600}
+.tbl td .y{color:var(--ok);font-weight:600}
+.tbl tr.hl td{background:var(--brand-soft)}
+.callout{margin-top:12px;background:var(--bg-card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:12.5px;color:var(--fg-2);line-height:1.7;box-shadow:var(--sh-sm)}
+.callout b{color:var(--fg-strong);font-weight:600}
+.callout .k{background:var(--brand-soft);color:var(--brand-ink);padding:1px 6px;border-radius:5px;font-weight:600;font-size:12px}
+</style>
+</head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="ic-pen" viewBox="0 0 24 24"><path d="M14.5 5.5l4 4L8 20H4v-4L14.5 5.5zM13 7l4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="ic-batch" viewBox="0 0 24 24"><rect x="4" y="7" width="12" height="12" rx="2.4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 4h9a3 3 0 0 1 3 3v9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="ic-arrow" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<div class="toolbar">
+  <h1>B 顶栏与信息架构<small>#W222 · 2026-12-22 · 用户 15:17「方案B的顶部是不是要调整？编辑 / 看图 / 批量，3个功能怎么协调？」</small></h1>
+  <a class="jump" href="#schemes">三方案</a>
+  <a class="jump" href="#compare">对比与推荐</a>
+  <a class="jump" href="#dock">悬浮条批量入口</a>
+  <label class="chk"><input type="checkbox" id="darkAll"> 全部切深色</label>
+</div>
+
+<!-- ================= 三方案（浅色） ================= -->
+<section class="shot" data-shot="schemes-light" id="schemes">
+  <div class="board">
+    <h1>方案 B 落地后，顶栏怎么摆「看图 / 编辑 / 批量」</h1>
+    <p class="lead">前提（B 的精神）：<b>看图与编辑是同一块画布的两个状态</b>（编辑 = 工具栏/参数面板展开，不换页）；<b>批量是另一个页面</b>（队列式批处理，跳走再回来）。所以顶栏要解决的不是「三个模式」，而是<b>一个状态开关 + 一个页面入口</b>怎么摆、怎么让人一眼知道自己在哪。</p>
+
+    <div class="scheme">
+      <h2><span class="no">1</span>编辑状态胶囊 + 批量入口 <small>Chief 初想（参考）</small></h2>
+      <div class="row"><span class="lab">看图态</span><div class="ctx"><div class="tp"><span class="fn">demo1.png</span><span class="grow"></span>
+        <span class="btn"><svg><use href="#ic-batch"/></svg>批量</span>
+        <span class="cap-btn"><svg><use href="#ic-pen"/></svg>编辑</span><span class="vsep"></span><span class="about">关于</span>
+        <span class="wctl"><span>—</span><span>▢</span><span>✕</span></span></div></div></div>
+      <div class="row"><span class="lab">编辑态</span><div class="ctx"><div class="tp"><span class="fn">demo1.png</span><span class="chip"><i></i>未保存</span><span class="grow"></span>
+        <span class="btn"><svg><use href="#ic-batch"/></svg>批量</span>
+        <span class="cap-btn on"><svg><use href="#ic-pen"/></svg>编辑中</span><span class="vsep"></span><span class="about">关于</span>
+        <span class="wctl"><span>—</span><span>▢</span><span>✕</span></span></div></div></div>
+      <div class="note">「编辑」胶囊是<b>开关</b>：点一下展开工具面板→胶囊变实心底/浅洗底 + 文案「编辑中」，再点一下收起。批量是<b>次级文字按钮</b>（带跳转图标，不是模式）。<br>优点：只有一个状态开关，最贴「PS 工具栏」直觉。<span class="x">缺点：</span>没有「看图」二字，第一次用要理解「编辑关掉 = 看图」；且要换掉已确认的「看图｜编辑」分段槽（#W186）。</div>
+    </div>
+
+    <div class="scheme">
+      <h2><span class="no">2</span>三段分段「看图｜编辑｜批量」 <small>看似最直白，实际有坑</small></h2>
+      <div class="row"><span class="lab">看图态</span><div class="ctx"><div class="tp"><span class="fn">demo1.png</span><span class="grow"></span>
+        <div class="seg"><span class="on">看图</span><span>编辑</span><span class="nav">批量<em>↗</em></span></div><span class="vsep"></span><span class="about">关于</span>
+        <span class="wctl"><span>—</span><span>▢</span><span>✕</span></span></div></div></div>
+      <div class="row"><span class="lab">编辑态</span><div class="ctx"><div class="tp"><span class="fn">demo1.png</span><span class="chip"><i></i>未保存</span><span class="grow"></span>
+        <div class="seg"><span>看图</span><span class="on">编辑</span><span class="nav">批量<em>↗</em></span></div><span class="vsep"></span><span class="about">关于</span>
+        <span class="wctl"><span>—</span><span>▢</span><span>✕</span></span></div></div></div>
+      <div class="note"><b>和单画布矛盾吗？</b>不矛盾：看图/编辑仍然只切工具面板；问题在「批量」被画进了互斥分段里——它<b>不是</b>第三个状态，点了会跳页且没有选中态，用户会问「批量选中了怎么还在这」。<br><span class="x">结论：</span>批量不能放进互斥分段；若保留分段，批量必须外置（→ 见方案③），所以方案②只作对照。</div>
+    </div>
+
+    <div class="scheme rec">
+      <h2><span class="no">3</span>保留二段槽「看图｜编辑」+ 外置「批量」入口 <span class="rb">推荐</span> <small>最小改动 · 三功能各有其位</small></h2>
+      <div class="row"><span class="lab">看图态</span><div class="ctx"><div class="tp"><span class="fn">demo1.png</span><span class="grow"></span>
+        <span class="btn line"><svg><use href="#ic-batch"/></svg>批量</span>
+        <div class="seg"><span class="on">看图</span><span>编辑</span></div><span class="vsep"></span><span class="about">关于</span>
+        <span class="wctl"><span>—</span><span>▢</span><span>✕</span></span></div></div></div>
+      <div class="row"><span class="lab">编辑态</span><div class="ctx"><div class="tp"><span class="fn">demo1.png</span><span class="chip"><i></i>未保存</span><span class="grow"></span>
+        <span class="btn line"><svg><use href="#ic-batch"/></svg>批量</span>
+        <div class="seg"><span>看图</span><span class="on">编辑</span></div><span class="vsep"></span><span class="about">关于</span>
+        <span class="wctl"><span>—</span><span>▢</span><span>✕</span></span></div></div></div>
+      <div class="note"><b>三个功能各有其位：</b><span class="k">看图 ↔ 编辑</span> 是同一画布的两种<b>状态</b>，用已确认的二段槽表达（编辑 = 左侧工具栏 + 右侧参数面板展开、胶片条常驻、底栏切编辑动作；看图 = 收起面板）；<span class="k">批量</span> 是<b>页面入口</b>，独立描边按钮放在分段槽左侧（不在槽里），带文件夹图标，不参与互斥。<br><b>编辑态怎么显性：</b>① 分段槽选中「编辑」；② 文件名旁出现 <span class="chip"><i></i>未保存</span>（保存后转 <span class="chip ok"><i></i>已保存</span> / 无改动则不显示）；③ 左右面板 + 底栏出现。三重信号，不会不知道自己正在编辑。<br><b>兼容：</b>保留 #W186 已确认分段槽（外观/几何不变），只是槽外多一个「批量」按钮，且与已确认的空态 A、悬浮条、胶片条、批量页全部无冲突。</div>
+    </div>
+  </div>
+</section>
+
+<!-- 深色（克隆） -->
+<section class="shot" data-shot="schemes-dark" data-clone="schemes-light"></section>
+
+<!-- ================= 悬浮条小样 ================= -->
+<section class="shot" data-shot="dock-light" id="dock">
+  <div class="board">
+    <h1>悬浮条新增「批量」入口（用户 15:14 拍板）· 两种顺序</h1>
+    <p class="lead">按 1.4.1 甲方案线（当前在改）：<b>「✎ 编辑」实心按钮保留</b>；在其旁新增<b>「批量」次级描边按钮</b>（与编辑同排、32 高、8 圆角、图标 + 文字、hover 浅洗底 + 品牌描边）。下面两种顺序请用户选一个；<b>推荐顺序 A</b>。</p>
+    <div class="dockrow">
+      <div class="dl"><span class="rb">推荐</span><b>顺序 A：… ⋯ ｜ [批量] [✎ 编辑]</b>（主操作在最右，批量在编辑左边，同属「去别处」）</div>
+      <div class="dockstage"><div class="dock">
+        <span class="db ico">‹</span><span class="db ico">›</span><span class="ds"></span>
+        <span class="db ico">−</span><div class="slider"><em></em><i></i></div><span class="db ico">+</span><span class="ds"></span>
+        <span class="db">适应窗口</span><span class="db">1:1</span><span class="ds"></span>
+        <span class="db">图片信息</span><span class="db">提取文字</span>
+        <span class="ds"></span><span class="db ico">⋯</span>
+        <span class="batch"><svg><use href="#ic-batch"/></svg>批量</span>
+        <span class="go"><svg><use href="#ic-pen"/></svg>编辑</span>
+      </div></div>
+    </div>
+    <div class="dockrow">
+      <div class="dl"><b>顺序 B：… ⋯ ｜ [✎ 编辑] [批量]</b>（编辑居中、批量最右；主按钮不贴最右，层级略散）</div>
+      <div class="dockstage"><div class="dock">
+        <span class="db ico">‹</span><span class="db ico">›</span><span class="ds"></span>
+        <span class="db ico">−</span><div class="slider"><em></em><i></i></div><span class="db ico">+</span><span class="ds"></span>
+        <span class="db">适应窗口</span><span class="db">1:1</span><span class="ds"></span>
+        <span class="db">图片信息</span><span class="db">提取文字</span>
+        <span class="ds"></span><span class="db ico">⋯</span>
+        <span class="go"><svg><use href="#ic-pen"/></svg>编辑</span>
+        <span class="batch"><svg><use href="#ic-batch"/></svg>批量</span>
+      </div></div>
+    </div>
+    <div class="callout"><b>顺带确认 ⋯ 菜单：</b>推荐 <b>⋯ 里不再保留「批量处理…」</b>（已有可见的「批量」按钮，避免同屏两个入口指向同一页）；⋯ 仍保留 打印 / 转格式 / 压缩 / 在文件夹中显示。若用户希望 ⋯ 里保留，也可——只是同屏会出现两处「批量」。</div>
+  </div>
+</section>
+<section class="shot" data-shot="dock-dark" data-clone="dock-light"></section>
+
+<!-- ================= 对比与推荐 ================= -->
+<section class="shot" data-shot="compare" id="compare">
+  <div class="board">
+    <h1>三方案对比 · 推荐与对 Coder 的影响</h1>
+    <table class="tbl">
+      <tr><th style="width:120px">维度</th><th>① 编辑胶囊 + 批量按钮</th><th>② 三段分段 看图｜编辑｜批量</th><th>③ 二段槽 看图｜编辑 + 外置批量（推荐）</th></tr>
+      <tr><td>状态 vs 页面</td><td>编辑=胶囊开关；批量=文字按钮</td><td>三者混在同一互斥分段，<span class="x">批量语义错</span></td><td><span class="y">看图/编辑=状态；批量=独立页面入口</span></td></tr>
+      <tr><td>「我在编辑」怎么知道</td><td>胶囊高亮 + 文案「编辑中」+ 未保存点</td><td>分段选中「编辑」+ 未保存点</td><td>分段选中「编辑」+ 未保存点 + 面板展开（三重）</td></tr>
+      <tr><td>第一次用</td><td>要把「编辑=看图的反面」想明白</td><td>最直白但会被「批量选中态」误导</td><td><span class="y">最直白：看图/编辑是开关，批量是去别处</span></td></tr>
+      <tr><td>保留已确认分段槽</td><td><span class="x">否（要替换）</span></td><td>是（槽加一段）</td><td><span class="y">是（槽不动，槽外 +1 按钮）</span></td></tr>
+      <tr class="hl"><td>与 1.4.1 的差</td><td>顶栏要重画</td><td>槽内多一段</td><td>右侧多一个「批量」按钮，其余不动</td></tr>
+      <tr><td>批量入口位置</td><td>编辑胶囊左侧</td><td>分段第三段</td><td>分段槽左侧，独立描边按钮</td></tr>
+    </table>
+    <div class="callout"><b>推荐方案③。</b>用户问「三个功能怎么协调」——③ 给的答案是：<span class="k">看图/编辑 = 同一画布的两个状态</span>（分段槽，编辑只展开工具面板，不换页）；<span class="k">批量 = 另一个页面</span>（独立按钮，跳走再回来，不假装成模式）。同时它是 B 家族里<b>改动最小</b>的一个：不推翻已确认的顶栏分段槽，只加一个批量按钮，1.4.1 的视觉延续到 1.5.0。<br>方案① 也成立，但需要重画顶栏并舍弃已确认分段槽；如果用户更想要「PS 式：只有一个工具开关、没有看图/编辑字样」，再选①。</div>
+
+    <h2 style="font-size:15px;font-weight:600;color:var(--fg-strong);margin:18px 0 6px">键位映射（推荐③；未列出的沿用现状）</h2>
+    <table class="tbl" style="margin-top:0">
+      <tr><th style="width:150px">键</th><th>行为</th></tr>
+      <tr><td>Ctrl + E</td><td>切换编辑态（看图 ↔ 编辑；同点分段槽）</td></tr>
+      <tr><td>Ctrl + B</td><td>去批量页（已有）；编辑态有未保存改动先拦截</td></tr>
+      <tr><td>Ctrl + S</td><td>保存（不退出编辑态）</td></tr>
+      <tr><td>Ctrl + Enter</td><td>完成 = 保存并回到看图态（分段槽切「看图」，面板收起）</td></tr>
+      <tr><td>Esc</td><td>取消当前操作 → 再按：退出编辑态（有改动先确认）</td></tr>
+      <tr><td>Ctrl + O / Ctrl + Shift + O</td><td>打开图片 / 打开文件夹（现状）</td></tr>
+      <tr><td>← → / F / W / 0 / +− / 空格 / Delete</td><td>切图 / 适应窗口 / 适应宽度 / 1:1 / 缩放 / 拖拽 / 删除（现状）</td></tr>
+    </table>
+
+    <h2 style="font-size:15px;font-weight:600;color:var(--fg-strong);margin:18px 0 6px">未保存时切「批量」怎么拦（非模态）</h2>
+    <table class="tbl" style="margin-top:0">
+      <tr><th style="width:150px">时机</th><th>表现</th></tr>
+      <tr><td>编辑态点「批量」/ Ctrl+B，且有未保存改动</td><td>底栏上方浮一条（不弹模态）：<b>当前图有未保存修改</b> · [保存并批量] [放弃并批量] [取消]</td></tr>
+      <tr><td>点「保存并批量」</td><td>保存当前图（成功）→ 跳批量页；失败则留在编辑态并提示原因</td></tr>
+      <tr><td>点「放弃并批量」</td><td>丢弃本次编辑态改动 → 跳批量页（一次性，不复原）</td></tr>
+      <tr><td>从批量页返回</td><td>回到离开前的状态（看图态或编辑态 + 当前图/胶片条位置）</td></tr>
+      <tr><td>无改动</td><td>直接跳批量页，不打扰</td></tr>
+    </table>
+
+    <div class="callout"><b>对 Coder 骨架重构的增量影响（相对 #W217 的 B 估计 600–900 行）：</b>推荐③ <b>不替换</b>顶栏分段槽，只加一个批量按钮 + 未保存 chip（约 +25~40 行），不用重写顶栏 QSS 与分段互斥逻辑（约 −50~70 行），净 <b>约 550–820 行</b>；脏状态拦截与 #W217 的切图保护共用同一套逻辑（不另写）。若选①需重画顶栏胶囊（+60~90 行）；若选②还需把批量伪装成分段状态并在返回时恢复（+80~120 行，且需要额外状态机），不推荐。</div>
+    <div class="callout"><b>与用户已定项对齐：</b>悬浮条「✎ 编辑」实心保留（A 线 1.4.1）并新增「批量」次级按钮（15:14 拍板）——在 B 落地时，编辑态下悬浮条隐藏、由底栏接管；「批量」若已上顶栏，悬浮条内的「批量」建议撤掉（避免双入口），或保留双入口（需用户确认）；悬浮条顺序、⋯ 是否留批量处理… 见 `dock-*.png` 与 `方案说明.md`。</div>
+  </div>
+</section>
+
+<script>
+(function(){
+  var hash = (location.hash || '').slice(1);
+  document.querySelectorAll('.shot[data-clone]').forEach(function(sec){
+    var src = document.querySelector('.shot[data-shot="' + sec.dataset.clone + '"] .board');
+    if (!src) return;
+    var b = src.cloneNode(true); b.setAttribute('data-theme', 'dark'); sec.appendChild(b);
+  });
+  var chk = document.getElementById('darkAll');
+  if (chk) chk.addEventListener('change', function(){ document.body.classList.toggle('darkall', chk.checked); });
+  document.querySelectorAll('.toolbar a.jump').forEach(function(a){
+    a.addEventListener('click', function(ev){ ev.preventDefault(); var t = document.querySelector(a.getAttribute('href')); if (t) t.scrollIntoView({behavior:'smooth'}); });
+  });
+  if (hash && document.querySelector('.shot[data-shot="' + hash + '"]')) {
+    document.body.classList.add('clean');
+    document.querySelectorAll('.shot').forEach(function(s){ s.classList.toggle('on', s.dataset.shot === hash); });
+  }
+})();
+</script>
+</body>
+</html>

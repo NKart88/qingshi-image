@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<title>看图空态 · 优化方案</title>
+<style>
+/* ===== 令牌：与 tokens_light.py / tokens.py / 12-18 基准 / 批量页 mock 同口径 ===== */
+:root{
+  --bg-base:#eef0f4; --bg-sunken:#eceef3; --bg-card:#ffffff; --bg-raise:#f4f6f9;
+  --bg-canvas-hi:#f7f8fb; --bg-sel:#e7ecfc; --field-bg:#f4f5f7;
+  --fg-strong:#14161c; --fg:#242a35; --fg-2:#4f5869; --fg-muted:#6b7488; --fg-disabled:#aab1be;
+  --brand:#4553d6; --brand-hover:#4d5ade; --brand-pressed:#3a48bd; --brand-ink:#3a48c2; --brand-soft:#eef0fd;
+  --line:#e3e6ec; --line-subtle:#edeff2; --line-input:#c9cfd9; --line-hover:#aab2c0;
+  --r-card:16px; --r-ctl:12px; --r-pill:999px;
+  --sh-sm:0 1px 2px rgba(16,24,40,.05);
+  --sh-md:0 1px 2px rgba(16,24,40,.04),0 6px 18px rgba(16,24,40,.09);
+  --sh-lg:0 2px 6px rgba(16,24,40,.06),0 16px 34px rgba(16,24,40,.14);
+  --hero-ring:rgba(69,83,214,.16);
+}
+[data-theme="dark"]{
+  --bg-base:#0e1016; --bg-sunken:#0d1016; --bg-card:#14171e; --bg-raise:#161a22;
+  --bg-canvas-hi:#12161f; --bg-sel:#26306a; --field-bg:#1a1f28;
+  --fg-strong:#f2f5fa; --fg:#dfe5ef; --fg-2:#aab3c5; --fg-muted:#8b93a7; --fg-disabled:#667085;
+  --brand:#4f5fd6; --brand-hover:#5a6ae0; --brand-pressed:#4553c4; --brand-ink:#97a5ff; --brand-soft:#1a2246;
+  --line:#232936; --line-subtle:#1e232c; --line-input:#5a6478; --line-hover:#6b7689;
+  --r-card:12px; --r-ctl:8px;
+  --sh-sm:0 6px 16px rgba(0,0,0,.28);
+  --sh-md:0 10px 22px rgba(0,0,0,.30);
+  --sh-lg:0 16px 34px rgba(0,0,0,.40);
+  --hero-ring:rgba(151,165,255,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#dfe3ea;font:14px/1.5 "Segoe UI","Microsoft YaHei",system-ui,sans-serif;color:#242a35;
+  display:flex;flex-direction:column;align-items:center;gap:12px;padding:20px}
+.toolbar{width:1240px;display:flex;align-items:center;gap:10px}
+body.clean{padding:0;gap:0;background:#eef0f4}
+body.clean .toolbar{display:none}
+body.clean .win{box-shadow:none}
+[data-theme="dark"] body.clean{background:#0e1016}
+.toolbar h1{font-size:15px;font-weight:600;color:#242a35;margin-right:auto}
+.toolbar h1 small{font-weight:400;font-size:12px;color:#6b7488;margin-left:8px}
+.switch{display:flex;background:#eceef3;border-radius:var(--r-pill);padding:3px;gap:2px}
+.switch button{border:none;background:transparent;color:#4f5869;font:500 12px/1 "Segoe UI","Microsoft YaHei",sans-serif;
+  padding:7px 14px;border-radius:var(--r-pill);cursor:pointer}
+.switch button.on{background:#4553d6;color:#fff;font-weight:600}
+.toolbar label.chk{font-size:12px;color:#4f5869;display:flex;align-items:center;gap:5px;cursor:pointer;user-select:none}
+
+/* ===== 窗口壳（与 1.4.0 一致：40px 顶栏、无 logo、左侧文件名） ===== */
+.win{width:1240px;height:834px;background:var(--bg-base);border-radius:16px;overflow:hidden;box-shadow:var(--sh-lg);
+  border:1px solid var(--line);display:flex;flex-direction:column;position:relative}
+.titlebar{height:40px;flex:none;background:var(--bg-card);border-bottom:1px solid var(--line-subtle);
+  display:flex;align-items:center;padding-left:16px;font-size:12.5px}
+.titlebar .ttl{color:var(--fg-2)}
+.titlebar .grow{flex:1}
+.titlebar .nav{border:none;background:transparent;color:var(--fg-2);font:500 12px/1 "Segoe UI","Microsoft YaHei",sans-serif;
+  height:26px;padding:0 12px;border-radius:6px;cursor:pointer;margin-left:2px}
+.titlebar .nav:hover{background:var(--brand-soft);color:var(--brand-ink)}
+.titlebar .wctl{display:flex;height:100%;margin-left:10px}
+.titlebar .wctl span{width:46px;display:grid;place-items:center;color:var(--fg-2);font-size:12px}
+
+/* ===== 方案 A：欢迎画布 ===== */
+.bodyA{flex:1;min-height:0;position:relative;display:flex;flex-direction:column;align-items:center;
+  background:radial-gradient(900px 520px at 50% 14%,var(--bg-canvas-hi),var(--bg-base) 72%)}
+.colA{position:relative;flex:1;width:760px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding-bottom:8px}
+.lockup{height:140px;width:auto;display:block;user-select:none}
+.only-dark{display:none}
+[data-theme="dark"] .only-light{display:none}
+[data-theme="dark"] .only-dark{display:block}
+.colA h1{font-size:22px;font-weight:700;color:var(--fg-strong);letter-spacing:.2px;margin-top:14px;line-height:1.35}
+.colA .sub{margin-top:6px;font-size:13px;color:var(--fg-2)}
+
+.dropzone{margin-top:22px;width:100%;background:var(--bg-card);border:1.5px dashed var(--line-input);border-radius:var(--r-card);
+  padding:22px 28px 24px;display:flex;flex-direction:column;align-items:center;
+  box-shadow:var(--sh-md),0 0 0 1px var(--hero-ring);transition:border-color .14s ease-out,background .14s ease-out,transform .14s ease-out}
+.dropzone:hover,.dropzone.drag{border-color:var(--brand);border-style:solid;background:var(--brand-soft);transform:translateY(-1px)}
+.dz-icon{width:56px;height:56px;border-radius:16px;background:var(--brand-soft);display:grid;place-items:center;color:var(--brand-ink)}
+.dropzone.drag .dz-icon{background:var(--bg-card)}
+.dz-icon svg{width:28px;height:28px}
+.dz-eyebrow{margin-top:12px;font-size:11.5px;font-weight:600;color:var(--brand-ink);letter-spacing:.4px;display:flex;align-items:center;gap:5px}
+.dz-eyebrow svg{width:13px;height:13px}
+.dz-formats{font-weight:500;color:var(--fg-muted);letter-spacing:0}
+.dz-title{margin-top:4px;font-size:19px;font-weight:600;color:var(--fg-strong);letter-spacing:.1px}
+.dz-sub{margin-top:6px;font-size:12.5px;color:var(--fg-2);text-align:center;line-height:1.55}
+.dz-sub b{color:var(--brand-ink);font-weight:600}
+.btn-primary{margin-top:16px;height:44px;padding:0 24px;border:none;border-radius:var(--r-ctl);cursor:pointer;
+  background:linear-gradient(180deg,var(--brand-hover),var(--brand));color:#fff;font:600 14px/1 "Segoe UI","Microsoft YaHei",sans-serif;
+  box-shadow:0 8px 18px rgba(69,83,214,.28);display:inline-flex;align-items:center;gap:10px;
+  transition:transform .14s ease-out,filter .14s ease-out}
+.btn-primary:hover{transform:translateY(-1px);filter:brightness(1.06)}
+.btn-primary:active{transform:translateY(0);filter:brightness(.95)}
+.kbd{font:500 11px/1 "Segoe UI","Microsoft YaHei",sans-serif;padding:4px 6px;border-radius:6px;background:rgba(255,255,255,.18);color:#fff}
+
+.alt-row{margin-top:14px;width:100%;display:flex;gap:14px}
+.btn-ghost{flex:1;height:42px;border:1px solid var(--line);background:transparent;border-radius:var(--r-ctl);
+  color:var(--fg);font:500 13.5px/1 "Segoe UI","Microsoft YaHei",sans-serif;cursor:pointer;
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;transition:background .14s ease-out,border-color .14s ease-out,color .14s ease-out}
+.btn-ghost svg{width:18px;height:18px;color:var(--fg-muted)}
+.btn-ghost:hover{background:var(--brand-soft);border-color:var(--brand-ink);color:var(--brand-ink)}
+.btn-ghost:hover svg{color:var(--brand-ink)}
+.btn-ghost:active{background:var(--bg-sel)}
+.btn-ghost .kbd{background:var(--field-bg);color:var(--fg-muted);margin-left:2px}
+
+.recent{width:100%;margin-top:20px}
+.recent-head{display:flex;align-items:center;gap:12px;font-size:12px;font-weight:500;color:var(--fg-muted);margin-bottom:10px}
+.recent-head::after{content:"";flex:1;height:1px;background:var(--line)}
+.recent-list{display:flex;gap:12px}
+.recent-item{flex:1;display:flex;align-items:center;gap:10px;padding:9px 11px;border:1px solid var(--line);border-radius:var(--r-ctl);
+  background:var(--bg-card);cursor:pointer;transition:border-color .14s ease-out,background .14s ease-out}
+.recent-item:hover{border-color:var(--brand-ink);background:var(--brand-soft)}
+.recent-thumb{width:38px;height:38px;border-radius:8px;flex:none;background:linear-gradient(135deg,#b9c4ff,#7e8cf0)}
+.recent-item:nth-child(2) .recent-thumb{background:linear-gradient(135deg,#a9d7ff,#6f9ff0)}
+.recent-item:nth-child(3) .recent-thumb{background:linear-gradient(135deg,#ffd9b0,#f0a96f)}
+.recent-nm{font-size:12.5px;color:var(--fg);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.recent-meta{font-size:11px;color:var(--fg-muted);margin-top:2px}
+body:not(.has-recent) .recent{display:none}
+body.v-b .bodyA{display:none}
+
+/* ===== 方案 B：三卡紧凑（保留 R142 结构，补品牌 + 拖放带） ===== */
+.bodyB{display:none;flex:1;min-height:0;position:relative;flex-direction:column;align-items:center;justify-content:center;
+  background:radial-gradient(900px 520px at 50% 14%,var(--bg-canvas-hi),var(--bg-base) 72%);padding-bottom:8px}
+body.v-b .bodyB{display:flex}
+.brand-row{display:flex;align-items:center;gap:10px}
+.brand-row img{width:32px;height:32px;border-radius:9px}
+.brand-row b{font-size:19px;font-weight:700;color:var(--fg-strong);letter-spacing:.3px}
+.brand-row span{font-size:11px;color:var(--fg-muted);letter-spacing:.5px;margin-top:5px}
+.colB{width:980px;display:flex;flex-direction:column;align-items:center}
+.colB h1{font-size:20px;font-weight:700;color:var(--fg-strong);margin-top:16px}
+.colB .sub{margin-top:5px;font-size:13px;color:var(--fg-2)}
+.cards3{margin-top:20px;width:100%;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card3{background:var(--bg-card);border-radius:var(--r-card);padding:18px 18px 16px;display:flex;flex-direction:column;align-items:center;
+  box-shadow:var(--sh-md);border:1px solid transparent}
+.card3.hero{box-shadow:var(--sh-md),0 0 0 1px var(--hero-ring)}
+.card3 .ic{width:42px;height:42px;border-radius:13px;background:var(--brand-soft);display:grid;place-items:center;color:var(--brand-ink)}
+.card3 .ic svg{width:22px;height:22px}
+.card3 .ct{margin-top:10px;font-size:14px;font-weight:600;color:var(--fg-strong)}
+.card3 .cd{margin-top:4px;font-size:11.5px;color:var(--fg-muted);text-align:center;line-height:1.5;min-height:34px}
+.card3 button{margin-top:10px;height:34px;padding:0 18px;border-radius:var(--r-ctl);font:500 12.5px/1 "Segoe UI","Microsoft YaHei",sans-serif;cursor:pointer}
+.card3 button.prim{border:none;background:var(--brand);color:#fff;font-weight:600;box-shadow:0 6px 14px rgba(69,83,214,.25)}
+.card3 button.ghost{border:1px solid var(--line-input);background:var(--bg-card);color:var(--fg)}
+.card3 button.ghost:hover{background:var(--bg-raise)}
+.dropband{margin-top:14px;width:100%;height:44px;border:1.5px dashed var(--line-input);border-radius:var(--r-ctl);background:var(--bg-card);
+  display:flex;align-items:center;justify-content:center;gap:8px;font-size:12.5px;color:var(--fg-2)}
+.dropband b{color:var(--brand-ink);font-weight:600}
+.dropband svg{width:16px;height:16px;color:var(--brand-ink)}
+.colB .recent{width:100%;margin-top:16px}
+</style>
+</head>
+<body>
+<div class="toolbar">
+  <h1>看图页 · 未打开图片空态 <small>界面设计 · 2026-12-22 · 承接 12-18 高级感基准与批量页设计语言</small></h1>
+  <div class="switch" id="swVariant">
+    <button data-v="a" class="on">方案 A · 拖放主区（推荐）</button>
+    <button data-v="b">方案 B · 三卡紧凑</button>
+  </div>
+  <div class="switch" id="swTheme">
+    <button data-t="light" class="on">浅色（主）</button>
+    <button data-t="dark">深色</button>
+  </div>
+  <label class="chk"><input type="checkbox" id="chkRecent"> 最近打开（有历史时）</label>
+  <label class="chk"><input type="checkbox" id="chkDrag"> 拖入态</label>
+</div>
+
+<div class="win">
+  <!-- 顶栏：结构与 1.4.0 完全一致（40px、左侧「未打开图片」、无 logo） -->
+  <div class="titlebar">
+    <span class="ttl">未打开图片</span>
+    <span class="grow"></span>
+    <button class="nav">看图</button><button class="nav">编辑</button><button class="nav">关于</button>
+    <span class="wctl"><span>—</span><span>□</span><span>✕</span></span>
+  </div>
+
+  <!-- ================= 方案 A ================= -->
+  <div class="bodyA">
+    <div class="colA">
+      <img class="lockup only-light" src="../../assets/brand/lockup-v-light.png" alt="轻识 图片批量处理器">
+      <img class="lockup only-dark" src="../../assets/brand/lockup-v-dark.png" alt="轻识 图片批量处理器">
+      <h1>开始处理图片</h1>
+      <p class="sub">看图、编辑、批量处理，都从这里开始</p>
+
+      <div class="dropzone" id="dropzone">
+        <div class="dz-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 16V4"/><path d="M7 9l5-5 5 5"/><path d="M4 16v2.5A1.5 1.5 0 0 0 5.5 20h13a1.5 1.5 0 0 0 1.5-1.5V16"/>
+          </svg>
+        </div>
+        <div class="dz-eyebrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="M21 16l-5-4-8 7"/></svg>
+          打开图片 <span class="dz-formats">支持 JPG · PNG · WebP · PDF</span>
+        </div>
+        <div class="dz-title">拖放图片或文件夹到这里</div>
+        <div class="dz-sub">把图片或文件夹<b>拖到窗口任意位置</b>，松开鼠标即可</div>
+        <button class="btn-primary" id="btnPick">选择图片 <span class="kbd">Ctrl O</span></button>
+      </div>
+
+      <div class="alt-row">
+        <button class="btn-ghost" id="btnFolder">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5A1.5 1.5 0 0 1 4.5 6h5l2 2h8A1.5 1.5 0 0 1 21 9.5v8A1.5 1.5 0 0 1 19.5 19h-15A1.5 1.5 0 0 1 3 17.5z"/></svg>
+          打开文件夹 <span class="kbd">Ctrl Shift O</span>
+        </button>
+        <button class="btn-ghost" id="btnBatch">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="9" cy="7" r="2" fill="currentColor" stroke="none"/><circle cx="15" cy="12" r="2" fill="currentColor" stroke="none"/><circle cx="10" cy="17" r="2" fill="currentColor" stroke="none"/></svg>
+          批量处理 <span class="kbd">Ctrl B</span>
+        </button>
+      </div>
+
+      <!-- 最近打开：无历史时整块隐藏（默认隐藏） -->
+      <div class="recent">
+        <div class="recent-head">最近打开</div>
+        <div class="recent-list">
+          <div class="recent-item"><div class="recent-thumb"></div><div><div class="recent-nm">商品主图-白底</div><div class="recent-meta">12 张 · 今天 09:32</div></div></div>
+          <div class="recent-item"><div class="recent-thumb"></div><div><div class="recent-nm">详情页素材</div><div class="recent-meta">8 张 · 昨天 18:10</div></div></div>
+          <div class="recent-item"><div class="recent-thumb"></div><div><div class="recent-nm">微信图片-12月</div><div class="recent-meta">36 张 · 12-20</div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 方案 B ================= -->
+  <div class="bodyB">
+    <div class="colB">
+      <div class="brand-row">
+        <img src="../../assets/brand/nkart-logo-256.png" alt="轻识">
+        <b>轻识</b><span>NK IMAGE</span>
+      </div>
+      <h1>开始处理图片</h1>
+      <p class="sub">选择一种方式，或直接把文件拖进窗口</p>
+      <div class="cards3">
+        <div class="card3 hero">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="M21 16l-5-4-8 7"/></svg></div>
+          <div class="ct">打开图片</div>
+          <div class="cd">选一张或多张图片进入看图/编辑</div>
+          <button class="prim">选择图片</button>
+        </div>
+        <div class="card3">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5A1.5 1.5 0 0 1 4.5 6h5l2 2h8A1.5 1.5 0 0 1 21 9.5v8A1.5 1.5 0 0 1 19.5 19h-15A1.5 1.5 0 0 1 3 17.5z"/></svg></div>
+          <div class="ct">打开文件夹</div>
+          <div class="cd">载入整个文件夹内所有图片</div>
+          <button class="ghost">选择文件夹</button>
+        </div>
+        <div class="card3">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="9" cy="7" r="2" fill="currentColor" stroke="none"/><circle cx="15" cy="12" r="2" fill="currentColor" stroke="none"/><circle cx="10" cy="17" r="2" fill="currentColor" stroke="none"/></svg></div>
+          <div class="ct">批量处理</div>
+          <div class="cd">压缩/转换/改名/加水印，一次跑一批</div>
+          <button class="ghost">进入批量</button>
+        </div>
+      </div>
+      <div class="dropband">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12"/><path d="M7 11l5 5 5-5"/><path d="M4 19h16"/></svg>
+        把图片或文件夹 <b>拖到窗口任意位置</b> 即可打开
+      </div>
+      <div class="recent">
+        <div class="recent-head">最近打开</div>
+        <div class="recent-list">
+          <div class="recent-item"><div class="recent-thumb"></div><div><div class="recent-nm">商品主图-白底</div><div class="recent-meta">12 张 · 今天 09:32</div></div></div>
+          <div class="recent-item"><div class="recent-thumb"></div><div><div class="recent-nm">详情页素材</div><div class="recent-meta">8 张 · 昨天 18:10</div></div></div>
+          <div class="recent-item"><div class="recent-thumb"></div><div><div class="recent-nm">微信图片-12月</div><div class="recent-meta">36 张 · 12-20</div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const q = new URLSearchParams(location.search);
+const root = document.documentElement;
+function setTheme(t){
+  root.dataset.theme = t;
+  document.querySelectorAll('#swTheme button').forEach(b=>b.classList.toggle('on', b.dataset.t===t));
+}
+function setVariant(v){
+  document.body.classList.toggle('v-b', v==='b');
+  document.querySelectorAll('#swVariant button').forEach(b=>b.classList.toggle('on', b.dataset.v===v));
+}
+setTheme(q.get('t')==='dark' ? 'dark' : 'light');
+setVariant(q.get('v')==='b' ? 'b' : 'a');
+if(q.get('clean')==='1'){ document.body.classList.add('clean'); }
+document.getElementById('chkRecent').checked = q.get('recent')==='1';
+document.getElementById('chkDrag').checked = q.get('drag')==='1';
+function applyChecks(){
+  document.body.classList.toggle('has-recent', document.getElementById('chkRecent').checked);
+  document.getElementById('dropzone').classList.toggle('drag', document.getElementById('chkDrag').checked);
+}
+applyChecks();
+document.querySelectorAll('#swTheme button').forEach(b=>b.onclick=()=>setTheme(b.dataset.t));
+document.querySelectorAll('#swVariant button').forEach(b=>b.onclick=()=>setVariant(b.dataset.v));
+document.getElementById('chkRecent').onchange = applyChecks;
+document.getElementById('chkDrag').onchange = applyChecks;
+</script>
+</body>
+</html>

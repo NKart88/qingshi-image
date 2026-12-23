@@ -1,0 +1,21 @@
+PASS  T1 旧实现：旋转/翻转组按钮被截字（判红） :: clipped=5 ['顺时针 90°', '顺时针 180°', '顺时针 270°', '水平翻转', '垂直翻转'] min_margin=-33
+PASS  T1 新实现：编辑页 8 组所有按钮不截字（判绿） :: clipped=0 min_margin=4
+PASS  T1 文案完整：顺时针 90° :: ['顺时针 90°', '顺时针 180°', '顺时针 270°', '水平翻转', '垂直翻转', '旋转']
+PASS  T1 文案完整：顺时针 180° :: ['顺时针 90°', '顺时针 180°', '顺时针 270°', '水平翻转', '垂直翻转', '旋转']
+PASS  T1 文案完整：顺时针 270° :: ['顺时针 90°', '顺时针 180°', '顺时针 270°', '水平翻转', '垂直翻转', '旋转']
+PASS  T1 文案完整：水平翻转 :: ['顺时针 90°', '顺时针 180°', '顺时针 270°', '水平翻转', '垂直翻转', '旋转']
+PASS  T1 文案完整：垂直翻转 :: ['顺时针 90°', '顺时针 180°', '顺时针 270°', '水平翻转', '垂直翻转', '旋转']
+PASS  T2 旧 QSS 规则判红：border-radius(999) 远超手柄半宽 :: radius=999.0 outer=20.0
+PASS  T2 新 QSS 规则判绿：border-radius == 手柄外框半宽 :: radius=9.0 outer=18.0
+PASS  T2 新实现：手柄外框 18px（14px 实心圆点 + 2px 白描边） :: outer=18.0
+PASS  T2 新实现：2px 白描边（亮/暗同值 #ffffff） :: light=2px solid #ffffff dark=2px solid #ffffff
+PASS  T2 深色同规则：border-radius == 半宽 :: radius=9.0 outer=18.0
+PASS  T2 新实现：实心主题色圆点（背景=brand） :: {'width': '14px', 'height': '14px', 'border-radius': '9px', 'border': '2px solid #ffffff', 'background': '#4553d6'}
+PASS  T2 新实现：hover 外框更大（微放大） :: hover={'width': '16px', 'height': '16px', 'border-radius': '10px', 'border': '2px solid #ffffff', 'background': '#4d5ade'} normal={'width': '14px', 'height': '14px', 'border-radius': '9px', 'border': '2px solid #ffffff', 'background': '#4553d6'}
+PASS  T3[light] 旧实现：空心方块（中心非主题色、对角落描边）（判红） :: handle={'cx': 126, 'cy': 22, 'center': False, 'diag': 2, 'height': 18}
+PASS  T3[light] 新实现：实心圆点 + 四角在圆外（判绿） :: handle={'cx': 127, 'cy': 22, 'center': True, 'diag': 0, 'height': 14}
+PASS  T3[light] 新实现：手柄实心圆直径 14px（+2px 白描边=外框 18px） :: height=14
+PASS  T3[dark] 旧实现：空心方块（中心非主题色、对角落描边）（判红） :: handle={'cx': 126, 'cy': 22, 'center': False, 'diag': 2, 'height': 18}
+PASS  T3[dark] 新实现：实心圆点 + 四角在圆外（判绿） :: handle={'cx': 126, 'cy': 22, 'center': True, 'diag': 0, 'height': 14}
+PASS  T3[dark] 新实现：手柄实心圆直径 14px（+2px 白描边=外框 18px） :: height=14
+FAILS=0

@@ -1,0 +1,5 @@
+before drop: stack=2 mode=view
+dragEnter accepted=True
+drop accepted=True
+after drop: stack=0 mode=view loaded=True image=True
+RESULT: PASS

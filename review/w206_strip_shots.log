@@ -1,0 +1,13 @@
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+[w206-第1张-浅.png] 1820x1024 36419 bytes OK
+[w206-第30张-浅.png] 1820x1024 36913 bytes OK
+[w206-末张-浅.png] 1820x1024 33432 bytes OK
+[W206-浅] 1/30/末张 + 键盘 ← 索引与滚动同步 OK
+[w206-第1张-深.png] 1820x1024 38469 bytes OK
+[w206-第30张-深.png] 1820x1024 38862 bytes OK
+[w206-末张-深.png] 1820x1024 35655 bytes OK
+[W206-深] 1/30/末张 + 键盘 ← 索引与滚动同步 OK
+W206SHOTS PASS (6/6)

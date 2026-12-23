@@ -1,0 +1,21 @@
+[shot] 01-开文件夹.png 1280x860 32848 bytes OK
+[1] 开文件夹 OK  8 张
+[shot] 02-翻1张.png 1280x860 33235 bytes OK
+[shot] 02-翻2张.png 1280x860 33404 bytes OK
+[shot] 02-翻3张.png 1280x860 33323 bytes OK
+[shot] 02-翻4张.png 1280x860 33410 bytes OK
+[shot] 02-翻5张.png 1280x860 33470 bytes OK
+[2] 键盘翻 5 张 OK（索引/主图同步）
+[shot] 03-点缩略图第3张.png 1280x860 33384 bytes OK
+[3] 点缩略图 OK（当前图 smoke_03.png）
+[shot] 04-切编辑.png 1280x860 44089 bytes OK
+[4] 切编辑 OK（当前图一致）
+[shot] 05-调亮度.png 1280x860 44010 bytes OK
+[5] 调亮度 OK  brightness=38
+[shot] 06-窄窗746.png 746x820 46588 bytes OK
+[6] 窄窗 746 OK（8 个数值列均在界内）
+[shot] 07-Delete后.png 746x820 45862 bytes OK
+[7] Delete→回收站 OK（smoke_03 已入临时回收目录，当前 smoke_04.png）
+[shot] 08-还原后.png 746x820 32524 bytes OK
+[8] 还原 OK（文件回到原目录，查看器可重新打开）
+W205 SMOKE PASS 8/8
